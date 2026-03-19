@@ -1,0 +1,1121 @@
+{
+  "chunks": [
+    {
+      "number": "output002",
+      "start": 0.0,
+      "end": 3.6,
+      "text": " Or how can we tell whether or not it's even learning?"
+    },
+    {
+      "number": "output002",
+      "start": 3.6,
+      "end": 5.74,
+      "text": " So before we talk about the models,"
+    },
+    {
+      "number": "output002",
+      "start": 5.74,
+      "end": 9.48,
+      "text": " let's talk about how can we actually evaluate these models"
+    },
+    {
+      "number": "output002",
+      "start": 9.48,
+      "end": 11.76,
+      "text": " or how can we tell whether something is a good model"
+    },
+    {
+      "number": "output002",
+      "start": 11.76,
+      "end": 12.84,
+      "text": " or a bad model."
+    },
+    {
+      "number": "output002",
+      "start": 14.74,
+      "end": 18.32,
+      "text": " So let's take a look at this data set."
+    },
+    {
+      "number": "output002",
+      "start": 18.32,
+      "end": 22.96,
+      "text": " So this data set has, this is from a diabetes,"
+    },
+    {
+      "number": "output002",
+      "start": 22.96,
+      "end": 25.240000000000002,
+      "text": " a Pima Indian diabetes data set."
+    },
+    {
+      "number": "output002",
+      "start": 25.240000000000002,
+      "end": 27.96,
+      "text": " And here we have different number of pregnancies,"
+    },
+    {
+      "number": "output002",
+      "start": 27.96,
+      "end": 29.72,
+      "text": " different glucose levels, blood pressure,"
+    },
+    {
+      "number": "output002",
+      "start": 29.72,
+      "end": 33.199999999999996,
+      "text": " skin thickness, insulin, BMI, age,"
+    },
+    {
+      "number": "output002",
+      "start": 33.199999999999996,
+      "end": 35.56,
+      "text": " and then the outcome, whether or not they have diabetes."
+    },
+    {
+      "number": "output002",
+      "start": 35.56,
+      "end": 38.76,
+      "text": " One for they do, zero for they don't."
+    },
+    {
+      "number": "output002",
+      "start": 38.76,
+      "end": 43.76,
+      "text": " So here, all of these are quantitative features,"
+    },
+    {
+      "number": "output002",
+      "start": 44.96,
+      "end": 47.04,
+      "text": " because they're all on some scale."
+    },
+    {
+      "number": "output002",
+      "start": 48.76,
+      "end": 52.92,
+      "text": " So each row is a different sample in the data."
+    },
+    {
+      "number": "output002",
+      "start": 52.92,
+      "end": 56.16,
+      "text": " So it's a different example, it's one person's data"
+    },
+    {
+      "number": "output002",
+      "start": 56.16,
+      "end": 59.779999999999994,
+      "text": " and each row represents one person in this data set."
+    },
+    {
+      "number": "output002",
+      "start": 60.779999999999994,
+      "end": 65.32,
+      "text": " Now this column, each column represents a different feature."
+    },
+    {
+      "number": "output002",
+      "start": 65.32,
+      "end": 69.52,
+      "text": " So this one here is some measure of blood pressure levels."
+    },
+    {
+      "number": "output002",
+      "start": 71.12,
+      "end": 72.88,
+      "text": " And this one over here, as we mentioned,"
+    },
+    {
+      "number": "output002",
+      "start": 72.88,
+      "end": 74.17999999999999,
+      "text": " is the output label."
+    },
+    {
+      "number": "output002",
+      "start": 74.17999999999999,
+      "end": 77.44,
+      "text": " So this one is whether or not they have diabetes."
+    },
+    {
+      "number": "output002",
+      "start": 79.03999999999999,
+      "end": 81.4,
+      "text": " And as I mentioned, this is what we would call"
+    },
+    {
+      "number": "output002",
+      "start": 81.4,
+      "end": 85.0,
+      "text": " a feature vector, because these are all of our features"
+    },
+    {
+      "number": "output002",
+      "start": 85.04,
+      "end": 86.88,
+      "text": " in one sample."
+    },
+    {
+      "number": "output002",
+      "start": 88.16,
+      "end": 91.16,
+      "text": " And this is what's known as the target"
+    },
+    {
+      "number": "output002",
+      "start": 91.16,
+      "end": 94.18,
+      "text": " or the output for that feature vector."
+    },
+    {
+      "number": "output002",
+      "start": 94.18,
+      "end": 96.04,
+      "text": " That's what we're trying to predict."
+    },
+    {
+      "number": "output002",
+      "start": 97.32,
+      "end": 101.76,
+      "text": " And all of these together is our features matrix, X."
+    },
+    {
+      "number": "output002",
+      "start": 102.78,
+      "end": 107.78,
+      "text": " And over here, this is our labels or targets vector Y."
+    },
+    {
+      "number": "output002",
+      "start": 109.68,
+      "end": 112.3,
+      "text": " So I've condensed this to a chocolate bar"
+    },
+    {
+      "number": "output002",
+      "start": 112.34,
+      "end": 115.7,
+      "text": " to kind of talk about some of the other concepts"
+    },
+    {
+      "number": "output002",
+      "start": 115.7,
+      "end": 117.22,
+      "text": " in machine learning."
+    },
+    {
+      "number": "output002",
+      "start": 117.22,
+      "end": 121.78,
+      "text": " So over here, we have our X, our features matrix."
+    },
+    {
+      "number": "output002",
+      "start": 121.78,
+      "end": 124.39999999999999,
+      "text": " And over here, this is our label Y."
+    },
+    {
+      "number": "output002",
+      "start": 125.58,
+      "end": 130.57999999999998,
+      "text": " So each row of this will be fed into our model, right?"
+    },
+    {
+      "number": "output002",
+      "start": 131.14,
+      "end": 134.42,
+      "text": " And our model will make some sort of prediction."
+    },
+    {
+      "number": "output002",
+      "start": 134.42,
+      "end": 137.06,
+      "text": " And what we do is we compare that prediction"
+    },
+    {
+      "number": "output002",
+      "start": 137.06,
+      "end": 141.82,
+      "text": " to the actual value of Y that we have in our label data set,"
+    },
+    {
+      "number": "output002",
+      "start": 141.82,
+      "end": 144.14,
+      "text": " because that's the whole point of supervised learning"
+    },
+    {
+      "number": "output002",
+      "start": 144.14,
+      "end": 146.78,
+      "text": " is we can compare what our model is outputting"
+    },
+    {
+      "number": "output002",
+      "start": 146.78,
+      "end": 148.95999999999998,
+      "text": " to, oh, what is the truth actually?"
+    },
+    {
+      "number": "output002",
+      "start": 148.95999999999998,
+      "end": 151.42,
+      "text": " And then we can go back and we can adjust some things."
+    },
+    {
+      "number": "output002",
+      "start": 151.42,
+      "end": 153.98,
+      "text": " So that the next iteration, we get closer"
+    },
+    {
+      "number": "output002",
+      "start": 153.98,
+      "end": 156.54,
+      "text": " to what the true value is."
+    },
+    {
+      "number": "output002",
+      "start": 157.66,
+      "end": 160.7,
+      "text": " So that whole process here, the tinkering,"
+    },
+    {
+      "number": "output002",
+      "start": 160.7,
+      "end": 162.38,
+      "text": " that, okay, what's the difference?"
+    },
+    {
+      "number": "output002",
+      "start": 162.38,
+      "end": 164.26,
+      "text": " Where did we go wrong?"
+    },
+    {
+      "number": "output002",
+      "start": 164.26,
+      "end": 166.82,
+      "text": " That's what's known as training the model."
+    },
+    {
+      "number": "output002",
+      "start": 167.82,
+      "end": 171.5,
+      "text": " All right, so take this whole chunk right here."
+    },
+    {
+      "number": "output002",
+      "start": 171.5,
+      "end": 174.82,
+      "text": " Do we wanna really put our entire chocolate bar"
+    },
+    {
+      "number": "output002",
+      "start": 174.82,
+      "end": 177.32,
+      "text": " into the model to train our model?"
+    },
+    {
+      "number": "output002",
+      "start": 179.02,
+      "end": 179.98,
+      "text": " Not really, right?"
+    },
+    {
+      "number": "output002",
+      "start": 179.98,
+      "end": 183.42,
+      "text": " Because if we did that, then how do we know"
+    },
+    {
+      "number": "output002",
+      "start": 183.42,
+      "end": 187.1,
+      "text": " that our model can do well on new data"
+    },
+    {
+      "number": "output002",
+      "start": 187.1,
+      "end": 188.66,
+      "text": " that we haven't seen?"
+    },
+    {
+      "number": "output002",
+      "start": 188.66,
+      "end": 192.98,
+      "text": " Like if I were to create a model to predict"
+    },
+    {
+      "number": "output002",
+      "start": 192.98,
+      "end": 195.38,
+      "text": " whether or not someone has diabetes,"
+    },
+    {
+      "number": "output002",
+      "start": 196.26,
+      "end": 199.02,
+      "text": " let's say that I just train all my data"
+    },
+    {
+      "number": "output002",
+      "start": 199.02,
+      "end": 201.66,
+      "text": " and I see that all my training data does well,"
+    },
+    {
+      "number": "output002",
+      "start": 201.66,
+      "end": 204.26000000000002,
+      "text": " I go to some hospital and I'm like, here's my model."
+    },
+    {
+      "number": "output002",
+      "start": 204.26000000000002,
+      "end": 205.54000000000002,
+      "text": " I think you can use this to predict"
+    },
+    {
+      "number": "output002",
+      "start": 205.54000000000002,
+      "end": 206.94,
+      "text": " if somebody has diabetes."
+    },
+    {
+      "number": "output002",
+      "start": 207.94,
+      "end": 210.58,
+      "text": " Do we think that would be effective or not?"
+    },
+    {
+      "number": "output002",
+      "start": 212.3,
+      "end": 214.14000000000001,
+      "text": " Probably not, right?"
+    },
+    {
+      "number": "output002",
+      "start": 214.14000000000001,
+      "end": 219.14000000000001,
+      "text": " Because we haven't assessed how well"
+    },
+    {
+      "number": "output002",
+      "start": 220.02,
+      "end": 222.66000000000003,
+      "text": " our model can generalize."
+    },
+    {
+      "number": "output002",
+      "start": 222.66000000000003,
+      "end": 225.46,
+      "text": " Okay, it might do well after our model"
+    },
+    {
+      "number": "output002",
+      "start": 225.46,
+      "end": 227.86,
+      "text": " has seen this data over and over and over again,"
+    },
+    {
+      "number": "output002",
+      "start": 227.86,
+      "end": 228.92000000000002,
+      "text": " but what about new data?"
+    },
+    {
+      "number": "output002",
+      "start": 228.92,
+      "end": 231.95999999999998,
+      "text": " Can our model handle new data?"
+    },
+    {
+      "number": "output002",
+      "start": 231.95999999999998,
+      "end": 236.28,
+      "text": " Well, how do we get our model to assess that?"
+    },
+    {
+      "number": "output002",
+      "start": 237.23999999999998,
+      "end": 241.07999999999998,
+      "text": " So we actually break up our whole dataset that we have"
+    },
+    {
+      "number": "output002",
+      "start": 241.07999999999998,
+      "end": 243.35999999999999,
+      "text": " into three different types of datasets."
+    },
+    {
+      "number": "output002",
+      "start": 243.35999999999999,
+      "end": 245.35999999999999,
+      "text": " We call it the training dataset,"
+    },
+    {
+      "number": "output002",
+      "start": 245.35999999999999,
+      "end": 248.79999999999998,
+      "text": " the validation dataset, and the testing dataset."
+    },
+    {
+      "number": "output002",
+      "start": 248.79999999999998,
+      "end": 253.79999999999998,
+      "text": " And you might have 60% here, 20% and 20% or 80, 10 and 10."
+    },
+    {
+      "number": "output002",
+      "start": 255.07999999999998,
+      "end": 256.91999999999996,
+      "text": " It really depends on how many statistics you have."
+    },
+    {
+      "number": "output002",
+      "start": 256.92,
+      "end": 259.24,
+      "text": " I think either of those would be acceptable."
+    },
+    {
+      "number": "output002",
+      "start": 260.56,
+      "end": 263.44,
+      "text": " So what we do is then we feed the training dataset"
+    },
+    {
+      "number": "output002",
+      "start": 263.44,
+      "end": 264.84000000000003,
+      "text": " into our model."
+    },
+    {
+      "number": "output002",
+      "start": 264.84000000000003,
+      "end": 268.98,
+      "text": " We come up with, this might be a vector of predictions"
+    },
+    {
+      "number": "output002",
+      "start": 268.98,
+      "end": 273.20000000000005,
+      "text": " corresponding with each sample that we put into our model."
+    },
+    {
+      "number": "output002",
+      "start": 274.22,
+      "end": 276.16,
+      "text": " We figure out, okay, what's the difference"
+    },
+    {
+      "number": "output002",
+      "start": 276.16,
+      "end": 279.76,
+      "text": " between our prediction and the true values?"
+    },
+    {
+      "number": "output002",
+      "start": 279.76,
+      "end": 282.20000000000005,
+      "text": " This is something known as loss."
+    },
+    {
+      "number": "output002",
+      "start": 282.20000000000005,
+      "end": 284.40000000000003,
+      "text": " Loss is what's the difference here?"
+    },
+    {
+      "number": "output002",
+      "start": 284.4,
+      "end": 286.47999999999996,
+      "text": " And some numerical quantity, of course."
+    },
+    {
+      "number": "output002",
+      "start": 288.44,
+      "end": 290.15999999999997,
+      "text": " And then we make adjustments."
+    },
+    {
+      "number": "output002",
+      "start": 290.15999999999997,
+      "end": 292.03999999999996,
+      "text": " And that's what we call training."
+    },
+    {
+      "number": "output002",
+      "start": 294.38,
+      "end": 298.52,
+      "text": " So then once we've made a bunch of adjustments,"
+    },
+    {
+      "number": "output002",
+      "start": 298.52,
+      "end": 302.64,
+      "text": " we can put our validation set through this model."
+    },
+    {
+      "number": "output002",
+      "start": 302.64,
+      "end": 306.88,
+      "text": " And the validation set is kind of used as a reality check"
+    },
+    {
+      "number": "output002",
+      "start": 306.88,
+      "end": 310.59999999999997,
+      "text": " during or after training to ensure"
+    },
+    {
+      "number": "output002",
+      "start": 310.59999999999997,
+      "end": 314.26,
+      "text": " that the model can handle unseen data still."
+    },
+    {
+      "number": "output002",
+      "start": 314.26,
+      "end": 316.38,
+      "text": " So every single time after we train one iteration,"
+    },
+    {
+      "number": "output002",
+      "start": 316.38,
+      "end": 318.76,
+      "text": " we might stick the validation set in"
+    },
+    {
+      "number": "output002",
+      "start": 318.76,
+      "end": 321.21999999999997,
+      "text": " and see, hey, what's the loss there?"
+    },
+    {
+      "number": "output002",
+      "start": 321.21999999999997,
+      "end": 322.98,
+      "text": " And then after our training's over,"
+    },
+    {
+      "number": "output002",
+      "start": 322.98,
+      "end": 325.78,
+      "text": " we can assess the validation set and ask,"
+    },
+    {
+      "number": "output002",
+      "start": 325.78,
+      "end": 327.62,
+      "text": " hey, what's the loss there?"
+    },
+    {
+      "number": "output002",
+      "start": 327.62,
+      "end": 331.09999999999997,
+      "text": " But one key difference here is that we don't have"
+    },
+    {
+      "number": "output002",
+      "start": 331.09999999999997,
+      "end": 332.3,
+      "text": " that training step."
+    },
+    {
+      "number": "output002",
+      "start": 332.3,
+      "end": 335.94,
+      "text": " This loss never gets fed back into the model, right?"
+    },
+    {
+      "number": "output002",
+      "start": 335.94,
+      "end": 338.94,
+      "text": " That feedback loop is not closed."
+    },
+    {
+      "number": "output002",
+      "start": 338.94,
+      "end": 341.9,
+      "text": " All right, so let's talk about loss really quickly."
+    },
+    {
+      "number": "output002",
+      "start": 342.9,
+      "end": 345.46,
+      "text": " So here I have four different types of models."
+    },
+    {
+      "number": "output002",
+      "start": 345.46,
+      "end": 348.38,
+      "text": " I have some sort of data that's being fed into the model"
+    },
+    {
+      "number": "output002",
+      "start": 348.38,
+      "end": 349.9,
+      "text": " and then some output."
+    },
+    {
+      "number": "output002",
+      "start": 350.85999999999996,
+      "end": 355.14,
+      "text": " Okay, so this output here is pretty far from,"
+    },
+    {
+      "number": "output002",
+      "start": 355.14,
+      "end": 358.14,
+      "text": " you know, this truth that we want."
+    },
+    {
+      "number": "output002",
+      "start": 358.14,
+      "end": 361.06,
+      "text": " And so this loss is going to be high."
+    },
+    {
+      "number": "output002",
+      "start": 362.17999999999995,
+      "end": 366.02,
+      "text": " In model B, again, this is pretty far from what we want."
+    },
+    {
+      "number": "output002",
+      "start": 366.02,
+      "end": 367.53999999999996,
+      "text": " So this loss is also gonna be high."
+    },
+    {
+      "number": "output002",
+      "start": 367.53999999999996,
+      "end": 368.85999999999996,
+      "text": " Let's give it 1.5."
+    },
+    {
+      "number": "output002",
+      "start": 369.86,
+      "end": 372.86,
+      "text": " Now this one here, it's pretty close."
+    },
+    {
+      "number": "output002",
+      "start": 372.86,
+      "end": 376.18,
+      "text": " I mean, maybe not almost, but pretty close to this one."
+    },
+    {
+      "number": "output002",
+      "start": 376.18,
+      "end": 379.1,
+      "text": " So that might have a loss of 0.5."
+    },
+    {
+      "number": "output002",
+      "start": 379.1,
+      "end": 383.3,
+      "text": " And then this one here is maybe further than this,"
+    },
+    {
+      "number": "output002",
+      "start": 383.3,
+      "end": 385.38,
+      "text": " but still better than these two."
+    },
+    {
+      "number": "output002",
+      "start": 385.38,
+      "end": 387.46000000000004,
+      "text": " So that loss might be 0.9."
+    },
+    {
+      "number": "output002",
+      "start": 388.46000000000004,
+      "end": 391.7,
+      "text": " Okay, so which of these model performs the best?"
+    },
+    {
+      "number": "output002",
+      "start": 391.7,
+      "end": 394.7,
+      "text": " Well, model C has the smallest loss."
+    },
+    {
+      "number": "output002",
+      "start": 394.7,
+      "end": 396.94,
+      "text": " So it's probably model C."
+    },
+    {
+      "number": "output002",
+      "start": 397.06,
+      "end": 399.54,
+      "text": " Okay, now let's take model C after, you know,"
+    },
+    {
+      "number": "output002",
+      "start": 399.54,
+      "end": 402.54,
+      "text": " we've come up with all these models and we've seen,"
+    },
+    {
+      "number": "output002",
+      "start": 402.54,
+      "end": 404.86,
+      "text": " okay, model C is probably the best model."
+    },
+    {
+      "number": "output002",
+      "start": 406.06,
+      "end": 409.98,
+      "text": " We take model C and we run our test set through this model."
+    },
+    {
+      "number": "output002",
+      "start": 409.98,
+      "end": 412.7,
+      "text": " And this test set is used as a final check"
+    },
+    {
+      "number": "output002",
+      "start": 412.7,
+      "end": 417.18,
+      "text": " to see how generalizable that chosen model is."
+    },
+    {
+      "number": "output002",
+      "start": 417.18,
+      "end": 420.98,
+      "text": " So if I, you know, finish training my diabetes dataset,"
+    },
+    {
+      "number": "output002",
+      "start": 420.98,
+      "end": 423.62,
+      "text": " then I could run it through some chunk of the data"
+    },
+    {
+      "number": "output002",
+      "start": 423.62,
+      "end": 425.58,
+      "text": " and I can say, oh, okay,"
+    },
+    {
+      "number": "output002",
+      "start": 425.58,
+      "end": 431.26,
+      "text": " this is how it perform on data that it's never seen before"
+    },
+    {
+      "number": "output002",
+      "start": 431.26,
+      "end": 433.9,
+      "text": " at any point during the training process."
+    },
+    {
+      "number": "output002",
+      "start": 433.9,
+      "end": 438.9,
+      "text": " Okay, and that loss, that's the final reported performance"
+    },
+    {
+      "number": "output002",
+      "start": 439.65999999999997,
+      "end": 444.06,
+      "text": " of my test set, or this would be the final reported"
+    },
+    {
+      "number": "output002",
+      "start": 444.06,
+      "end": 445.86,
+      "text": " performance of my model."
+    },
+    {
+      "number": "output002",
+      "start": 447.06,
+      "end": 452.06,
+      "text": " Okay, so let's talk about this thing called loss"
+    },
+    {
+      "number": "output002",
+      "start": 452.21999999999997,
+      "end": 455.53999999999996,
+      "text": " because I think I kind of just glossed over it, right?"
+    },
+    {
+      "number": "output002",
+      "start": 455.85999999999996,
+      "end": 458.97999999999996,
+      "text": " So loss is the difference between your prediction"
+    },
+    {
+      "number": "output002",
+      "start": 458.97999999999996,
+      "end": 461.9,
+      "text": " and the actual like label."
+    },
+    {
+      "number": "output002",
+      "start": 463.21999999999997,
+      "end": 466.38,
+      "text": " So this would give a slightly higher loss than this."
+    },
+    {
+      "number": "output002",
+      "start": 467.34,
+      "end": 470.65999999999997,
+      "text": " And this would even give a higher loss"
+    },
+    {
+      "number": "output002",
+      "start": 470.65999999999997,
+      "end": 473.62,
+      "text": " because it's even more off."
+    },
+    {
+      "number": "output002",
+      "start": 473.62,
+      "end": 475.53999999999996,
+      "text": " In computer science, we like formulas, right?"
+    },
+    {
+      "number": "output002",
+      "start": 475.53999999999996,
+      "end": 479.62,
+      "text": " We like formulaic ways of describing things."
+    },
+    {
+      "number": "output002",
+      "start": 479.62,
+      "end": 482.26,
+      "text": " So here are some examples of loss functions"
+    },
+    {
+      "number": "output002",
+      "start": 482.26,
+      "end": 484.53999999999996,
+      "text": " and how we can actually come up with numbers."
+    },
+    {
+      "number": "output002",
+      "start": 485.46000000000004,
+      "end": 488.14000000000004,
+      "text": " This here is known as L1 loss."
+    },
+    {
+      "number": "output002",
+      "start": 488.14000000000004,
+      "end": 491.70000000000005,
+      "text": " And basically L1 loss just takes the absolute value"
+    },
+    {
+      "number": "output002",
+      "start": 491.70000000000005,
+      "end": 496.5,
+      "text": " of whatever your, you know, real value is,"
+    },
+    {
+      "number": "output002",
+      "start": 496.5,
+      "end": 498.66,
+      "text": " whatever the real output label is,"
+    },
+    {
+      "number": "output002",
+      "start": 498.66,
+      "end": 501.5,
+      "text": " subtracts the predicted value"
+    },
+    {
+      "number": "output002",
+      "start": 501.5,
+      "end": 504.78000000000003,
+      "text": " and takes the absolute value of that, okay?"
+    },
+    {
+      "number": "output002",
+      "start": 504.78000000000003,
+      "end": 508.98,
+      "text": " So the absolute value is a function"
+    },
+    {
+      "number": "output002",
+      "start": 508.98,
+      "end": 510.62,
+      "text": " that looks something like this."
+    },
+    {
+      "number": "output002",
+      "start": 510.62,
+      "end": 515.62,
+      "text": " So the further off you are, the greater your losses, right?"
+    },
+    {
+      "number": "output002",
+      "start": 516.1,
+      "end": 517.26,
+      "text": " In either direction."
+    },
+    {
+      "number": "output002",
+      "start": 517.26,
+      "end": 521.86,
+      "text": " So if your real value is off from your predicted value"
+    },
+    {
+      "number": "output002",
+      "start": 521.86,
+      "end": 525.9,
+      "text": " by 10, then your loss for that point would be 10."
+    },
+    {
+      "number": "output002",
+      "start": 525.9,
+      "end": 527.38,
+      "text": " And then this sum here just means,"
+    },
+    {
+      "number": "output002",
+      "start": 527.38,
+      "end": 530.58,
+      "text": " hey, we're taking all the points in our data set"
+    },
+    {
+      "number": "output002",
+      "start": 530.58,
+      "end": 532.42,
+      "text": " and we're trying to figure out the sum"
+    },
+    {
+      "number": "output002",
+      "start": 532.42,
+      "end": 534.22,
+      "text": " of how far everything is."
+    },
+    {
+      "number": "output002",
+      "start": 536.1800000000001,
+      "end": 538.86,
+      "text": " Now we also have something called L2 loss."
+    },
+    {
+      "number": "output002",
+      "start": 538.86,
+      "end": 541.66,
+      "text": " So this loss function is quadratic,"
+    },
+    {
+      "number": "output002",
+      "start": 541.66,
+      "end": 544.0600000000001,
+      "text": " which means that if it's close,"
+    },
+    {
+      "number": "output002",
+      "start": 544.0600000000001,
+      "end": 546.14,
+      "text": " the penalty is very minimal."
+    },
+    {
+      "number": "output002",
+      "start": 546.14,
+      "end": 548.7,
+      "text": " And if it's off by a lot,"
+    },
+    {
+      "number": "output002",
+      "start": 548.7,
+      "end": 553.02,
+      "text": " then the penalty is much, much higher, okay?"
+    },
+    {
+      "number": "output002",
+      "start": 553.02,
+      "end": 555.1,
+      "text": " And this instead of the absolute value,"
+    },
+    {
+      "number": "output002",
+      "start": 555.1,
+      "end": 559.94,
+      "text": " we just square the difference between the two."
+    },
+    {
+      "number": "output002",
+      "start": 563.08,
+      "end": 567.02,
+      "text": " Now there's also something called binary cross entropy loss."
+    },
+    {
+      "number": "output002",
+      "start": 567.02,
+      "end": 569.1,
+      "text": " It looks something like this"
+    },
+    {
+      "number": "output002",
+      "start": 569.1,
+      "end": 572.02,
+      "text": " and this is for binary classification."
+    },
+    {
+      "number": "output002",
+      "start": 572.02,
+      "end": 574.56,
+      "text": " This might be the loss that we use."
+    },
+    {
+      "number": "output002",
+      "start": 574.56,
+      "end": 576.46,
+      "text": " So this loss, you know,"
+    },
+    {
+      "number": "output002",
+      "start": 576.46,
+      "end": 579.6,
+      "text": " I'm not gonna really go through it too much,"
+    },
+    {
+      "number": "output002",
+      "start": 579.6,
+      "end": 582.18,
+      "text": " but you just need to know that loss decreases"
+    },
+    {
+      "number": "output002",
+      "start": 582.18,
+      "end": 584.4,
+      "text": " as the performance gets better."
+    },
+    {
+      "number": "output002",
+      "start": 587.26,
+      "end": 591.02,
+      "text": " So there are some other measures of performance as well."
+    },
+    {
+      "number": "output002",
+      "start": 591.02,
+      "end": 594.02,
+      "text": " So for example, accuracy, what is accuracy?"
+    },
+    {
+      "number": "output002",
+      "start": 595.02,
+      "end": 597.62,
+      "text": " So let's say that these are pictures"
+    },
+    {
+      "number": "output002",
+      "start": 597.62,
+      "end": 600.18,
+      "text": " that I'm feeding my model, okay?"
+    }
+  ],
+  "full_text": " Or how can we tell whether or not it's even learning? So before we talk about the models, let's talk about how can we actually evaluate these models or how can we tell whether something is a good model or a bad model. So let's take a look at this data set. So this data set has, this is from a diabetes, a Pima Indian diabetes data set. And here we have different number of pregnancies, different glucose levels, blood pressure, skin thickness, insulin, BMI, age, and then the outcome, whether or not they have diabetes. One for they do, zero for they don't. So here, all of these are quantitative features, because they're all on some scale. So each row is a different sample in the data. So it's a different example, it's one person's data and each row represents one person in this data set. Now this column, each column represents a different feature. So this one here is some measure of blood pressure levels. And this one over here, as we mentioned, is the output label. So this one is whether or not they have diabetes. And as I mentioned, this is what we would call a feature vector, because these are all of our features in one sample. And this is what's known as the target or the output for that feature vector. That's what we're trying to predict. And all of these together is our features matrix, X. And over here, this is our labels or targets vector Y. So I've condensed this to a chocolate bar to kind of talk about some of the other concepts in machine learning. So over here, we have our X, our features matrix. And over here, this is our label Y. So each row of this will be fed into our model, right? And our model will make some sort of prediction. And what we do is we compare that prediction to the actual value of Y that we have in our label data set, because that's the whole point of supervised learning is we can compare what our model is outputting to, oh, what is the truth actually? And then we can go back and we can adjust some things. So that the next iteration, we get closer to what the true value is. So that whole process here, the tinkering, that, okay, what's the difference? Where did we go wrong? That's what's known as training the model. All right, so take this whole chunk right here. Do we wanna really put our entire chocolate bar into the model to train our model? Not really, right? Because if we did that, then how do we know that our model can do well on new data that we haven't seen? Like if I were to create a model to predict whether or not someone has diabetes, let's say that I just train all my data and I see that all my training data does well, I go to some hospital and I'm like, here's my model. I think you can use this to predict if somebody has diabetes. Do we think that would be effective or not? Probably not, right? Because we haven't assessed how well our model can generalize. Okay, it might do well after our model has seen this data over and over and over again, but what about new data? Can our model handle new data? Well, how do we get our model to assess that? So we actually break up our whole dataset that we have into three different types of datasets. We call it the training dataset, the validation dataset, and the testing dataset. And you might have 60% here, 20% and 20% or 80, 10 and 10. It really depends on how many statistics you have. I think either of those would be acceptable. So what we do is then we feed the training dataset into our model. We come up with, this might be a vector of predictions corresponding with each sample that we put into our model. We figure out, okay, what's the difference between our prediction and the true values? This is something known as loss. Loss is what's the difference here? And some numerical quantity, of course. And then we make adjustments. And that's what we call training. So then once we've made a bunch of adjustments, we can put our validation set through this model. And the validation set is kind of used as a reality check during or after training to ensure that the model can handle unseen data still. So every single time after we train one iteration, we might stick the validation set in and see, hey, what's the loss there? And then after our training's over, we can assess the validation set and ask, hey, what's the loss there? But one key difference here is that we don't have that training step. This loss never gets fed back into the model, right? That feedback loop is not closed. All right, so let's talk about loss really quickly. So here I have four different types of models. I have some sort of data that's being fed into the model and then some output. Okay, so this output here is pretty far from, you know, this truth that we want. And so this loss is going to be high. In model B, again, this is pretty far from what we want. So this loss is also gonna be high. Let's give it 1.5. Now this one here, it's pretty close. I mean, maybe not almost, but pretty close to this one. So that might have a loss of 0.5. And then this one here is maybe further than this, but still better than these two. So that loss might be 0.9. Okay, so which of these model performs the best? Well, model C has the smallest loss. So it's probably model C. Okay, now let's take model C after, you know, we've come up with all these models and we've seen, okay, model C is probably the best model. We take model C and we run our test set through this model. And this test set is used as a final check to see how generalizable that chosen model is. So if I, you know, finish training my diabetes dataset, then I could run it through some chunk of the data and I can say, oh, okay, this is how it perform on data that it's never seen before at any point during the training process. Okay, and that loss, that's the final reported performance of my test set, or this would be the final reported performance of my model. Okay, so let's talk about this thing called loss because I think I kind of just glossed over it, right? So loss is the difference between your prediction and the actual like label. So this would give a slightly higher loss than this. And this would even give a higher loss because it's even more off. In computer science, we like formulas, right? We like formulaic ways of describing things. So here are some examples of loss functions and how we can actually come up with numbers. This here is known as L1 loss. And basically L1 loss just takes the absolute value of whatever your, you know, real value is, whatever the real output label is, subtracts the predicted value and takes the absolute value of that, okay? So the absolute value is a function that looks something like this. So the further off you are, the greater your losses, right? In either direction. So if your real value is off from your predicted value by 10, then your loss for that point would be 10. And then this sum here just means, hey, we're taking all the points in our data set and we're trying to figure out the sum of how far everything is. Now we also have something called L2 loss. So this loss function is quadratic, which means that if it's close, the penalty is very minimal. And if it's off by a lot, then the penalty is much, much higher, okay? And this instead of the absolute value, we just square the difference between the two. Now there's also something called binary cross entropy loss. It looks something like this and this is for binary classification. This might be the loss that we use. So this loss, you know, I'm not gonna really go through it too much, but you just need to know that loss decreases as the performance gets better. So there are some other measures of performance as well. So for example, accuracy, what is accuracy? So let's say that these are pictures that I'm feeding my model, okay?"
+}

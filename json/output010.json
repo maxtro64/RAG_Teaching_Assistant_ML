@@ -1,0 +1,755 @@
+{
+  "chunks": [
+    {
+      "number": "output010",
+      "start": 0.0,
+      "end": 4.36,
+      "text": " sort of hidden layer and then all these arrows point to some sort of output layer."
+    },
+    {
+      "number": "output010",
+      "start": 5.4,
+      "end": 6.96,
+      "text": " So what is what does all this mean?"
+    },
+    {
+      "number": "output010",
+      "start": 8.040000000000001,
+      "end": 12.280000000000001,
+      "text": " Each of these layers in here, this is something known as a neuron."
+    },
+    {
+      "number": "output010",
+      "start": 13.36,
+      "end": 16.88,
+      "text": " Okay, so that's a neuron in a neural net."
+    },
+    {
+      "number": "output010",
+      "start": 17.32,
+      "end": 20.76,
+      "text": " These are all of our features that we're inputting into the neural net."
+    },
+    {
+      "number": "output010",
+      "start": 20.76,
+      "end": 24.48,
+      "text": " So that might be X zero X one all the way through XN."
+    },
+    {
+      "number": "output010",
+      "start": 25.240000000000002,
+      "end": 25.68,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 25.8,
+      "end": 28.12,
+      "text": " And these are the features that we talked about there."
+    },
+    {
+      "number": "output010",
+      "start": 28.12,
+      "end": 33.36,
+      "text": " They might be, you know, the pregnancy, the BMI, the age, etc."
+    },
+    {
+      "number": "output010",
+      "start": 34.44,
+      "end": 37.88,
+      "text": " Now, all of these get weighted by some value."
+    },
+    {
+      "number": "output010",
+      "start": 38.4,
+      "end": 43.44,
+      "text": " So they are multiplied by some W number that applies to that one specific category,"
+    },
+    {
+      "number": "output010",
+      "start": 43.44,
+      "end": 44.760000000000005,
+      "text": " that one specific feature."
+    },
+    {
+      "number": "output010",
+      "start": 45.16,
+      "end": 50.760000000000005,
+      "text": " So these could get multiplied and the sum of all of these goes into that neuron."
+    },
+    {
+      "number": "output010",
+      "start": 51.64,
+      "end": 57.88,
+      "text": " Okay, so basically I'm taking W zero times X zero and then I'm adding X one times W one"
+    },
+    {
+      "number": "output010",
+      "start": 57.88,
+      "end": 60.96,
+      "text": " and then I'm adding X two times W two, etc."
+    },
+    {
+      "number": "output010",
+      "start": 60.96,
+      "end": 66.68,
+      "text": " All the way to XN times WN and that's getting input into the neuron."
+    },
+    {
+      "number": "output010",
+      "start": 67.48,
+      "end": 71.56,
+      "text": " Now I'm also adding this bias term, which just means, okay, I might want to shift"
+    },
+    {
+      "number": "output010",
+      "start": 71.56,
+      "end": 72.8,
+      "text": " this by a little bit."
+    },
+    {
+      "number": "output010",
+      "start": 72.8,
+      "end": 77.2,
+      "text": " So I might add five or I might add 0.1 or I might subtract a hundred."
+    },
+    {
+      "number": "output010",
+      "start": 77.2,
+      "end": 77.72,
+      "text": " I don't know."
+    },
+    {
+      "number": "output010",
+      "start": 78.16,
+      "end": 84.48,
+      "text": " But we're going to add this bias term and the output of all these things."
+    },
+    {
+      "number": "output010",
+      "start": 84.48,
+      "end": 91.24000000000001,
+      "text": " So the sum of this, this, this and this go into something known as an activation function."
+    },
+    {
+      "number": "output010",
+      "start": 91.28,
+      "end": 91.76,
+      "text": " Okay."
+    },
+    {
+      "number": "output010",
+      "start": 92.48,
+      "end": 96.72,
+      "text": " And then after applying this activation function, we get an output."
+    },
+    {
+      "number": "output010",
+      "start": 97.56,
+      "end": 100.32000000000001,
+      "text": " And this is what a neuron would look like."
+    },
+    {
+      "number": "output010",
+      "start": 102.04,
+      "end": 104.60000000000001,
+      "text": " Now whole network of them would look something like this."
+    },
+    {
+      "number": "output010",
+      "start": 105.96000000000001,
+      "end": 108.76,
+      "text": " So I kind of gloss over this activation function."
+    },
+    {
+      "number": "output010",
+      "start": 109.2,
+      "end": 110.72,
+      "text": " What exactly is that?"
+    },
+    {
+      "number": "output010",
+      "start": 111.72,
+      "end": 114.2,
+      "text": " This is how a neural net looks like."
+    },
+    {
+      "number": "output010",
+      "start": 114.44,
+      "end": 119.28,
+      "text": " If we have all our inputs here and let's say all of these arrows represent some sort of addition."
+    },
+    {
+      "number": "output010",
+      "start": 120.68,
+      "end": 121.16,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 121.68,
+      "end": 125.96,
+      "text": " Then what's going on is we're just adding a bunch of times."
+    },
+    {
+      "number": "output010",
+      "start": 126.6,
+      "end": 126.92,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 126.92,
+      "end": 132.2,
+      "text": " We're adding the some sort of weight times these input layer a bunch of times."
+    },
+    {
+      "number": "output010",
+      "start": 132.24,
+      "end": 140.44,
+      "text": " And then if we were to go back and factor that all out, then this entire neural net is just a linear"
+    },
+    {
+      "number": "output010",
+      "start": 140.56,
+      "end": 147.04,
+      "text": " combination of these input layers, which I don't know about you, but that just seems kind of useless."
+    },
+    {
+      "number": "output010",
+      "start": 147.04,
+      "end": 147.28,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 147.28,
+      "end": 150.12,
+      "text": " Because we could literally just write that out in a formula."
+    },
+    {
+      "number": "output010",
+      "start": 150.12,
+      "end": 153.28,
+      "text": " Why would we need to set up this entire neural network?"
+    },
+    {
+      "number": "output010",
+      "start": 153.28,
+      "end": 154.56,
+      "text": " We wouldn't."
+    },
+    {
+      "number": "output010",
+      "start": 155.88,
+      "end": 158.4,
+      "text": " So the activation function is introduced."
+    },
+    {
+      "number": "output010",
+      "start": 158.72,
+      "end": 158.92,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 158.92,
+      "end": 162.64,
+      "text": " So without an activation function, this just becomes a linear model."
+    },
+    {
+      "number": "output010",
+      "start": 164.56,
+      "end": 167.32,
+      "text": " An activation function might look something like this."
+    },
+    {
+      "number": "output010",
+      "start": 167.56,
+      "end": 169.68,
+      "text": " And as you can tell, these are not linear."
+    },
+    {
+      "number": "output010",
+      "start": 170.0,
+      "end": 176.07999999999998,
+      "text": " And the reason why we introduce these is so that our entire model doesn't collapse on itself and become a linear model."
+    },
+    {
+      "number": "output010",
+      "start": 177.51999999999998,
+      "end": 180.28,
+      "text": " So over here, this is something known as a sigmoid function."
+    },
+    {
+      "number": "output010",
+      "start": 180.28,
+      "end": 181.84,
+      "text": " It runs between zero and one."
+    },
+    {
+      "number": "output010",
+      "start": 182.51999999999998,
+      "end": 185.35999999999999,
+      "text": " Tanch runs between negative one all the way to one."
+    },
+    {
+      "number": "output010",
+      "start": 185.76,
+      "end": 192.68,
+      "text": " And this is Relu, which anything less than zero is zero and then anything greater than zero is linear."
+    },
+    {
+      "number": "output010",
+      "start": 193.44,
+      "end": 201.0,
+      "text": " So with these activation functions, every single output of a neuron is no longer just the linear combination of these."
+    },
+    {
+      "number": "output010",
+      "start": 201.0,
+      "end": 212.04000000000002,
+      "text": " It's some sort of altered linear state, which means that the input into the next neuron is, you know, it doesn't, it doesn't collapse on itself."
+    },
+    {
+      "number": "output010",
+      "start": 212.04000000000002,
+      "end": 216.60000000000002,
+      "text": " It doesn't become linear because we've introduced all of these nonlinearities."
+    },
+    {
+      "number": "output010",
+      "start": 217.6,
+      "end": 221.4,
+      "text": " So this is a training set, the model, the loss, right?"
+    },
+    {
+      "number": "output010",
+      "start": 221.4,
+      "end": 231.95999999999998,
+      "text": " And then we do this thing called training where we have to feed the loss back into the model and make certain adjustments to the model to improve this predicted output."
+    },
+    {
+      "number": "output010",
+      "start": 233.95999999999998,
+      "end": 235.76,
+      "text": " Let's talk a little bit about the training."
+    },
+    {
+      "number": "output010",
+      "start": 235.76,
+      "end": 238.16,
+      "text": " What exactly goes on during that step?"
+    },
+    {
+      "number": "output010",
+      "start": 239.48,
+      "end": 243.12,
+      "text": " Let's go back and take a look at our L2 loss function."
+    },
+    {
+      "number": "output010",
+      "start": 243.12,
+      "end": 245.72,
+      "text": " This is what our L2 loss function looks like."
+    },
+    {
+      "number": "output010",
+      "start": 245.72,
+      "end": 248.28,
+      "text": " It's a quadratic formula, right?"
+    },
+    {
+      "number": "output010",
+      "start": 250.04,
+      "end": 254.24,
+      "text": " Well, up here, the error is really, really, really, really large."
+    },
+    {
+      "number": "output010",
+      "start": 255.44,
+      "end": 260.64,
+      "text": " And our goal is to get somewhere down here where the loss is decreased, right?"
+    },
+    {
+      "number": "output010",
+      "start": 260.64,
+      "end": 265.24,
+      "text": " Because that means that our predicted value is closer to our true value."
+    },
+    {
+      "number": "output010",
+      "start": 267.24,
+      "end": 270.28000000000003,
+      "text": " So that means that we want to go this way."
+    },
+    {
+      "number": "output010",
+      "start": 270.4,
+      "end": 271.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output010",
+      "start": 272.4,
+      "end": 280.84,
+      "text": " And thanks to a lot of properties of math, something that we can do is called gradient descent in order to follow this slope down this way."
+    },
+    {
+      "number": "output010",
+      "start": 282.32,
+      "end": 289.0,
+      "text": " This quadratic is, it has different slopes with respect to some value."
+    },
+    {
+      "number": "output010",
+      "start": 289.0,
+      "end": 290.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output010",
+      "start": 290.0,
+      "end": 293.0,
+      "text": " So, let's take a look at our L2 loss function."
+    },
+    {
+      "number": "output010",
+      "start": 293.0,
+      "end": 298.92,
+      "text": " It has different slopes with respect to some value."
+    },
+    {
+      "number": "output010",
+      "start": 299.36,
+      "end": 299.72,
+      "text": " Okay."
+    },
+    {
+      "number": "output010",
+      "start": 299.72,
+      "end": 309.44,
+      "text": " So the loss with respect to some weight, W0 versus W1 versus WN, they might all be different."
+    },
+    {
+      "number": "output010",
+      "start": 310.44,
+      "end": 310.72,
+      "text": " Right."
+    },
+    {
+      "number": "output010",
+      "start": 310.72,
+      "end": 317.32,
+      "text": " So some way that I kind of think about it is, to what extent is this value contributing to our loss?"
+    },
+    {
+      "number": "output010",
+      "start": 317.68,
+      "end": 322.92,
+      "text": " And we can actually figure that out through some calculus, which we're not going to touch up on in,"
+    },
+    {
+      "number": "output010",
+      "start": 323.12,
+      "end": 324.4,
+      "text": " in this specific course."
+    },
+    {
+      "number": "output010",
+      "start": 324.4,
+      "end": 334.72,
+      "text": " But if you want to learn more about neural nets, you should probably also learn some calculus and figure out what exactly back propagation is doing in order to actually calculate,"
+    },
+    {
+      "number": "output010",
+      "start": 335.08,
+      "end": 337.56,
+      "text": " you know, how much do we have to back step by?"
+    },
+    {
+      "number": "output010",
+      "start": 338.44,
+      "end": 343.96,
+      "text": " So the thing is here, you might notice that this follows this curve at all of these different points."
+    },
+    {
+      "number": "output010",
+      "start": 344.32,
+      "end": 349.88,
+      "text": " And the closer we get to the bottom, the smaller this step becomes."
+    },
+    {
+      "number": "output010",
+      "start": 350.88,
+      "end": 352.08,
+      "text": " Now stick with me here."
+    },
+    {
+      "number": "output010",
+      "start": 352.96,
+      "end": 357.84,
+      "text": " So my new value, this is what we call a weight update."
+    },
+    {
+      "number": "output010",
+      "start": 357.84,
+      "end": 363.52,
+      "text": " I'm going to take W0 and I'm going to set some new value for W0."
+    },
+    {
+      "number": "output010",
+      "start": 364.15999999999997,
+      "end": 376.84,
+      "text": " And what I'm going to set for that is the old value of W0 plus some factor, which I'll just call alpha for now, times whatever this arrow is."
+    },
+    {
+      "number": "output010",
+      "start": 376.96,
+      "end": 386.47999999999996,
+      "text": " So that's basically saying, OK, take our old W0, our old weight and just decrease it this way."
+    },
+    {
+      "number": "output010",
+      "start": 386.56,
+      "end": 389.2,
+      "text": " So I guess increase it in this direction, right?"
+    },
+    {
+      "number": "output010",
+      "start": 389.2,
+      "end": 390.88,
+      "text": " Like take a step in this direction."
+    },
+    {
+      "number": "output010",
+      "start": 391.2,
+      "end": 394.71999999999997,
+      "text": " But this alpha here is telling us, OK, don't don't take a huge step, right?"
+    },
+    {
+      "number": "output010",
+      "start": 394.71999999999997,
+      "end": 399.28,
+      "text": " Just in case we're wrong, take a small step, take a small step in that direction, see if we get any closer."
+    },
+    {
+      "number": "output010",
+      "start": 400.88,
+      "end": 406.71999999999997,
+      "text": " And for those of you who, you know, do want to look more into the mathematics of things, the reason why I use a"
+    },
+    {
+      "number": "output010",
+      "start": 406.72,
+      "end": 410.72,
+      "text": " plus here is because this here is the negative gradient, right?"
+    },
+    {
+      "number": "output010",
+      "start": 410.76000000000005,
+      "end": 414.88000000000005,
+      "text": " If this were just the if you were to use the actual gradient, this should be a minus."
+    },
+    {
+      "number": "output010",
+      "start": 416.92,
+      "end": 420.04,
+      "text": " Now, this alpha is something that we call the learning rate."
+    },
+    {
+      "number": "output010",
+      "start": 420.56,
+      "end": 424.56,
+      "text": " OK, and that adjusts how quickly we're taking steps."
+    },
+    {
+      "number": "output010",
+      "start": 424.96000000000004,
+      "end": 433.12,
+      "text": " And that might, you know, tell our that that will ultimately control how long it takes for our neural net to converge."
+    },
+    {
+      "number": "output010",
+      "start": 433.72,
+      "end": 436.36,
+      "text": " Or sometimes if you set it too high, it might even diverge."
+    },
+    {
+      "number": "output010",
+      "start": 437.44000000000005,
+      "end": 446.72,
+      "text": " But with all of these weights, so here I have W0, W1 and then Wn, we make the same update to all of them after we calculate"
+    },
+    {
+      "number": "output010",
+      "start": 447.68,
+      "end": 452.48,
+      "text": " the loss, the gradient of the loss with respect to that weight."
+    },
+    {
+      "number": "output010",
+      "start": 453.72,
+      "end": 455.68,
+      "text": " So that's how back propagation works."
+    },
+    {
+      "number": "output010",
+      "start": 457.12,
+      "end": 464.68,
+      "text": " And that is everything that's going on here after we calculate the loss, we're calculating gradients, making adjustments in the model."
+    },
+    {
+      "number": "output010",
+      "start": 464.68,
+      "end": 469.08,
+      "text": " So we're setting all the all the weights to something adjusted slightly."
+    },
+    {
+      "number": "output010",
+      "start": 470.6,
+      "end": 476.8,
+      "text": " And then we're saying, OK, let's take the training set and run it through the model again and go through this loop all over again."
+    },
+    {
+      "number": "output010",
+      "start": 477.0,
+      "end": 482.48,
+      "text": " So for machine learning, we already have seen some libraries that we use, right?"
+    },
+    {
+      "number": "output010",
+      "start": 482.48,
+      "end": 484.12,
+      "text": " We've already seen SK learn."
+    },
+    {
+      "number": "output010",
+      "start": 485.24,
+      "end": 489.04,
+      "text": " But when we start going into neural networks,"
+    },
+    {
+      "number": "output010",
+      "start": 491.4,
+      "end": 493.2,
+      "text": " this is kind of what we're trying to program."
+    },
+    {
+      "number": "output010",
+      "start": 494.2,
+      "end": 506.76,
+      "text": " And it's not very fun to try to program this from scratch because not only will we probably have a lot of bugs, but also probably not going to be fast enough."
+    },
+    {
+      "number": "output010",
+      "start": 507.36,
+      "end": 518.76,
+      "text": " Right. Wouldn't it be great if there are some, you know, full time professionals that are dedicated to solving this problem and they could literally just give us their code that's already running really fast?"
+    },
+    {
+      "number": "output010",
+      "start": 519.76,
+      "end": 522.88,
+      "text": " Well, the answer is yes, that exists."
+    },
+    {
+      "number": "output010",
+      "start": 524.08,
+      "end": 525.52,
+      "text": " And that's why we use TensorFlow."
+    },
+    {
+      "number": "output010",
+      "start": 525.52,
+      "end": 534.36,
+      "text": " So TensorFlow makes it really easy to define these models, but we also have enough control over what exactly we're feeding into this model."
+    },
+    {
+      "number": "output010",
+      "start": 534.92,
+      "end": 541.56,
+      "text": " So for example, this line here is basically saying, OK, let's create a sequential neural net."
+    },
+    {
+      "number": "output010",
+      "start": 542.08,
+      "end": 544.48,
+      "text": " So sequential is just, you know, what we've seen here."
+    },
+    {
+      "number": "output010",
+      "start": 544.48,
+      "end": 546.12,
+      "text": " It just goes one layer to the next."
+    },
+    {
+      "number": "output010",
+      "start": 546.44,
+      "end": 549.48,
+      "text": " And a dense layer means that all of them are interconnected."
+    },
+    {
+      "number": "output010",
+      "start": 549.48,
+      "end": 554.04,
+      "text": " So here this is interconnected with all of these nodes and this one's all of these."
+    },
+    {
+      "number": "output010",
+      "start": 554.04,
+      "end": 558.28,
+      "text": " And then this one gets connected to all of the next ones and so on."
+    },
+    {
+      "number": "output010",
+      "start": 558.68,
+      "end": 564.96,
+      "text": " So we're going to create 16 dense nodes with really activation functions."
+    },
+    {
+      "number": "output010",
+      "start": 565.12,
+      "end": 571.2,
+      "text": " And then we're going to create another layer of 16 dense nodes with really activation."
+    },
+    {
+      "number": "output010",
+      "start": 571.6,
+      "end": 574.44,
+      "text": " And then our output layer is going to be just one node."
+    },
+    {
+      "number": "output010",
+      "start": 575.44,
+      "end": 578.6400000000001,
+      "text": " And that's how easy it is to define something in TensorFlow."
+    },
+    {
+      "number": "output010",
+      "start": 580.2,
+      "end": 586.6,
+      "text": " So TensorFlow is an open source library that helps you develop and train your ML models."
+    },
+    {
+      "number": "output010",
+      "start": 587.8000000000001,
+      "end": 590.36,
+      "text": " Let's implement this for a neural net."
+    },
+    {
+      "number": "output010",
+      "start": 590.36,
+      "end": 593.1600000000001,
+      "text": " So we're using a neural net for classification now."
+    },
+    {
+      "number": "output010",
+      "start": 594.0400000000001,
+      "end": 598.5200000000001,
+      "text": " So our neural net model, we are going to use TensorFlow and..."
+    }
+  ],
+  "full_text": " sort of hidden layer and then all these arrows point to some sort of output layer. So what is what does all this mean? Each of these layers in here, this is something known as a neuron. Okay, so that's a neuron in a neural net. These are all of our features that we're inputting into the neural net. So that might be X zero X one all the way through XN. Right. And these are the features that we talked about there. They might be, you know, the pregnancy, the BMI, the age, etc. Now, all of these get weighted by some value. So they are multiplied by some W number that applies to that one specific category, that one specific feature. So these could get multiplied and the sum of all of these goes into that neuron. Okay, so basically I'm taking W zero times X zero and then I'm adding X one times W one and then I'm adding X two times W two, etc. All the way to XN times WN and that's getting input into the neuron. Now I'm also adding this bias term, which just means, okay, I might want to shift this by a little bit. So I might add five or I might add 0.1 or I might subtract a hundred. I don't know. But we're going to add this bias term and the output of all these things. So the sum of this, this, this and this go into something known as an activation function. Okay. And then after applying this activation function, we get an output. And this is what a neuron would look like. Now whole network of them would look something like this. So I kind of gloss over this activation function. What exactly is that? This is how a neural net looks like. If we have all our inputs here and let's say all of these arrows represent some sort of addition. Right. Then what's going on is we're just adding a bunch of times. Right. We're adding the some sort of weight times these input layer a bunch of times. And then if we were to go back and factor that all out, then this entire neural net is just a linear combination of these input layers, which I don't know about you, but that just seems kind of useless. Right. Because we could literally just write that out in a formula. Why would we need to set up this entire neural network? We wouldn't. So the activation function is introduced. Right. So without an activation function, this just becomes a linear model. An activation function might look something like this. And as you can tell, these are not linear. And the reason why we introduce these is so that our entire model doesn't collapse on itself and become a linear model. So over here, this is something known as a sigmoid function. It runs between zero and one. Tanch runs between negative one all the way to one. And this is Relu, which anything less than zero is zero and then anything greater than zero is linear. So with these activation functions, every single output of a neuron is no longer just the linear combination of these. It's some sort of altered linear state, which means that the input into the next neuron is, you know, it doesn't, it doesn't collapse on itself. It doesn't become linear because we've introduced all of these nonlinearities. So this is a training set, the model, the loss, right? And then we do this thing called training where we have to feed the loss back into the model and make certain adjustments to the model to improve this predicted output. Let's talk a little bit about the training. What exactly goes on during that step? Let's go back and take a look at our L2 loss function. This is what our L2 loss function looks like. It's a quadratic formula, right? Well, up here, the error is really, really, really, really large. And our goal is to get somewhere down here where the loss is decreased, right? Because that means that our predicted value is closer to our true value. So that means that we want to go this way. Okay. And thanks to a lot of properties of math, something that we can do is called gradient descent in order to follow this slope down this way. This quadratic is, it has different slopes with respect to some value. Okay. So, let's take a look at our L2 loss function. It has different slopes with respect to some value. Okay. So the loss with respect to some weight, W0 versus W1 versus WN, they might all be different. Right. So some way that I kind of think about it is, to what extent is this value contributing to our loss? And we can actually figure that out through some calculus, which we're not going to touch up on in, in this specific course. But if you want to learn more about neural nets, you should probably also learn some calculus and figure out what exactly back propagation is doing in order to actually calculate, you know, how much do we have to back step by? So the thing is here, you might notice that this follows this curve at all of these different points. And the closer we get to the bottom, the smaller this step becomes. Now stick with me here. So my new value, this is what we call a weight update. I'm going to take W0 and I'm going to set some new value for W0. And what I'm going to set for that is the old value of W0 plus some factor, which I'll just call alpha for now, times whatever this arrow is. So that's basically saying, OK, take our old W0, our old weight and just decrease it this way. So I guess increase it in this direction, right? Like take a step in this direction. But this alpha here is telling us, OK, don't don't take a huge step, right? Just in case we're wrong, take a small step, take a small step in that direction, see if we get any closer. And for those of you who, you know, do want to look more into the mathematics of things, the reason why I use a plus here is because this here is the negative gradient, right? If this were just the if you were to use the actual gradient, this should be a minus. Now, this alpha is something that we call the learning rate. OK, and that adjusts how quickly we're taking steps. And that might, you know, tell our that that will ultimately control how long it takes for our neural net to converge. Or sometimes if you set it too high, it might even diverge. But with all of these weights, so here I have W0, W1 and then Wn, we make the same update to all of them after we calculate the loss, the gradient of the loss with respect to that weight. So that's how back propagation works. And that is everything that's going on here after we calculate the loss, we're calculating gradients, making adjustments in the model. So we're setting all the all the weights to something adjusted slightly. And then we're saying, OK, let's take the training set and run it through the model again and go through this loop all over again. So for machine learning, we already have seen some libraries that we use, right? We've already seen SK learn. But when we start going into neural networks, this is kind of what we're trying to program. And it's not very fun to try to program this from scratch because not only will we probably have a lot of bugs, but also probably not going to be fast enough. Right. Wouldn't it be great if there are some, you know, full time professionals that are dedicated to solving this problem and they could literally just give us their code that's already running really fast? Well, the answer is yes, that exists. And that's why we use TensorFlow. So TensorFlow makes it really easy to define these models, but we also have enough control over what exactly we're feeding into this model. So for example, this line here is basically saying, OK, let's create a sequential neural net. So sequential is just, you know, what we've seen here. It just goes one layer to the next. And a dense layer means that all of them are interconnected. So here this is interconnected with all of these nodes and this one's all of these. And then this one gets connected to all of the next ones and so on. So we're going to create 16 dense nodes with really activation functions. And then we're going to create another layer of 16 dense nodes with really activation. And then our output layer is going to be just one node. And that's how easy it is to define something in TensorFlow. So TensorFlow is an open source library that helps you develop and train your ML models. Let's implement this for a neural net. So we're using a neural net for classification now. So our neural net model, we are going to use TensorFlow and..."
+}

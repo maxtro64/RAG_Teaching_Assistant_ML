@@ -1,0 +1,893 @@
+{
+  "chunks": [
+    {
+      "number": "output003",
+      "start": 0.0,
+      "end": 6.2,
+      "text": " And these predictions might be Apple, Orange, Orange, Apple."
+    },
+    {
+      "number": "output003",
+      "start": 6.7,
+      "end": 10.200000000000001,
+      "text": " Okay, but the actual is Apple, Orange, Apple, Apple."
+    },
+    {
+      "number": "output003",
+      "start": 11.200000000000001,
+      "end": 15.6,
+      "text": " So three of them were correct and one of them was incorrect."
+    },
+    {
+      "number": "output003",
+      "start": 15.6,
+      "end": 19.5,
+      "text": " So the accuracy of this model is three quarters or 75%."
+    },
+    {
+      "number": "output003",
+      "start": 20.6,
+      "end": 26.0,
+      "text": " All right, coming back to our collab notebook, I'm going to close this a little bit."
+    },
+    {
+      "number": "output003",
+      "start": 26.5,
+      "end": 28.7,
+      "text": " Again, we've imported stuff up here."
+    },
+    {
+      "number": "output003",
+      "start": 29.7,
+      "end": 32.9,
+      "text": " And we've already created our data frame right here."
+    },
+    {
+      "number": "output003",
+      "start": 32.9,
+      "end": 34.6,
+      "text": " And this is this is all of our data."
+    },
+    {
+      "number": "output003",
+      "start": 34.6,
+      "end": 37.6,
+      "text": " This is what we're going to use to train our models."
+    },
+    {
+      "number": "output003",
+      "start": 38.6,
+      "end": 46.9,
+      "text": " So down here, again, if we now take a look at our data set, you'll see that our"
+    },
+    {
+      "number": "output003",
+      "start": 46.9,
+      "end": 49.0,
+      "text": " classes are now zeros and ones."
+    },
+    {
+      "number": "output003",
+      "start": 49.0,
+      "end": 52.4,
+      "text": " So now this is all numerical, which is good because our computer can now"
+    },
+    {
+      "number": "output003",
+      "start": 52.4,
+      "end": 53.2,
+      "text": " understand that."
+    },
+    {
+      "number": "output003",
+      "start": 54.4,
+      "end": 54.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 55.8,
+      "end": 59.5,
+      "text": " And you know, it would probably be a good idea to maybe kind of plot."
+    },
+    {
+      "number": "output003",
+      "start": 59.5,
+      "end": 63.699999999999996,
+      "text": " Hey, do these things have anything to do with the class?"
+    },
+    {
+      "number": "output003",
+      "start": 64.7,
+      "end": 68.7,
+      "text": " So here I'm going to go through all of the labels."
+    },
+    {
+      "number": "output003",
+      "start": 68.7,
+      "end": 74.6,
+      "text": " So for label in the columns of this data frame, so this just gets me the list."
+    },
+    {
+      "number": "output003",
+      "start": 74.9,
+      "end": 76.1,
+      "text": " Actually, we have the list, right?"
+    },
+    {
+      "number": "output003",
+      "start": 76.1,
+      "end": 76.6,
+      "text": " It's called."
+    },
+    {
+      "number": "output003",
+      "start": 76.6,
+      "end": 81.0,
+      "text": " So let's just use that might be less confusing of everything up till the last"
+    },
+    {
+      "number": "output003",
+      "start": 81.0,
+      "end": 82.0,
+      "text": " thing, which is the class."
+    },
+    {
+      "number": "output003",
+      "start": 82.1,
+      "end": 87.1,
+      "text": " So I'm going to take all these 10 different features and I'm going to plot"
+    },
+    {
+      "number": "output003",
+      "start": 87.1,
+      "end": 89.3,
+      "text": " them as a histogram."
+    },
+    {
+      "number": "output003",
+      "start": 92.5,
+      "end": 96.1,
+      "text": " So and now I'm going to plot them as a histogram."
+    },
+    {
+      "number": "output003",
+      "start": 96.1,
+      "end": 101.3,
+      "text": " So basically, if I take that data frame and I say, okay, for everything"
+    },
+    {
+      "number": "output003",
+      "start": 101.3,
+      "end": 104.8,
+      "text": " where the class is equal to one."
+    },
+    {
+      "number": "output003",
+      "start": 104.8,
+      "end": 106.6,
+      "text": " So these are all of our gammas."
+    },
+    {
+      "number": "output003",
+      "start": 106.6,
+      "end": 111.7,
+      "text": " Remember now for that portion of the data frame."
+    },
+    {
+      "number": "output003",
+      "start": 111.7,
+      "end": 114.8,
+      "text": " If I look at this label."
+    },
+    {
+      "number": "output003",
+      "start": 114.8,
+      "end": 122.2,
+      "text": " So now these, okay, what this part here is saying is inside the data frame,"
+    },
+    {
+      "number": "output003",
+      "start": 122.2,
+      "end": 125.0,
+      "text": " get me everything where the class is equal to one."
+    },
+    {
+      "number": "output003",
+      "start": 125.10000000000001,
+      "end": 128.7,
+      "text": " So that's all of all of these would fit into that category, right?"
+    },
+    {
+      "number": "output003",
+      "start": 129.2,
+      "end": 131.2,
+      "text": " And now let's just look at the label column."
+    },
+    {
+      "number": "output003",
+      "start": 131.2,
+      "end": 135.1,
+      "text": " So the first label would be f length, which would be this column."
+    },
+    {
+      "number": "output003",
+      "start": 135.8,
+      "end": 140.1,
+      "text": " So this command here is getting me all the different values that belong to class"
+    },
+    {
+      "number": "output003",
+      "start": 140.1,
+      "end": 142.2,
+      "text": " one for this specific label."
+    },
+    {
+      "number": "output003",
+      "start": 143.2,
+      "end": 146.29999999999998,
+      "text": " And that's exactly what I'm going to put into the histogram."
+    },
+    {
+      "number": "output003",
+      "start": 146.79999999999998,
+      "end": 151.29999999999998,
+      "text": " And now I'm just going to tell, you know, map plot lib make the color blue make"
+    },
+    {
+      "number": "output003",
+      "start": 152.9,
+      "end": 158.2,
+      "text": " label this as, you know, gamma set alpha."
+    },
+    {
+      "number": "output003",
+      "start": 158.5,
+      "end": 161.79999999999998,
+      "text": " Why do I keep doing that alpha equal to zero point seven?"
+    },
+    {
+      "number": "output003",
+      "start": 161.79999999999998,
+      "end": 163.5,
+      "text": " So that's just like the transparency."
+    },
+    {
+      "number": "output003",
+      "start": 163.9,
+      "end": 168.2,
+      "text": " And then I'm going to set density equal to true so that when we compare"
+    },
+    {
+      "number": "output003",
+      "start": 168.2,
+      "end": 174.89999999999998,
+      "text": " it to the hadrons here, we'll have a baseline for comparing them."
+    },
+    {
+      "number": "output003",
+      "start": 175.1,
+      "end": 180.5,
+      "text": " Okay, so the density being true just basically normalizes these distributions."
+    },
+    {
+      "number": "output003",
+      "start": 180.79999999999998,
+      "end": 188.1,
+      "text": " So, you know, if you have 200 in of one type and then 50 of another type,"
+    },
+    {
+      "number": "output003",
+      "start": 188.1,
+      "end": 193.1,
+      "text": " well, if you drew the histograms, it would be hard to compare because one of"
+    },
+    {
+      "number": "output003",
+      "start": 193.1,
+      "end": 195.39999999999998,
+      "text": " them would be a lot bigger than the other, right?"
+    },
+    {
+      "number": "output003",
+      "start": 195.4,
+      "end": 199.5,
+      "text": " But by normalizing them, we kind of are distributing them over how many samples"
+    },
+    {
+      "number": "output003",
+      "start": 199.5,
+      "end": 200.0,
+      "text": " there are."
+    },
+    {
+      "number": "output003",
+      "start": 201.4,
+      "end": 201.8,
+      "text": " All right."
+    },
+    {
+      "number": "output003",
+      "start": 201.8,
+      "end": 208.20000000000002,
+      "text": " And then I'm just going to put a title on here and make that the label the y"
+    },
+    {
+      "number": "output003",
+      "start": 208.20000000000002,
+      "end": 214.70000000000002,
+      "text": " label so because it's density, the y label is probability and the x label"
+    },
+    {
+      "number": "output003",
+      "start": 214.9,
+      "end": 216.6,
+      "text": " is just going to be the label."
+    },
+    {
+      "number": "output003",
+      "start": 219.8,
+      "end": 220.8,
+      "text": " What is going on?"
+    },
+    {
+      "number": "output003",
+      "start": 221.8,
+      "end": 227.60000000000002,
+      "text": " And I'm going to include a legend and PLT.show just means, okay,"
+    },
+    {
+      "number": "output003",
+      "start": 227.60000000000002,
+      "end": 228.5,
+      "text": " display the plot."
+    },
+    {
+      "number": "output003",
+      "start": 229.0,
+      "end": 235.70000000000002,
+      "text": " So if I run that just be up to the last item."
+    },
+    {
+      "number": "output003",
+      "start": 235.70000000000002,
+      "end": 236.9,
+      "text": " So we want a list, right?"
+    },
+    {
+      "number": "output003",
+      "start": 236.9,
+      "end": 238.60000000000002,
+      "text": " Not just the last item."
+    },
+    {
+      "number": "output003",
+      "start": 239.9,
+      "end": 242.0,
+      "text": " And now we can see that we're plotting all of these."
+    },
+    {
+      "number": "output003",
+      "start": 242.0,
+      "end": 247.10000000000002,
+      "text": " So here we have the length and I made the scama."
+    },
+    {
+      "number": "output003",
+      "start": 247.10000000000002,
+      "end": 249.8,
+      "text": " So this should be hadron."
+    },
+    {
+      "number": "output003",
+      "start": 251.60000000000002,
+      "end": 252.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 252.4,
+      "end": 254.60000000000002,
+      "text": " So the gammas in blue, the hadrons are in red."
+    },
+    {
+      "number": "output003",
+      "start": 254.60000000000002,
+      "end": 259.1,
+      "text": " So here we can already see that, you know, maybe if the length is smaller,"
+    },
+    {
+      "number": "output003",
+      "start": 259.1,
+      "end": 261.6,
+      "text": " it's probably more likely to be gamma, right?"
+    },
+    {
+      "number": "output003",
+      "start": 262.90000000000003,
+      "end": 265.6,
+      "text": " And we can kind of, you know, these all look somewhat similar."
+    },
+    {
+      "number": "output003",
+      "start": 266.8,
+      "end": 273.90000000000003,
+      "text": " But here, okay, clearly if there's more asymmetry or if, you know, this asymmetry"
+    },
+    {
+      "number": "output003",
+      "start": 274.1,
+      "end": 279.3,
+      "text": " measure is larger than it's probably hadron."
+    },
+    {
+      "number": "output003",
+      "start": 281.40000000000003,
+      "end": 281.90000000000003,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 282.0,
+      "end": 282.90000000000003,
+      "text": " Oh, this one's a good one."
+    },
+    {
+      "number": "output003",
+      "start": 282.90000000000003,
+      "end": 288.5,
+      "text": " So f alpha seems like hadrons are pretty evenly distributed."
+    },
+    {
+      "number": "output003",
+      "start": 288.5,
+      "end": 292.7,
+      "text": " Whereas if this is smaller, it looks like there's more gammas in that area."
+    },
+    {
+      "number": "output003",
+      "start": 295.40000000000003,
+      "end": 295.90000000000003,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 296.0,
+      "end": 300.1,
+      "text": " So this is kind of what the data that we're working with, we can kind of see"
+    },
+    {
+      "number": "output003",
+      "start": 300.1,
+      "end": 301.0,
+      "text": " what's going on."
+    },
+    {
+      "number": "output003",
+      "start": 302.3,
+      "end": 302.6,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 302.6,
+      "end": 307.8,
+      "text": " So the next thing that we're going to do here is we are going to create our"
+    },
+    {
+      "number": "output003",
+      "start": 307.90000000000003,
+      "end": 313.3,
+      "text": " train our validation and our test data sets."
+    },
+    {
+      "number": "output003",
+      "start": 313.90000000000003,
+      "end": 320.7,
+      "text": " I'm going to set train, valid and test to be equal to this."
+    },
+    {
+      "number": "output003",
+      "start": 321.6,
+      "end": 322.8,
+      "text": " So numpy dot split."
+    },
+    {
+      "number": "output003",
+      "start": 322.8,
+      "end": 324.3,
+      "text": " I'm just splitting up the data frame."
+    },
+    {
+      "number": "output003",
+      "start": 324.90000000000003,
+      "end": 329.2,
+      "text": " And if I do this sample where I'm sampling everything, this will"
+    },
+    {
+      "number": "output003",
+      "start": 329.2,
+      "end": 330.7,
+      "text": " basically shuffle my data."
+    },
+    {
+      "number": "output003",
+      "start": 331.7,
+      "end": 339.4,
+      "text": " Now, if I want to pass in where exactly I'm splitting my data set."
+    },
+    {
+      "number": "output003",
+      "start": 339.4,
+      "end": 343.2,
+      "text": " So the first split is going to be maybe at 60%."
+    },
+    {
+      "number": "output003",
+      "start": 343.7,
+      "end": 347.2,
+      "text": " So I'm just going to say 0.6 times the length of this data frame."
+    },
+    {
+      "number": "output003",
+      "start": 347.7,
+      "end": 349.5,
+      "text": " So and then cast that 10 integer."
+    },
+    {
+      "number": "output003",
+      "start": 350.4,
+      "end": 353.4,
+      "text": " That's going to be the first place where, you know, I cut it off and that"
+    },
+    {
+      "number": "output003",
+      "start": 353.4,
+      "end": 354.59999999999997,
+      "text": " will be my training data."
+    },
+    {
+      "number": "output003",
+      "start": 355.4,
+      "end": 358.09999999999997,
+      "text": " Now, if I then go to 0.8."
+    },
+    {
+      "number": "output003",
+      "start": 359.1,
+      "end": 363.20000000000005,
+      "text": " This basically means everything between 60% and 80% of the length of the"
+    },
+    {
+      "number": "output003",
+      "start": 363.20000000000005,
+      "end": 365.40000000000003,
+      "text": " data set will go towards validation."
+    },
+    {
+      "number": "output003",
+      "start": 365.8,
+      "end": 370.20000000000005,
+      "text": " And then like everything from 80 to 100 is going to be my test data."
+    },
+    {
+      "number": "output003",
+      "start": 370.90000000000003,
+      "end": 372.1,
+      "text": " So I can run that."
+    },
+    {
+      "number": "output003",
+      "start": 373.0,
+      "end": 379.40000000000003,
+      "text": " And now if we go up here and we inspect this data, we'll see that these"
+    },
+    {
+      "number": "output003",
+      "start": 379.40000000000003,
+      "end": 385.20000000000005,
+      "text": " columns seem to have values in like the 100s, whereas this one is 0.03."
+    },
+    {
+      "number": "output003",
+      "start": 386.1,
+      "end": 386.40000000000003,
+      "text": " Right."
+    },
+    {
+      "number": "output003",
+      "start": 386.4,
+      "end": 391.79999999999995,
+      "text": " So the scale of all these numbers is way off and sometimes that will"
+    },
+    {
+      "number": "output003",
+      "start": 391.79999999999995,
+      "end": 393.59999999999997,
+      "text": " affect our results."
+    },
+    {
+      "number": "output003",
+      "start": 394.0,
+      "end": 400.59999999999997,
+      "text": " So one thing that we would want to do is scale these so that they are,"
+    },
+    {
+      "number": "output003",
+      "start": 400.7,
+      "end": 406.7,
+      "text": " you know, so that it's now relative to maybe the mean and the standard"
+    },
+    {
+      "number": "output003",
+      "start": 406.7,
+      "end": 409.0,
+      "text": " deviation of that specific column."
+    },
+    {
+      "number": "output003",
+      "start": 411.5,
+      "end": 414.59999999999997,
+      "text": " I'm going to create a function called scale data set."
+    },
+    {
+      "number": "output003",
+      "start": 415.6,
+      "end": 417.6,
+      "text": " And I'm going to pass in the data frame."
+    },
+    {
+      "number": "output003",
+      "start": 420.6,
+      "end": 422.1,
+      "text": " And that's what I'll do for now."
+    },
+    {
+      "number": "output003",
+      "start": 422.1,
+      "end": 428.6,
+      "text": " Okay, so the X values are going to be, you know, I take the data frame and"
+    },
+    {
+      "number": "output003",
+      "start": 428.70000000000005,
+      "end": 435.70000000000005,
+      "text": " let's assume that the columns are going to be, you know, that the label"
+    },
+    {
+      "number": "output003",
+      "start": 435.70000000000005,
+      "end": 438.40000000000003,
+      "text": " will always be the last thing in the data frame."
+    },
+    {
+      "number": "output003",
+      "start": 438.6,
+      "end": 443.8,
+      "text": " So what I can do is say data frame.columns all the way up to the last"
+    },
+    {
+      "number": "output003",
+      "start": 444.0,
+      "end": 446.3,
+      "text": " item and get those values."
+    },
+    {
+      "number": "output003",
+      "start": 447.40000000000003,
+      "end": 451.40000000000003,
+      "text": " Now for my Y, well, it's the last column."
+    },
+    {
+      "number": "output003",
+      "start": 451.40000000000003,
+      "end": 452.40000000000003,
+      "text": " So I can just do this."
+    },
+    {
+      "number": "output003",
+      "start": 452.40000000000003,
+      "end": 456.2,
+      "text": " I can just index into that last column and then get those values."
+    },
+    {
+      "number": "output003",
+      "start": 458.7,
+      "end": 468.0,
+      "text": " Now in, so I'm actually going to import something known as the standard"
+    },
+    {
+      "number": "output003",
+      "start": 468.0,
+      "end": 469.40000000000003,
+      "text": " scaler from sklearn."
+    },
+    {
+      "number": "output003",
+      "start": 469.79999999999995,
+      "end": 476.79999999999995,
+      "text": " So if I come up here, I can go to sklearn.preprocessing and I'm going"
+    },
+    {
+      "number": "output003",
+      "start": 476.79999999999995,
+      "end": 480.2,
+      "text": " to import standard scaler."
+    },
+    {
+      "number": "output003",
+      "start": 481.29999999999995,
+      "end": 482.59999999999997,
+      "text": " I have to run that cell."
+    },
+    {
+      "number": "output003",
+      "start": 483.4,
+      "end": 486.7,
+      "text": " I'm going to come back down here and now I'm going to create a scalar"
+    },
+    {
+      "number": "output003",
+      "start": 486.9,
+      "end": 491.09999999999997,
+      "text": " and use that scale or so standard scaler."
+    },
+    {
+      "number": "output003",
+      "start": 493.59999999999997,
+      "end": 499.29999999999995,
+      "text": " And with the scalar, what I can do is actually just fit and transform X."
+    },
+    {
+      "number": "output003",
+      "start": 499.7,
+      "end": 508.5,
+      "text": " So here I can say X is equal to scalar dot fit fit transform X."
+    },
+    {
+      "number": "output003",
+      "start": 508.7,
+      "end": 512.6999999999999,
+      "text": " So what that's doing is saying, okay, take X and fit the standard"
+    },
+    {
+      "number": "output003",
+      "start": 512.6999999999999,
+      "end": 516.5,
+      "text": " scalar to X and then transform all those values and what would it be?"
+    },
+    {
+      "number": "output003",
+      "start": 516.6,
+      "end": 518.1,
+      "text": " And that's going to be our new X."
+    },
+    {
+      "number": "output003",
+      "start": 518.6999999999999,
+      "end": 519.1999999999999,
+      "text": " All right."
+    },
+    {
+      "number": "output003",
+      "start": 520.3,
+      "end": 526.8,
+      "text": " And then I'm also going to just create, you know, the whole data as one huge"
+    },
+    {
+      "number": "output003",
+      "start": 526.9,
+      "end": 532.5999999999999,
+      "text": " 2D NumPy array and in order to do that, I'm going to call hstack."
+    },
+    {
+      "number": "output003",
+      "start": 532.6999999999999,
+      "end": 537.4,
+      "text": " So hstack is saying, okay, take an array and another array and horizontally"
+    },
+    {
+      "number": "output003",
+      "start": 537.5,
+      "end": 538.1999999999999,
+      "text": " stack them together."
+    },
+    {
+      "number": "output003",
+      "start": 538.1999999999999,
+      "end": 539.4,
+      "text": " That's what the h stands for."
+    },
+    {
+      "number": "output003",
+      "start": 539.8,
+      "end": 543.5,
+      "text": " So by horizontally stacked them together, just like put them side by side."
+    },
+    {
+      "number": "output003",
+      "start": 543.5,
+      "end": 543.6999999999999,
+      "text": " Okay."
+    },
+    {
+      "number": "output003",
+      "start": 543.6999999999999,
+      "end": 544.9,
+      "text": " Not on top of each other."
+    },
+    {
+      "number": "output003",
+      "start": 546.0999999999999,
+      "end": 547.8,
+      "text": " So what am I stacking?"
+    },
+    {
+      "number": "output003",
+      "start": 547.8,
+      "end": 553.1999999999999,
+      "text": " Well, I have to pass in something to so that we can stack X and Y."
+    },
+    {
+      "number": "output003",
+      "start": 554.2,
+      "end": 560.9000000000001,
+      "text": " And now, okay, so NumPy is very particular about dimensions, right?"
+    },
+    {
+      "number": "output003",
+      "start": 561.1,
+      "end": 566.4000000000001,
+      "text": " So in this specific case, our X is a two dimensional object, but Y is only"
+    },
+    {
+      "number": "output003",
+      "start": 566.4000000000001,
+      "end": 567.4000000000001,
+      "text": " a one dimensional thing."
+    },
+    {
+      "number": "output003",
+      "start": 567.4000000000001,
+      "end": 569.3000000000001,
+      "text": " It's only a vector of values."
+    },
+    {
+      "number": "output003",
+      "start": 569.9000000000001,
+      "end": 576.8000000000001,
+      "text": " So in order to now reshape it into a 2D item, we have to call NumPy dot reshape"
+    },
+    {
+      "number": "output003",
+      "start": 578.7,
+      "end": 582.5,
+      "text": " and we can pass in the dimensions of its reshape."
+    },
+    {
+      "number": "output003",
+      "start": 583.0,
+      "end": 588.0,
+      "text": " So if I pass in negative one comma one, that just means, okay, make this a 2D"
+    },
+    {
+      "number": "output003",
+      "start": 588.0,
+      "end": 593.6,
+      "text": " array where the negative one just means infer what, what this dimension value"
+    },
+    {
+      "number": "output003",
+      "start": 593.6,
+      "end": 596.3,
+      "text": " would be, which ends up being the length of Y."
+    },
+    {
+      "number": "output003",
+      "start": 596.3,
+      "end": 600.0,
+      "text": " This would be the same as literally doing this, but the negative one is."
+    }
+  ],
+  "full_text": " And these predictions might be Apple, Orange, Orange, Apple. Okay, but the actual is Apple, Orange, Apple, Apple. So three of them were correct and one of them was incorrect. So the accuracy of this model is three quarters or 75%. All right, coming back to our collab notebook, I'm going to close this a little bit. Again, we've imported stuff up here. And we've already created our data frame right here. And this is this is all of our data. This is what we're going to use to train our models. So down here, again, if we now take a look at our data set, you'll see that our classes are now zeros and ones. So now this is all numerical, which is good because our computer can now understand that. Okay. And you know, it would probably be a good idea to maybe kind of plot. Hey, do these things have anything to do with the class? So here I'm going to go through all of the labels. So for label in the columns of this data frame, so this just gets me the list. Actually, we have the list, right? It's called. So let's just use that might be less confusing of everything up till the last thing, which is the class. So I'm going to take all these 10 different features and I'm going to plot them as a histogram. So and now I'm going to plot them as a histogram. So basically, if I take that data frame and I say, okay, for everything where the class is equal to one. So these are all of our gammas. Remember now for that portion of the data frame. If I look at this label. So now these, okay, what this part here is saying is inside the data frame, get me everything where the class is equal to one. So that's all of all of these would fit into that category, right? And now let's just look at the label column. So the first label would be f length, which would be this column. So this command here is getting me all the different values that belong to class one for this specific label. And that's exactly what I'm going to put into the histogram. And now I'm just going to tell, you know, map plot lib make the color blue make label this as, you know, gamma set alpha. Why do I keep doing that alpha equal to zero point seven? So that's just like the transparency. And then I'm going to set density equal to true so that when we compare it to the hadrons here, we'll have a baseline for comparing them. Okay, so the density being true just basically normalizes these distributions. So, you know, if you have 200 in of one type and then 50 of another type, well, if you drew the histograms, it would be hard to compare because one of them would be a lot bigger than the other, right? But by normalizing them, we kind of are distributing them over how many samples there are. All right. And then I'm just going to put a title on here and make that the label the y label so because it's density, the y label is probability and the x label is just going to be the label. What is going on? And I'm going to include a legend and PLT.show just means, okay, display the plot. So if I run that just be up to the last item. So we want a list, right? Not just the last item. And now we can see that we're plotting all of these. So here we have the length and I made the scama. So this should be hadron. Okay. So the gammas in blue, the hadrons are in red. So here we can already see that, you know, maybe if the length is smaller, it's probably more likely to be gamma, right? And we can kind of, you know, these all look somewhat similar. But here, okay, clearly if there's more asymmetry or if, you know, this asymmetry measure is larger than it's probably hadron. Okay. Oh, this one's a good one. So f alpha seems like hadrons are pretty evenly distributed. Whereas if this is smaller, it looks like there's more gammas in that area. Okay. So this is kind of what the data that we're working with, we can kind of see what's going on. Okay. So the next thing that we're going to do here is we are going to create our train our validation and our test data sets. I'm going to set train, valid and test to be equal to this. So numpy dot split. I'm just splitting up the data frame. And if I do this sample where I'm sampling everything, this will basically shuffle my data. Now, if I want to pass in where exactly I'm splitting my data set. So the first split is going to be maybe at 60%. So I'm just going to say 0.6 times the length of this data frame. So and then cast that 10 integer. That's going to be the first place where, you know, I cut it off and that will be my training data. Now, if I then go to 0.8. This basically means everything between 60% and 80% of the length of the data set will go towards validation. And then like everything from 80 to 100 is going to be my test data. So I can run that. And now if we go up here and we inspect this data, we'll see that these columns seem to have values in like the 100s, whereas this one is 0.03. Right. So the scale of all these numbers is way off and sometimes that will affect our results. So one thing that we would want to do is scale these so that they are, you know, so that it's now relative to maybe the mean and the standard deviation of that specific column. I'm going to create a function called scale data set. And I'm going to pass in the data frame. And that's what I'll do for now. Okay, so the X values are going to be, you know, I take the data frame and let's assume that the columns are going to be, you know, that the label will always be the last thing in the data frame. So what I can do is say data frame.columns all the way up to the last item and get those values. Now for my Y, well, it's the last column. So I can just do this. I can just index into that last column and then get those values. Now in, so I'm actually going to import something known as the standard scaler from sklearn. So if I come up here, I can go to sklearn.preprocessing and I'm going to import standard scaler. I have to run that cell. I'm going to come back down here and now I'm going to create a scalar and use that scale or so standard scaler. And with the scalar, what I can do is actually just fit and transform X. So here I can say X is equal to scalar dot fit fit transform X. So what that's doing is saying, okay, take X and fit the standard scalar to X and then transform all those values and what would it be? And that's going to be our new X. All right. And then I'm also going to just create, you know, the whole data as one huge 2D NumPy array and in order to do that, I'm going to call hstack. So hstack is saying, okay, take an array and another array and horizontally stack them together. That's what the h stands for. So by horizontally stacked them together, just like put them side by side. Okay. Not on top of each other. So what am I stacking? Well, I have to pass in something to so that we can stack X and Y. And now, okay, so NumPy is very particular about dimensions, right? So in this specific case, our X is a two dimensional object, but Y is only a one dimensional thing. It's only a vector of values. So in order to now reshape it into a 2D item, we have to call NumPy dot reshape and we can pass in the dimensions of its reshape. So if I pass in negative one comma one, that just means, okay, make this a 2D array where the negative one just means infer what, what this dimension value would be, which ends up being the length of Y. This would be the same as literally doing this, but the negative one is."
+}

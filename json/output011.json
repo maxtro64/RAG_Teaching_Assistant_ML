@@ -1,0 +1,905 @@
+{
+  "chunks": [
+    {
+      "number": "output011",
+      "start": 0.0,
+      "end": 2.5,
+      "text": " I don't think I imported that up here."
+    },
+    {
+      "number": "output011",
+      "start": 2.8000000000000003,
+      "end": 4.6000000000000005,
+      "text": " So we are going to import that down here."
+    },
+    {
+      "number": "output011",
+      "start": 5.9,
+      "end": 12.8,
+      "text": " So I'm going to import TensorFlow as TF and enter cool."
+    },
+    {
+      "number": "output011",
+      "start": 14.3,
+      "end": 22.400000000000002,
+      "text": " So my neural net model is going to be I'm going to use this."
+    },
+    {
+      "number": "output011",
+      "start": 25.5,
+      "end": 28.6,
+      "text": " So essentially this is saying layer all these things that I'm"
+    },
+    {
+      "number": "output011",
+      "start": 28.6,
+      "end": 29.6,
+      "text": " about to pass in."
+    },
+    {
+      "number": "output011",
+      "start": 30.1,
+      "end": 35.2,
+      "text": " So yeah, layer them linear stack of layers layer them as a model."
+    },
+    {
+      "number": "output011",
+      "start": 35.9,
+      "end": 36.900000000000006,
+      "text": " And what that means?"
+    },
+    {
+      "number": "output011",
+      "start": 36.900000000000006,
+      "end": 37.800000000000004,
+      "text": " Nope, not that."
+    },
+    {
+      "number": "output011",
+      "start": 38.400000000000006,
+      "end": 45.3,
+      "text": " So what that means is I can pass in some sort of layer and I'm just"
+    },
+    {
+      "number": "output011",
+      "start": 45.3,
+      "end": 46.8,
+      "text": " going to use a dense layer."
+    },
+    {
+      "number": "output011",
+      "start": 48.3,
+      "end": 54.3,
+      "text": " Oops dot dense and let's say we have 32 units."
+    },
+    {
+      "number": "output011",
+      "start": 54.8,
+      "end": 55.3,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 55.699999999999996,
+      "end": 66.1,
+      "text": " I will also set the activation as real and at first we have to"
+    },
+    {
+      "number": "output011",
+      "start": 66.1,
+      "end": 67.6,
+      "text": " specify the input shape."
+    },
+    {
+      "number": "output011",
+      "start": 68.0,
+      "end": 70.6,
+      "text": " So here we have 10 comma."
+    },
+    {
+      "number": "output011",
+      "start": 71.3,
+      "end": 71.8,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 76.2,
+      "end": 76.6,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 76.6,
+      "end": 78.1,
+      "text": " So that's our first layer."
+    },
+    {
+      "number": "output011",
+      "start": 78.1,
+      "end": 79.0,
+      "text": " Now our next layer."
+    },
+    {
+      "number": "output011",
+      "start": 79.0,
+      "end": 83.6,
+      "text": " I'm just going to have another dense layer of 32 units all using"
+    },
+    {
+      "number": "output011",
+      "start": 83.6,
+      "end": 86.6,
+      "text": " Relu and that's it."
+    },
+    {
+      "number": "output011",
+      "start": 86.69999999999999,
+      "end": 90.69999999999999,
+      "text": " So for the final layer, this is just going to be my output layer."
+    },
+    {
+      "number": "output011",
+      "start": 91.39999999999999,
+      "end": 96.3,
+      "text": " It's going to just be one node and the activation is going to be"
+    },
+    {
+      "number": "output011",
+      "start": 96.39999999999999,
+      "end": 97.0,
+      "text": " sigmoid."
+    },
+    {
+      "number": "output011",
+      "start": 97.69999999999999,
+      "end": 102.39999999999999,
+      "text": " So if you recall from our logistic regression, what happened there"
+    },
+    {
+      "number": "output011",
+      "start": 102.39999999999999,
+      "end": 105.8,
+      "text": " was when we had a sigmoid, it looks something like this, right?"
+    },
+    {
+      "number": "output011",
+      "start": 105.8,
+      "end": 110.3,
+      "text": " So by creating a sigmoid activation on our last layer, we're essentially"
+    },
+    {
+      "number": "output011",
+      "start": 110.3,
+      "end": 115.7,
+      "text": " projecting our predictions to be zero or one just like in logistic"
+    },
+    {
+      "number": "output011",
+      "start": 115.7,
+      "end": 119.1,
+      "text": " regression and that's going to help us."
+    },
+    {
+      "number": "output011",
+      "start": 119.3,
+      "end": 123.39999999999999,
+      "text": " You know, we can just round to zero or one and classify that way."
+    },
+    {
+      "number": "output011",
+      "start": 125.2,
+      "end": 131.1,
+      "text": " So this is my neural net model and I'm going to compile this."
+    },
+    {
+      "number": "output011",
+      "start": 131.3,
+      "end": 133.2,
+      "text": " So in TensorFlow, we have to compile it."
+    },
+    {
+      "number": "output011",
+      "start": 134.1,
+      "end": 137.0,
+      "text": " It's really cool because I can just literally pass in what type of"
+    },
+    {
+      "number": "output011",
+      "start": 137.0,
+      "end": 138.7,
+      "text": " optimizer I want and it'll do it."
+    },
+    {
+      "number": "output011",
+      "start": 140.5,
+      "end": 145.60000000000002,
+      "text": " So here if I go to optimizers, I'm actually going to use Adam and you'll"
+    },
+    {
+      "number": "output011",
+      "start": 145.60000000000002,
+      "end": 149.0,
+      "text": " see that, you know, the learning rate is 0.001."
+    },
+    {
+      "number": "output011",
+      "start": 149.0,
+      "end": 151.20000000000002,
+      "text": " So I'm just going to use that default."
+    },
+    {
+      "number": "output011",
+      "start": 151.20000000000002,
+      "end": 163.9,
+      "text": " So 0.001 and my loss is going to be binary cross entropy and the metrics"
+    },
+    {
+      "number": "output011",
+      "start": 163.9,
+      "end": 165.5,
+      "text": " that I'm also going to include on here."
+    },
+    {
+      "number": "output011",
+      "start": 165.5,
+      "end": 169.8,
+      "text": " So it already will consider loss, but I'm also going to tack on accuracy."
+    },
+    {
+      "number": "output011",
+      "start": 170.10000000000002,
+      "end": 172.70000000000002,
+      "text": " So we can actually see that in a plot later on."
+    },
+    {
+      "number": "output011",
+      "start": 174.0,
+      "end": 174.3,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 174.3,
+      "end": 182.70000000000002,
+      "text": " So I'm going to run this and one thing that I'm going to also do is I'm"
+    },
+    {
+      "number": "output011",
+      "start": 182.70000000000002,
+      "end": 184.8,
+      "text": " going to define these plot definitions."
+    },
+    {
+      "number": "output011",
+      "start": 184.8,
+      "end": 186.5,
+      "text": " So I'm actually copying and pasting this."
+    },
+    {
+      "number": "output011",
+      "start": 187.0,
+      "end": 188.5,
+      "text": " I got these from TensorFlow."
+    },
+    {
+      "number": "output011",
+      "start": 188.5,
+      "end": 192.10000000000002,
+      "text": " So if you go on to some TensorFlow tutorial, they actually have these"
+    },
+    {
+      "number": "output011",
+      "start": 192.20000000000002,
+      "end": 196.5,
+      "text": " this like defined and that's exactly what I'm doing here."
+    },
+    {
+      "number": "output011",
+      "start": 196.5,
+      "end": 199.8,
+      "text": " So I'm actually going to move the cell up run that."
+    },
+    {
+      "number": "output011",
+      "start": 199.8,
+      "end": 203.2,
+      "text": " So we're basically plotting the loss over all the different epochs."
+    },
+    {
+      "number": "output011",
+      "start": 203.3,
+      "end": 206.7,
+      "text": " Epochs means like training cycles and we're going to plot the accuracy"
+    },
+    {
+      "number": "output011",
+      "start": 206.7,
+      "end": 207.9,
+      "text": " over all the epochs."
+    },
+    {
+      "number": "output011",
+      "start": 209.1,
+      "end": 209.4,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 209.4,
+      "end": 215.6,
+      "text": " So we have our model and now all that's left is let's train it."
+    },
+    {
+      "number": "output011",
+      "start": 215.9,
+      "end": 216.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 217.3,
+      "end": 219.2,
+      "text": " So I'm going to say history."
+    },
+    {
+      "number": "output011",
+      "start": 219.2,
+      "end": 223.5,
+      "text": " So TensorFlow is great because it keeps track of the history of the training,"
+    },
+    {
+      "number": "output011",
+      "start": 223.5,
+      "end": 225.7,
+      "text": " which is why we can go and plot it later on."
+    },
+    {
+      "number": "output011",
+      "start": 226.5,
+      "end": 232.4,
+      "text": " Now I'm going to set that equal to this neural net model and fit that with X"
+    },
+    {
+      "number": "output011",
+      "start": 232.4,
+      "end": 234.5,
+      "text": " trained Y trained."
+    },
+    {
+      "number": "output011",
+      "start": 235.9,
+      "end": 240.9,
+      "text": " I'm going to make the number of epochs equal to let's say just let's just"
+    },
+    {
+      "number": "output011",
+      "start": 240.9,
+      "end": 244.4,
+      "text": " use a hundred for now and the batch size."
+    },
+    {
+      "number": "output011",
+      "start": 244.6,
+      "end": 247.3,
+      "text": " I'm going to set equal to let's say 32."
+    },
+    {
+      "number": "output011",
+      "start": 249.3,
+      "end": 249.7,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 251.4,
+      "end": 252.9,
+      "text": " And the validation split."
+    },
+    {
+      "number": "output011",
+      "start": 253.9,
+      "end": 254.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 255.0,
+      "end": 259.2,
+      "text": " So what the validation split does if it's down here somewhere."
+    },
+    {
+      "number": "output011",
+      "start": 261.0,
+      "end": 261.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 261.2,
+      "end": 264.2,
+      "text": " So yeah, this validation split is just the fraction of the training data to be"
+    },
+    {
+      "number": "output011",
+      "start": 264.2,
+      "end": 265.6,
+      "text": " used as validation data."
+    },
+    {
+      "number": "output011",
+      "start": 266.1,
+      "end": 272.4,
+      "text": " So essentially every single epoch what's going on is TensorFlow saying leave"
+    },
+    {
+      "number": "output011",
+      "start": 272.4,
+      "end": 277.1,
+      "text": " certain if this is point two, then leave 20% out and we're going to test"
+    },
+    {
+      "number": "output011",
+      "start": 277.1,
+      "end": 280.1,
+      "text": " how the model performs on that 20% that we've left out."
+    },
+    {
+      "number": "output011",
+      "start": 280.5,
+      "end": 280.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 280.8,
+      "end": 285.40000000000003,
+      "text": " So it's basically like our validation data set, but TensorFlow does it on"
+    },
+    {
+      "number": "output011",
+      "start": 285.40000000000003,
+      "end": 287.20000000000005,
+      "text": " our training data set during the training."
+    },
+    {
+      "number": "output011",
+      "start": 287.20000000000005,
+      "end": 291.6,
+      "text": " So we have now a measure outside of just our validation data set to see,"
+    },
+    {
+      "number": "output011",
+      "start": 291.70000000000005,
+      "end": 292.90000000000003,
+      "text": " you know, what's going on."
+    },
+    {
+      "number": "output011",
+      "start": 293.70000000000005,
+      "end": 299.20000000000005,
+      "text": " So validation split, I'm going to make that zero point two and we can run this."
+    },
+    {
+      "number": "output011",
+      "start": 299.40000000000003,
+      "end": 300.6,
+      "text": " So if I run that."
+    },
+    {
+      "number": "output011",
+      "start": 303.40000000000003,
+      "end": 303.90000000000003,
+      "text": " All right."
+    },
+    {
+      "number": "output011",
+      "start": 304.09999999999997,
+      "end": 311.79999999999995,
+      "text": " And I'm actually going to set verbose equal to zero, which means, okay,"
+    },
+    {
+      "number": "output011",
+      "start": 311.79999999999995,
+      "end": 314.9,
+      "text": " don't print anything because printing something for a hundred epochs might get"
+    },
+    {
+      "number": "output011",
+      "start": 314.9,
+      "end": 315.5,
+      "text": " kind of annoying."
+    },
+    {
+      "number": "output011",
+      "start": 316.59999999999997,
+      "end": 321.4,
+      "text": " So I'm just going to let it run, let it train and then we'll see what happens."
+    },
+    {
+      "number": "output011",
+      "start": 328.09999999999997,
+      "end": 328.5,
+      "text": " Cool."
+    },
+    {
+      "number": "output011",
+      "start": 328.59999999999997,
+      "end": 329.7,
+      "text": " So it finished training."
+    },
+    {
+      "number": "output011",
+      "start": 330.09999999999997,
+      "end": 333.4,
+      "text": " And now what I can do is because, you know, I've already defined these two"
+    },
+    {
+      "number": "output011",
+      "start": 333.4,
+      "end": 340.4,
+      "text": " functions, I can go ahead and I can plot the loss loss of that history."
+    },
+    {
+      "number": "output011",
+      "start": 341.09999999999997,
+      "end": 345.29999999999995,
+      "text": " And I can also plot the accuracy throughout the training."
+    },
+    {
+      "number": "output011",
+      "start": 347.59999999999997,
+      "end": 352.09999999999997,
+      "text": " So this is a little bit ish what we're looking for."
+    },
+    {
+      "number": "output011",
+      "start": 352.4,
+      "end": 357.7,
+      "text": " We definitely are looking for a steadily decreasing loss and an increasing"
+    },
+    {
+      "number": "output011",
+      "start": 357.7,
+      "end": 358.5,
+      "text": " accuracy."
+    },
+    {
+      "number": "output011",
+      "start": 358.9,
+      "end": 363.29999999999995,
+      "text": " So here we do see that, you know, our validation accuracy improves from"
+    },
+    {
+      "number": "output011",
+      "start": 364.4,
+      "end": 370.0,
+      "text": " around point seven, seven or something all the way up to somewhere around point"
+    },
+    {
+      "number": "output011",
+      "start": 370.09999999999997,
+      "end": 373.5,
+      "text": " maybe eight one and our loss is decreasing."
+    },
+    {
+      "number": "output011",
+      "start": 373.5,
+      "end": 374.2,
+      "text": " So this is good."
+    },
+    {
+      "number": "output011",
+      "start": 374.7,
+      "end": 379.29999999999995,
+      "text": " It is expected that the validation loss and accuracy is performing worse than"
+    },
+    {
+      "number": "output011",
+      "start": 380.09999999999997,
+      "end": 382.2,
+      "text": " the training loss or accuracy."
+    },
+    {
+      "number": "output011",
+      "start": 382.2,
+      "end": 385.0,
+      "text": " And that's because our model is training on that data."
+    },
+    {
+      "number": "output011",
+      "start": 385.0,
+      "end": 386.7,
+      "text": " So it's adapting to that data."
+    },
+    {
+      "number": "output011",
+      "start": 387.0,
+      "end": 390.5,
+      "text": " Whereas the validation stuff is, you know, stuff that it hasn't seen yet."
+    },
+    {
+      "number": "output011",
+      "start": 390.59999999999997,
+      "end": 392.4,
+      "text": " So, so that's why."
+    },
+    {
+      "number": "output011",
+      "start": 393.5,
+      "end": 397.0,
+      "text": " So in machine learning, as we saw above, we could change a bunch of the"
+    },
+    {
+      "number": "output011",
+      "start": 397.0,
+      "end": 397.59999999999997,
+      "text": " parameters, right?"
+    },
+    {
+      "number": "output011",
+      "start": 397.59999999999997,
+      "end": 399.4,
+      "text": " Like I could change this to 64."
+    },
+    {
+      "number": "output011",
+      "start": 399.4,
+      "end": 404.0,
+      "text": " So now it'd be a row of 64 nodes and then 32 and then one."
+    },
+    {
+      "number": "output011",
+      "start": 405.0,
+      "end": 410.09999999999997,
+      "text": " So I can change some of these parameters and a lot of machine learning is"
+    },
+    {
+      "number": "output011",
+      "start": 410.09999999999997,
+      "end": 413.29999999999995,
+      "text": " trying to find, Hey, what do we set these hyper parameters to?"
+    },
+    {
+      "number": "output011",
+      "start": 414.5,
+      "end": 421.0,
+      "text": " So what I'm actually going to do is I'm going to rewrite this so that we"
+    },
+    {
+      "number": "output011",
+      "start": 421.0,
+      "end": 422.0,
+      "text": " can do something."
+    },
+    {
+      "number": "output011",
+      "start": 422.0,
+      "end": 423.09999999999997,
+      "text": " What's known as a grid search."
+    },
+    {
+      "number": "output011",
+      "start": 423.1,
+      "end": 427.90000000000003,
+      "text": " So we can search through an entire space of, Hey, what happens if, you"
+    },
+    {
+      "number": "output011",
+      "start": 427.90000000000003,
+      "end": 435.8,
+      "text": " know, we have 64 nodes and 64 nodes or 16 nodes and 16 nodes and so on."
+    },
+    {
+      "number": "output011",
+      "start": 437.70000000000005,
+      "end": 443.5,
+      "text": " And then on top of all that, we can, you know, we can change this learning"
+    },
+    {
+      "number": "output011",
+      "start": 443.5,
+      "end": 448.70000000000005,
+      "text": " rate, we can change how many epochs we can change, you know, the batch size."
+    },
+    {
+      "number": "output011",
+      "start": 448.70000000000005,
+      "end": 451.1,
+      "text": " All these things might affect our training."
+    },
+    {
+      "number": "output011",
+      "start": 451.70000000000005,
+      "end": 457.5,
+      "text": " And just for kicks, I'm also going to add what's known as a dropout layer"
+    },
+    {
+      "number": "output011",
+      "start": 458.3,
+      "end": 458.70000000000005,
+      "text": " in here."
+    },
+    {
+      "number": "output011",
+      "start": 461.6,
+      "end": 467.6,
+      "text": " And what dropout is doing is saying, Hey, randomly choose with at this rate,"
+    },
+    {
+      "number": "output011",
+      "start": 467.70000000000005,
+      "end": 473.1,
+      "text": " certain nodes and don't train them in, you know, a certain iteration."
+    },
+    {
+      "number": "output011",
+      "start": 473.1,
+      "end": 475.3,
+      "text": " So this helps prevent overfitting."
+    },
+    {
+      "number": "output011",
+      "start": 476.20000000000005,
+      "end": 476.6,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 477.1,
+      "end": 483.90000000000003,
+      "text": " So I'm actually going to define this as a function called train model."
+    },
+    {
+      "number": "output011",
+      "start": 484.20000000000005,
+      "end": 492.8,
+      "text": " We're going to pass an X train, Y train, the number of nodes, the dropout,"
+    },
+    {
+      "number": "output011",
+      "start": 494.1,
+      "end": 498.6,
+      "text": " you know, the probability that we just talked about learning rate."
+    },
+    {
+      "number": "output011",
+      "start": 499.20000000000005,
+      "end": 502.40000000000003,
+      "text": " So I'm actually going to say LR batch size."
+    },
+    {
+      "number": "output011",
+      "start": 503.4,
+      "end": 507.59999999999997,
+      "text": " And we can also pass the number of epochs, right?"
+    },
+    {
+      "number": "output011",
+      "start": 507.59999999999997,
+      "end": 509.0,
+      "text": " I mentioned that as a parameter."
+    },
+    {
+      "number": "output011",
+      "start": 510.59999999999997,
+      "end": 515.0,
+      "text": " So indent this so it goes under here and with these two, I'm going to set"
+    },
+    {
+      "number": "output011",
+      "start": 515.0,
+      "end": 517.1,
+      "text": " this equal to number of nodes."
+    },
+    {
+      "number": "output011",
+      "start": 518.6999999999999,
+      "end": 522.8,
+      "text": " And now with the two dropout layers, I'm going to set dropout, Rob."
+    },
+    {
+      "number": "output011",
+      "start": 523.1,
+      "end": 528.5,
+      "text": " So now, you know, the probability of turning off a node during the training"
+    },
+    {
+      "number": "output011",
+      "start": 528.8,
+      "end": 530.3,
+      "text": " is equal to dropout prop."
+    },
+    {
+      "number": "output011",
+      "start": 531.3,
+      "end": 533.3,
+      "text": " And I'm going to keep the output layer the same."
+    },
+    {
+      "number": "output011",
+      "start": 534.1999999999999,
+      "end": 537.6999999999999,
+      "text": " Now I'm compiling it, but this here is now going to be my learning rate."
+    },
+    {
+      "number": "output011",
+      "start": 538.3,
+      "end": 541.1999999999999,
+      "text": " And I still want binary cross entropy and app accuracy."
+    },
+    {
+      "number": "output011",
+      "start": 542.8,
+      "end": 550.0,
+      "text": " We are actually going to train our model inside of this function."
+    },
+    {
+      "number": "output011",
+      "start": 550.8,
+      "end": 556.4,
+      "text": " But here we can do the epochs, equals epochs, and this is equal to whatever,"
+    },
+    {
+      "number": "output011",
+      "start": 556.4,
+      "end": 560.0,
+      "text": " you know, we're passing in X train, Y train,"
+    },
+    {
+      "number": "output011",
+      "start": 560.0,
+      "end": 560.9,
+      "text": " belong right here."
+    },
+    {
+      "number": "output011",
+      "start": 561.3,
+      "end": 563.5,
+      "text": " Okay, so those are getting passed in as well."
+    },
+    {
+      "number": "output011",
+      "start": 564.1,
+      "end": 570.5,
+      "text": " And finally at the end, I'm going to return this model and the history of that model."
+    },
+    {
+      "number": "output011",
+      "start": 572.8,
+      "end": 573.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output011",
+      "start": 575.0,
+      "end": 582.6,
+      "text": " So now what I'll do is let's just go through all of these."
+    },
+    {
+      "number": "output011",
+      "start": 582.6,
+      "end": 585.0,
+      "text": " So let's say, let's keep epochs at 100."
+    },
+    {
+      "number": "output011",
+      "start": 585.6,
+      "end": 589.5,
+      "text": " And now what I can do is I can say, hey, for a number of nodes in"
+    },
+    {
+      "number": "output011",
+      "start": 589.9,
+      "end": 596.4,
+      "text": " let's say let's do 16, 32 and 64 to see what happens for the different dropout"
+    },
+    {
+      "number": "output011",
+      "start": 596.4,
+      "end": 599.9,
+      "text": " probabilities in, I mean,"
+    }
+  ],
+  "full_text": " I don't think I imported that up here. So we are going to import that down here. So I'm going to import TensorFlow as TF and enter cool. So my neural net model is going to be I'm going to use this. So essentially this is saying layer all these things that I'm about to pass in. So yeah, layer them linear stack of layers layer them as a model. And what that means? Nope, not that. So what that means is I can pass in some sort of layer and I'm just going to use a dense layer. Oops dot dense and let's say we have 32 units. Okay. I will also set the activation as real and at first we have to specify the input shape. So here we have 10 comma. All right. All right. So that's our first layer. Now our next layer. I'm just going to have another dense layer of 32 units all using Relu and that's it. So for the final layer, this is just going to be my output layer. It's going to just be one node and the activation is going to be sigmoid. So if you recall from our logistic regression, what happened there was when we had a sigmoid, it looks something like this, right? So by creating a sigmoid activation on our last layer, we're essentially projecting our predictions to be zero or one just like in logistic regression and that's going to help us. You know, we can just round to zero or one and classify that way. So this is my neural net model and I'm going to compile this. So in TensorFlow, we have to compile it. It's really cool because I can just literally pass in what type of optimizer I want and it'll do it. So here if I go to optimizers, I'm actually going to use Adam and you'll see that, you know, the learning rate is 0.001. So I'm just going to use that default. So 0.001 and my loss is going to be binary cross entropy and the metrics that I'm also going to include on here. So it already will consider loss, but I'm also going to tack on accuracy. So we can actually see that in a plot later on. All right. So I'm going to run this and one thing that I'm going to also do is I'm going to define these plot definitions. So I'm actually copying and pasting this. I got these from TensorFlow. So if you go on to some TensorFlow tutorial, they actually have these this like defined and that's exactly what I'm doing here. So I'm actually going to move the cell up run that. So we're basically plotting the loss over all the different epochs. Epochs means like training cycles and we're going to plot the accuracy over all the epochs. All right. So we have our model and now all that's left is let's train it. Okay. So I'm going to say history. So TensorFlow is great because it keeps track of the history of the training, which is why we can go and plot it later on. Now I'm going to set that equal to this neural net model and fit that with X trained Y trained. I'm going to make the number of epochs equal to let's say just let's just use a hundred for now and the batch size. I'm going to set equal to let's say 32. All right. And the validation split. Okay. So what the validation split does if it's down here somewhere. Okay. So yeah, this validation split is just the fraction of the training data to be used as validation data. So essentially every single epoch what's going on is TensorFlow saying leave certain if this is point two, then leave 20% out and we're going to test how the model performs on that 20% that we've left out. Okay. So it's basically like our validation data set, but TensorFlow does it on our training data set during the training. So we have now a measure outside of just our validation data set to see, you know, what's going on. So validation split, I'm going to make that zero point two and we can run this. So if I run that. All right. And I'm actually going to set verbose equal to zero, which means, okay, don't print anything because printing something for a hundred epochs might get kind of annoying. So I'm just going to let it run, let it train and then we'll see what happens. Cool. So it finished training. And now what I can do is because, you know, I've already defined these two functions, I can go ahead and I can plot the loss loss of that history. And I can also plot the accuracy throughout the training. So this is a little bit ish what we're looking for. We definitely are looking for a steadily decreasing loss and an increasing accuracy. So here we do see that, you know, our validation accuracy improves from around point seven, seven or something all the way up to somewhere around point maybe eight one and our loss is decreasing. So this is good. It is expected that the validation loss and accuracy is performing worse than the training loss or accuracy. And that's because our model is training on that data. So it's adapting to that data. Whereas the validation stuff is, you know, stuff that it hasn't seen yet. So, so that's why. So in machine learning, as we saw above, we could change a bunch of the parameters, right? Like I could change this to 64. So now it'd be a row of 64 nodes and then 32 and then one. So I can change some of these parameters and a lot of machine learning is trying to find, Hey, what do we set these hyper parameters to? So what I'm actually going to do is I'm going to rewrite this so that we can do something. What's known as a grid search. So we can search through an entire space of, Hey, what happens if, you know, we have 64 nodes and 64 nodes or 16 nodes and 16 nodes and so on. And then on top of all that, we can, you know, we can change this learning rate, we can change how many epochs we can change, you know, the batch size. All these things might affect our training. And just for kicks, I'm also going to add what's known as a dropout layer in here. And what dropout is doing is saying, Hey, randomly choose with at this rate, certain nodes and don't train them in, you know, a certain iteration. So this helps prevent overfitting. Okay. So I'm actually going to define this as a function called train model. We're going to pass an X train, Y train, the number of nodes, the dropout, you know, the probability that we just talked about learning rate. So I'm actually going to say LR batch size. And we can also pass the number of epochs, right? I mentioned that as a parameter. So indent this so it goes under here and with these two, I'm going to set this equal to number of nodes. And now with the two dropout layers, I'm going to set dropout, Rob. So now, you know, the probability of turning off a node during the training is equal to dropout prop. And I'm going to keep the output layer the same. Now I'm compiling it, but this here is now going to be my learning rate. And I still want binary cross entropy and app accuracy. We are actually going to train our model inside of this function. But here we can do the epochs, equals epochs, and this is equal to whatever, you know, we're passing in X train, Y train, belong right here. Okay, so those are getting passed in as well. And finally at the end, I'm going to return this model and the history of that model. Okay. So now what I'll do is let's just go through all of these. So let's say, let's keep epochs at 100. And now what I can do is I can say, hey, for a number of nodes in let's say let's do 16, 32 and 64 to see what happens for the different dropout probabilities in, I mean,"
+}

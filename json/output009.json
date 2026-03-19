@@ -1,0 +1,953 @@
+{
+  "chunks": [
+    {
+      "number": "output009",
+      "start": 0.0,
+      "end": 3.72,
+      "text": " In 2D, it's a line, but in 3D, it would be a plane,"
+    },
+    {
+      "number": "output009",
+      "start": 3.72,
+      "end": 6.44,
+      "text": " and then you can also have more and more dimensions."
+    },
+    {
+      "number": "output009",
+      "start": 6.44,
+      "end": 7.84,
+      "text": " So the proper term is actually,"
+    },
+    {
+      "number": "output009",
+      "start": 7.84,
+      "end": 11.8,
+      "text": " I wanna find the hyperplane that best differentiates"
+    },
+    {
+      "number": "output009",
+      "start": 11.8,
+      "end": 13.0,
+      "text": " these two classes."
+    },
+    {
+      "number": "output009",
+      "start": 14.24,
+      "end": 16.92,
+      "text": " Let's see a few examples, okay?"
+    },
+    {
+      "number": "output009",
+      "start": 16.92,
+      "end": 21.92,
+      "text": " So first, between these three lines,"
+    },
+    {
+      "number": "output009",
+      "start": 22.92,
+      "end": 26.92,
+      "text": " let's say A, B, and C."
+    },
+    {
+      "number": "output009",
+      "start": 28.360000000000003,
+      "end": 31.36,
+      "text": " Which one is the best divider of the data?"
+    },
+    {
+      "number": "output009",
+      "start": 31.36,
+      "end": 34.36,
+      "text": " Which one has all the data on one side or the other?"
+    },
+    {
+      "number": "output009",
+      "start": 34.36,
+      "end": 37.92,
+      "text": " Or at least if it doesn't, which one divides it the most?"
+    },
+    {
+      "number": "output009",
+      "start": 37.92,
+      "end": 40.92,
+      "text": " Which one has the most defined boundary"
+    },
+    {
+      "number": "output009",
+      "start": 40.92,
+      "end": 42.92,
+      "text": " between the two different groups?"
+    },
+    {
+      "number": "output009",
+      "start": 46.36,
+      "end": 49.36,
+      "text": " So, let's say we have a line,"
+    },
+    {
+      "number": "output009",
+      "start": 50.36,
+      "end": 55.36,
+      "text": " so this question should be pretty straightforward."
+    },
+    {
+      "number": "output009",
+      "start": 56.36,
+      "end": 58.12,
+      "text": " It should be A, right?"
+    },
+    {
+      "number": "output009",
+      "start": 58.12,
+      "end": 61.879999999999995,
+      "text": " Because A has that clear distinct line between"
+    },
+    {
+      "number": "output009",
+      "start": 61.879999999999995,
+      "end": 66.76,
+      "text": " where everything on this side of A is one label,"
+    },
+    {
+      "number": "output009",
+      "start": 66.76,
+      "end": 69.12,
+      "text": " it's negative, and everything on this side of A"
+    },
+    {
+      "number": "output009",
+      "start": 69.12,
+      "end": 70.84,
+      "text": " is the other label, it's positive."
+    },
+    {
+      "number": "output009",
+      "start": 72.64,
+      "end": 76.84,
+      "text": " So what if I have A, but then what if I had drawn my B"
+    },
+    {
+      "number": "output009",
+      "start": 77.72,
+      "end": 82.72,
+      "text": " like this and my C, maybe like this?"
+    },
+    {
+      "number": "output009",
+      "start": 85.72,
+      "end": 88.2,
+      "text": " Sorry, the labels are kinda close together."
+    },
+    {
+      "number": "output009",
+      "start": 89.64,
+      "end": 92.2,
+      "text": " But now which one is the best?"
+    },
+    {
+      "number": "output009",
+      "start": 94.72,
+      "end": 98.88,
+      "text": " So I would argue that it's still A, right?"
+    },
+    {
+      "number": "output009",
+      "start": 98.88,
+      "end": 100.84,
+      "text": " And why is it still A?"
+    },
+    {
+      "number": "output009",
+      "start": 100.84,
+      "end": 103.12,
+      "text": " Because in these other two,"
+    },
+    {
+      "number": "output009",
+      "start": 104.12,
+      "end": 109.12,
+      "text": " look at how close this is to these points, right?"
+    },
+    {
+      "number": "output009",
+      "start": 111.64,
+      "end": 116.64,
+      "text": " So if I had some new point that I wanted to estimate,"
+    },
+    {
+      "number": "output009",
+      "start": 116.84,
+      "end": 119.52000000000001,
+      "text": " okay, say I didn't have A or B,"
+    },
+    {
+      "number": "output009",
+      "start": 119.52000000000001,
+      "end": 121.64,
+      "text": " so let's say we're just working with C."
+    },
+    {
+      "number": "output009",
+      "start": 121.64,
+      "end": 124.16,
+      "text": " Let's say I have some new point that's right here,"
+    },
+    {
+      "number": "output009",
+      "start": 125.72,
+      "end": 127.84,
+      "text": " or maybe a new point that's right there."
+    },
+    {
+      "number": "output009",
+      "start": 128.84,
+      "end": 132.48000000000002,
+      "text": " Well, it seems like just logically looking at this,"
+    },
+    {
+      "number": "output009",
+      "start": 132.48,
+      "end": 134.84,
+      "text": " I mean, without the boundary,"
+    },
+    {
+      "number": "output009",
+      "start": 134.84,
+      "end": 139.84,
+      "text": " that would probably go under the positives, right?"
+    },
+    {
+      "number": "output009",
+      "start": 140.83999999999997,
+      "end": 143.88,
+      "text": " I mean, it's pretty close to that other positive."
+    },
+    {
+      "number": "output009",
+      "start": 143.88,
+      "end": 147.48,
+      "text": " So one thing that we care about in SVNs"
+    },
+    {
+      "number": "output009",
+      "start": 147.48,
+      "end": 152.04,
+      "text": " is something known as the margin, okay?"
+    },
+    {
+      "number": "output009",
+      "start": 152.04,
+      "end": 155.07999999999998,
+      "text": " So not only do we want to separate"
+    },
+    {
+      "number": "output009",
+      "start": 155.07999999999998,
+      "end": 157.12,
+      "text": " the two classes really well,"
+    },
+    {
+      "number": "output009",
+      "start": 157.12,
+      "end": 160.72,
+      "text": " we also care about the boundary in between"
+    },
+    {
+      "number": "output009",
+      "start": 160.72,
+      "end": 163.88,
+      "text": " where the points in those classes in our data set are"
+    },
+    {
+      "number": "output009",
+      "start": 163.88,
+      "end": 165.88,
+      "text": " and the line that we're drawing."
+    },
+    {
+      "number": "output009",
+      "start": 165.88,
+      "end": 170.88,
+      "text": " So in a line like this,"
+    },
+    {
+      "number": "output009",
+      "start": 171.3,
+      "end": 176.3,
+      "text": " the closest values to this line might be like here."
+    },
+    {
+      "number": "output009",
+      "start": 180.52,
+      "end": 183.52,
+      "text": " And I'm trying to draw these perpendicular, right?"
+    },
+    {
+      "number": "output009",
+      "start": 184.52,
+      "end": 188.52,
+      "text": " And so this effectively,"
+    },
+    {
+      "number": "output009",
+      "start": 188.52,
+      "end": 191.52,
+      "text": " if I switch over to these dotted lines,"
+    },
+    {
+      "number": "output009",
+      "start": 195.52,
+      "end": 196.52,
+      "text": " if I can draw this right,"
+    },
+    {
+      "number": "output009",
+      "start": 199.52,
+      "end": 203.52,
+      "text": " so these effectively are what's known as the margins."
+    },
+    {
+      "number": "output009",
+      "start": 208.52,
+      "end": 211.52,
+      "text": " Okay, so these both here,"
+    },
+    {
+      "number": "output009",
+      "start": 212.52,
+      "end": 216.52,
+      "text": " these are our margins in our SVNs"
+    },
+    {
+      "number": "output009",
+      "start": 218.52,
+      "end": 220.52,
+      "text": " and our goal is to maximize those margins."
+    },
+    {
+      "number": "output009",
+      "start": 220.52,
+      "end": 222.52,
+      "text": " So not only do we want the line that best separates"
+    },
+    {
+      "number": "output009",
+      "start": 222.52,
+      "end": 223.52,
+      "text": " the two different classes,"
+    },
+    {
+      "number": "output009",
+      "start": 223.52,
+      "end": 227.52,
+      "text": " we want the line that has the largest margin"
+    },
+    {
+      "number": "output009",
+      "start": 228.52,
+      "end": 233.52,
+      "text": " and the data points that lie on the margin lines."
+    },
+    {
+      "number": "output009",
+      "start": 234.52,
+      "end": 235.52,
+      "text": " So basically these are the data points"
+    },
+    {
+      "number": "output009",
+      "start": 235.52,
+      "end": 238.52,
+      "text": " that's helping us define our divider."
+    },
+    {
+      "number": "output009",
+      "start": 238.52,
+      "end": 241.52,
+      "text": " These are what we call support vectors,"
+    },
+    {
+      "number": "output009",
+      "start": 244.52,
+      "end": 247.52,
+      "text": " hence the name support vector machines."
+    },
+    {
+      "number": "output009",
+      "start": 247.52,
+      "end": 250.52,
+      "text": " Okay, so the issue with SVM sometimes"
+    },
+    {
+      "number": "output009",
+      "start": 250.52,
+      "end": 254.52,
+      "text": " is that they're not so robust to outliers, right?"
+    },
+    {
+      "number": "output009",
+      "start": 255.52,
+      "end": 260.52,
+      "text": " So for example, if I had one outlier like this up here,"
+    },
+    {
+      "number": "output009",
+      "start": 261.52,
+      "end": 266.52,
+      "text": " that would totally change where I want my support vector to be,"
+    },
+    {
+      "number": "output009",
+      "start": 266.52,
+      "end": 269.52,
+      "text": " even though that might be my only outlier, okay?"
+    },
+    {
+      "number": "output009",
+      "start": 270.52,
+      "end": 274.52,
+      "text": " So that's just something to keep in mind as you're working with SVM"
+    },
+    {
+      "number": "output009",
+      "start": 274.52,
+      "end": 277.52,
+      "text": " is it might not be the best model"
+    },
+    {
+      "number": "output009",
+      "start": 277.52,
+      "end": 279.52,
+      "text": " if there are outliers in your dataset."
+    },
+    {
+      "number": "output009",
+      "start": 280.52,
+      "end": 283.52,
+      "text": " Okay, so another example of SVM's might be,"
+    },
+    {
+      "number": "output009",
+      "start": 283.52,
+      "end": 285.52,
+      "text": " let's say that we have data like this,"
+    },
+    {
+      "number": "output009",
+      "start": 285.52,
+      "end": 289.52,
+      "text": " I'm just going to use a one-dimensional dataset for this example."
+    },
+    {
+      "number": "output009",
+      "start": 289.52,
+      "end": 292.52,
+      "text": " Let's say we have a dataset that looks like this."
+    },
+    {
+      "number": "output009",
+      "start": 293.52,
+      "end": 298.52,
+      "text": " Well, our separator should be perpendicular to this line,"
+    },
+    {
+      "number": "output009",
+      "start": 299.52,
+      "end": 300.52,
+      "text": " but it should be somewhere along this line."
+    },
+    {
+      "number": "output009",
+      "start": 300.52,
+      "end": 303.52,
+      "text": " So it could be anywhere like this."
+    },
+    {
+      "number": "output009",
+      "start": 304.52,
+      "end": 307.52,
+      "text": " You might argue, okay, well, there's one here"
+    },
+    {
+      "number": "output009",
+      "start": 307.52,
+      "end": 310.52,
+      "text": " and then you could also just draw another one over here, right?"
+    },
+    {
+      "number": "output009",
+      "start": 310.52,
+      "end": 312.52,
+      "text": " And then maybe you can have two SVMs,"
+    },
+    {
+      "number": "output009",
+      "start": 312.52,
+      "end": 314.52,
+      "text": " but that's not really how SVMs work."
+    },
+    {
+      "number": "output009",
+      "start": 315.52,
+      "end": 319.52,
+      "text": " But one thing that we can do is we can create some sort of projection."
+    },
+    {
+      "number": "output009",
+      "start": 320.52,
+      "end": 324.52,
+      "text": " So I realized here that one thing I forgot to do"
+    },
+    {
+      "number": "output009",
+      "start": 324.52,
+      "end": 326.52,
+      "text": " was to label where zero was."
+    },
+    {
+      "number": "output009",
+      "start": 326.52,
+      "end": 329.52,
+      "text": " So let's just say zero is here."
+    },
+    {
+      "number": "output009",
+      "start": 331.52,
+      "end": 333.52,
+      "text": " Now, what I'm going to do is I'm going to say,"
+    },
+    {
+      "number": "output009",
+      "start": 333.52,
+      "end": 337.52,
+      "text": " okay, I'm going to have X and then I'm going to have X,"
+    },
+    {
+      "number": "output009",
+      "start": 338.52,
+      "end": 340.52,
+      "text": " sorry, X zero and X one."
+    },
+    {
+      "number": "output009",
+      "start": 340.52,
+      "end": 342.52,
+      "text": " So X zero is just going to be my original X,"
+    },
+    {
+      "number": "output009",
+      "start": 342.52,
+      "end": 346.52,
+      "text": " but I'm going to make X one equal to,"
+    },
+    {
+      "number": "output009",
+      "start": 346.52,
+      "end": 350.52,
+      "text": " let's say X squared."
+    },
+    {
+      "number": "output009",
+      "start": 350.52,
+      "end": 353.52,
+      "text": " So whatever is this squared, right?"
+    },
+    {
+      "number": "output009",
+      "start": 353.52,
+      "end": 358.52,
+      "text": " So now my negatives would be, you know, maybe somewhere here,"
+    },
+    {
+      "number": "output009",
+      "start": 359.52,
+      "end": 364.52,
+      "text": " here, just pretend that it's somewhere up here, right?"
+    },
+    {
+      "number": "output009",
+      "start": 364.52,
+      "end": 372.52,
+      "text": " And now my pluses might be something like that."
+    },
+    {
+      "number": "output009",
+      "start": 373.52,
+      "end": 375.52,
+      "text": " And I'm going to run out of space over here."
+    },
+    {
+      "number": "output009",
+      "start": 375.52,
+      "end": 377.52,
+      "text": " So I'm just going to draw these together,"
+    },
+    {
+      "number": "output009",
+      "start": 377.52,
+      "end": 379.52,
+      "text": " use your imagination."
+    },
+    {
+      "number": "output009",
+      "start": 381.52,
+      "end": 384.52,
+      "text": " But once I draw it like this,"
+    },
+    {
+      "number": "output009",
+      "start": 386.52,
+      "end": 389.52,
+      "text": " well, it's a lot easier to apply a boundary, right?"
+    },
+    {
+      "number": "output009",
+      "start": 389.52,
+      "end": 393.52,
+      "text": " Now our SVM could be maybe something like this, this."
+    },
+    {
+      "number": "output009",
+      "start": 395.52,
+      "end": 397.52,
+      "text": " And now you see that we've divided our data set."
+    },
+    {
+      "number": "output009",
+      "start": 397.52,
+      "end": 400.52,
+      "text": " Now it's separable where one class is this way"
+    },
+    {
+      "number": "output009",
+      "start": 400.52,
+      "end": 403.52,
+      "text": " and the other class is that way."
+    },
+    {
+      "number": "output009",
+      "start": 404.52,
+      "end": 406.52,
+      "text": " Okay, so that's known as SVMs."
+    },
+    {
+      "number": "output009",
+      "start": 407.52,
+      "end": 409.52,
+      "text": " I do highly suggest that, you know,"
+    },
+    {
+      "number": "output009",
+      "start": 409.52,
+      "end": 411.52,
+      "text": " any of these models that we just mentioned,"
+    },
+    {
+      "number": "output009",
+      "start": 411.52,
+      "end": 412.52,
+      "text": " if you're interested in them,"
+    },
+    {
+      "number": "output009",
+      "start": 412.52,
+      "end": 415.52,
+      "text": " do go more in-depth mathematically into them."
+    },
+    {
+      "number": "output009",
+      "start": 415.52,
+      "end": 419.52,
+      "text": " Like how do we find this hyperplane, right?"
+    },
+    {
+      "number": "output009",
+      "start": 419.52,
+      "end": 421.52,
+      "text": " I'm not going to go over that in this specific course"
+    },
+    {
+      "number": "output009",
+      "start": 421.52,
+      "end": 424.52,
+      "text": " because you're just learning what an SVM is,"
+    },
+    {
+      "number": "output009",
+      "start": 424.52,
+      "end": 426.52,
+      "text": " but it's a good idea to know,"
+    },
+    {
+      "number": "output009",
+      "start": 426.52,
+      "end": 429.52,
+      "text": " oh, okay, this is the technique behind finding,"
+    },
+    {
+      "number": "output009",
+      "start": 429.52,
+      "end": 432.52,
+      "text": " you know, what exactly are the,"
+    },
+    {
+      "number": "output009",
+      "start": 432.52,
+      "end": 436.52,
+      "text": " how do you define the hyperplane that we're going to use?"
+    },
+    {
+      "number": "output009",
+      "start": 436.52,
+      "end": 440.52,
+      "text": " So anyways, this transformation that we did down here,"
+    },
+    {
+      "number": "output009",
+      "start": 440.52,
+      "end": 443.52,
+      "text": " this is known as the kernel trick."
+    },
+    {
+      "number": "output009",
+      "start": 446.52,
+      "end": 451.52,
+      "text": " So when we go from X to some coordinate X and then X squared,"
+    },
+    {
+      "number": "output009",
+      "start": 451.52,
+      "end": 454.52,
+      "text": " what we're doing is we are applying a kernel."
+    },
+    {
+      "number": "output009",
+      "start": 454.52,
+      "end": 456.52,
+      "text": " So that's why it's called the kernel trick."
+    },
+    {
+      "number": "output009",
+      "start": 458.52,
+      "end": 461.52,
+      "text": " So SVMs are actually really powerful and you'll see that here."
+    },
+    {
+      "number": "output009",
+      "start": 461.52,
+      "end": 467.52,
+      "text": " So from sklearn.svm, we are going to import SVC."
+    },
+    {
+      "number": "output009",
+      "start": 467.52,
+      "end": 471.52,
+      "text": " And SVC is our support vector classifier."
+    },
+    {
+      "number": "output009",
+      "start": 473.52,
+      "end": 477.52,
+      "text": " So with this, so with our SVM model,"
+    },
+    {
+      "number": "output009",
+      "start": 477.52,
+      "end": 481.52,
+      "text": " we are going to, you know, create an SVC model"
+    },
+    {
+      "number": "output009",
+      "start": 481.52,
+      "end": 488.52,
+      "text": " and we are going to again fit this to X train."
+    },
+    {
+      "number": "output009",
+      "start": 488.52,
+      "end": 489.52,
+      "text": " I could have just copy and pasted this."
+    },
+    {
+      "number": "output009",
+      "start": 489.52,
+      "end": 491.52,
+      "text": " I should have probably done that."
+    },
+    {
+      "number": "output009",
+      "start": 492.52,
+      "end": 493.52,
+      "text": " Okay."
+    },
+    {
+      "number": "output009",
+      "start": 494.52,
+      "end": 496.52,
+      "text": " Taking a bit longer."
+    },
+    {
+      "number": "output009",
+      "start": 496.52,
+      "end": 497.52,
+      "text": " All right."
+    },
+    {
+      "number": "output009",
+      "start": 499.52,
+      "end": 502.52,
+      "text": " Let's predict using our SVM model."
+    },
+    {
+      "number": "output009",
+      "start": 502.52,
+      "end": 505.52,
+      "text": " And here, let's see if I can hover over this."
+    },
+    {
+      "number": "output009",
+      "start": 505.52,
+      "end": 506.52,
+      "text": " Right."
+    },
+    {
+      "number": "output009",
+      "start": 506.52,
+      "end": 510.52,
+      "text": " So again, you see a lot of these different parameters here"
+    },
+    {
+      "number": "output009",
+      "start": 510.52,
+      "end": 516.52,
+      "text": " that you can go back and change if you were creating a production level model."
+    },
+    {
+      "number": "output009",
+      "start": 516.52,
+      "end": 517.52,
+      "text": " Okay."
+    },
+    {
+      "number": "output009",
+      "start": 517.52,
+      "end": 521.52,
+      "text": " But in this specific case, we'll just use it out of the box again."
+    },
+    {
+      "number": "output009",
+      "start": 524.52,
+      "end": 527.52,
+      "text": " So if I make predictions, you'll note that, wow,"
+    },
+    {
+      "number": "output009",
+      "start": 527.52,
+      "end": 531.52,
+      "text": " the accuracy actually jumps to 87% with the SVM."
+    },
+    {
+      "number": "output009",
+      "start": 531.52,
+      "end": 535.52,
+      "text": " And even with class zero, there's nothing less than, you know, 0.8,"
+    },
+    {
+      "number": "output009",
+      "start": 535.52,
+      "end": 536.52,
+      "text": " which is great."
+    },
+    {
+      "number": "output009",
+      "start": 537.52,
+      "end": 540.52,
+      "text": " And for class one, I mean, everything's at 0.9,"
+    },
+    {
+      "number": "output009",
+      "start": 540.52,
+      "end": 543.52,
+      "text": " which is higher than anything that we had seen to this point."
+    },
+    {
+      "number": "output009",
+      "start": 546.52,
+      "end": 550.52,
+      "text": " So so far we've gone over four different classification models."
+    },
+    {
+      "number": "output009",
+      "start": 550.52,
+      "end": 554.52,
+      "text": " We've done SVM, logistic regression, naive Bayes and KNN."
+    },
+    {
+      "number": "output009",
+      "start": 554.52,
+      "end": 557.52,
+      "text": " And these are just simple ways on how to implement them."
+    },
+    {
+      "number": "output009",
+      "start": 557.52,
+      "end": 562.52,
+      "text": " Each of these, they have different, you know, they have different hyper parameters"
+    },
+    {
+      "number": "output009",
+      "start": 562.52,
+      "end": 569.52,
+      "text": " that you can go and you can toggle and you can try to see if that helps later on or not."
+    },
+    {
+      "number": "output009",
+      "start": 569.52,
+      "end": 576.52,
+      "text": " But for the most part, they perform, they give us around 70 to 80% accuracy."
+    },
+    {
+      "number": "output009",
+      "start": 577.52,
+      "end": 579.52,
+      "text": " Okay. With SVM being the best."
+    },
+    {
+      "number": "output009",
+      "start": 579.52,
+      "end": 583.52,
+      "text": " Now, let's see if we can actually beat that using a neural net."
+    },
+    {
+      "number": "output009",
+      "start": 583.52,
+      "end": 587.52,
+      "text": " Now, the final type of model that I wanted to talk about is known as a neural net"
+    },
+    {
+      "number": "output009",
+      "start": 587.52,
+      "end": 592.52,
+      "text": " or neural network and neural nets look something like this."
+    },
+    {
+      "number": "output009",
+      "start": 592.52,
+      "end": 594.52,
+      "text": " So you have an input layer."
+    },
+    {
+      "number": "output009",
+      "start": 594.52,
+      "end": 596.52,
+      "text": " This is where all your features would go."
+    },
+    {
+      "number": "output009",
+      "start": 596.52,
+      "end": 599.52,
+      "text": " And they have all these arrows pointing to some."
+    }
+  ],
+  "full_text": " In 2D, it's a line, but in 3D, it would be a plane, and then you can also have more and more dimensions. So the proper term is actually, I wanna find the hyperplane that best differentiates these two classes. Let's see a few examples, okay? So first, between these three lines, let's say A, B, and C. Which one is the best divider of the data? Which one has all the data on one side or the other? Or at least if it doesn't, which one divides it the most? Which one has the most defined boundary between the two different groups? So, let's say we have a line, so this question should be pretty straightforward. It should be A, right? Because A has that clear distinct line between where everything on this side of A is one label, it's negative, and everything on this side of A is the other label, it's positive. So what if I have A, but then what if I had drawn my B like this and my C, maybe like this? Sorry, the labels are kinda close together. But now which one is the best? So I would argue that it's still A, right? And why is it still A? Because in these other two, look at how close this is to these points, right? So if I had some new point that I wanted to estimate, okay, say I didn't have A or B, so let's say we're just working with C. Let's say I have some new point that's right here, or maybe a new point that's right there. Well, it seems like just logically looking at this, I mean, without the boundary, that would probably go under the positives, right? I mean, it's pretty close to that other positive. So one thing that we care about in SVNs is something known as the margin, okay? So not only do we want to separate the two classes really well, we also care about the boundary in between where the points in those classes in our data set are and the line that we're drawing. So in a line like this, the closest values to this line might be like here. And I'm trying to draw these perpendicular, right? And so this effectively, if I switch over to these dotted lines, if I can draw this right, so these effectively are what's known as the margins. Okay, so these both here, these are our margins in our SVNs and our goal is to maximize those margins. So not only do we want the line that best separates the two different classes, we want the line that has the largest margin and the data points that lie on the margin lines. So basically these are the data points that's helping us define our divider. These are what we call support vectors, hence the name support vector machines. Okay, so the issue with SVM sometimes is that they're not so robust to outliers, right? So for example, if I had one outlier like this up here, that would totally change where I want my support vector to be, even though that might be my only outlier, okay? So that's just something to keep in mind as you're working with SVM is it might not be the best model if there are outliers in your dataset. Okay, so another example of SVM's might be, let's say that we have data like this, I'm just going to use a one-dimensional dataset for this example. Let's say we have a dataset that looks like this. Well, our separator should be perpendicular to this line, but it should be somewhere along this line. So it could be anywhere like this. You might argue, okay, well, there's one here and then you could also just draw another one over here, right? And then maybe you can have two SVMs, but that's not really how SVMs work. But one thing that we can do is we can create some sort of projection. So I realized here that one thing I forgot to do was to label where zero was. So let's just say zero is here. Now, what I'm going to do is I'm going to say, okay, I'm going to have X and then I'm going to have X, sorry, X zero and X one. So X zero is just going to be my original X, but I'm going to make X one equal to, let's say X squared. So whatever is this squared, right? So now my negatives would be, you know, maybe somewhere here, here, just pretend that it's somewhere up here, right? And now my pluses might be something like that. And I'm going to run out of space over here. So I'm just going to draw these together, use your imagination. But once I draw it like this, well, it's a lot easier to apply a boundary, right? Now our SVM could be maybe something like this, this. And now you see that we've divided our data set. Now it's separable where one class is this way and the other class is that way. Okay, so that's known as SVMs. I do highly suggest that, you know, any of these models that we just mentioned, if you're interested in them, do go more in-depth mathematically into them. Like how do we find this hyperplane, right? I'm not going to go over that in this specific course because you're just learning what an SVM is, but it's a good idea to know, oh, okay, this is the technique behind finding, you know, what exactly are the, how do you define the hyperplane that we're going to use? So anyways, this transformation that we did down here, this is known as the kernel trick. So when we go from X to some coordinate X and then X squared, what we're doing is we are applying a kernel. So that's why it's called the kernel trick. So SVMs are actually really powerful and you'll see that here. So from sklearn.svm, we are going to import SVC. And SVC is our support vector classifier. So with this, so with our SVM model, we are going to, you know, create an SVC model and we are going to again fit this to X train. I could have just copy and pasted this. I should have probably done that. Okay. Taking a bit longer. All right. Let's predict using our SVM model. And here, let's see if I can hover over this. Right. So again, you see a lot of these different parameters here that you can go back and change if you were creating a production level model. Okay. But in this specific case, we'll just use it out of the box again. So if I make predictions, you'll note that, wow, the accuracy actually jumps to 87% with the SVM. And even with class zero, there's nothing less than, you know, 0.8, which is great. And for class one, I mean, everything's at 0.9, which is higher than anything that we had seen to this point. So so far we've gone over four different classification models. We've done SVM, logistic regression, naive Bayes and KNN. And these are just simple ways on how to implement them. Each of these, they have different, you know, they have different hyper parameters that you can go and you can toggle and you can try to see if that helps later on or not. But for the most part, they perform, they give us around 70 to 80% accuracy. Okay. With SVM being the best. Now, let's see if we can actually beat that using a neural net. Now, the final type of model that I wanted to talk about is known as a neural net or neural network and neural nets look something like this. So you have an input layer. This is where all your features would go. And they have all these arrows pointing to some."
+}

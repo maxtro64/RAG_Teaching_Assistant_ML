@@ -1,0 +1,401 @@
+{
+  "chunks": [
+    {
+      "number": "output014",
+      "start": 0.0,
+      "end": 6.38,
+      "text": " same x axis. But instead of plotting now where they are relative to this y, I'm going to"
+    },
+    {
+      "number": "output014",
+      "start": 6.38,
+      "end": 17.94,
+      "text": " plot these errors. So now I'm going to plot y minus y hat like this. Okay. And now, you"
+    },
+    {
+      "number": "output014",
+      "start": 17.94,
+      "end": 21.62,
+      "text": " know, this one is slightly positive. So it might be here. This one down here is negative."
+    },
+    {
+      "number": "output014",
+      "start": 21.62,
+      "end": 27.66,
+      "text": " It might be here. So our residual plot, it's literally just a plot of how, you know, the"
+    },
+    {
+      "number": "output014",
+      "start": 27.68,
+      "end": 34.54,
+      "text": " values are distributed around our line of best fit. So it looks like it might, you know,"
+    },
+    {
+      "number": "output014",
+      "start": 34.54,
+      "end": 47.04,
+      "text": " look something like this. Okay. So this might be our residual plot. And what normality means,"
+    },
+    {
+      "number": "output014",
+      "start": 47.06,
+      "end": 59.9,
+      "text": " so our assumptions are normality and homo skedasticity, skedasticity. I might have put"
+    },
+    {
+      "number": "output014",
+      "start": 59.9,
+      "end": 66.02,
+      "text": " you're that spelling. I don't really know. But what normality is saying is saying, okay,"
+    },
+    {
+      "number": "output014",
+      "start": 66.02,
+      "end": 73.3,
+      "text": " these residuals should be normally distributed. Okay. Around this line of best fit, it should"
+    },
+    {
+      "number": "output014",
+      "start": 73.3,
+      "end": 81.96,
+      "text": " follow a normal distribution. And now what homo skedasticity says, okay, our variance of these"
+    },
+    {
+      "number": "output014",
+      "start": 81.96,
+      "end": 88.75999999999999,
+      "text": " points should remain constant throughout. So this spread here should be approximately the same as"
+    },
+    {
+      "number": "output014",
+      "start": 88.75999999999999,
+      "end": 95.8,
+      "text": " this spread over here. Now, what's an example of where, you know, homo skedasticity is not held?"
+    },
+    {
+      "number": "output014",
+      "start": 96.61999999999999,
+      "end": 108.1,
+      "text": " Well, let's say that our original plot actually looks something like this. Okay. So now if we looked"
+    },
+    {
+      "number": "output014",
+      "start": 108.1,
+      "end": 118.62,
+      "text": " at the residuals for that, it might look something like that. And now if you we look at this spread"
+    },
+    {
+      "number": "output014",
+      "start": 118.62,
+      "end": 125.3,
+      "text": " of the points, it decreases, right? So now the spread is not constant, which means that homo"
+    },
+    {
+      "number": "output014",
+      "start": 125.32,
+      "end": 134.32,
+      "text": " skedasticity, this assumption would not be fulfilled. And it might not be appropriate to use linear"
+    },
+    {
+      "number": "output014",
+      "start": 134.32,
+      "end": 140.24,
+      "text": " regression. So that's just linear regression. Basically, we have a bunch of data points, we"
+    },
+    {
+      "number": "output014",
+      "start": 140.24,
+      "end": 147.51999999999998,
+      "text": " want to predict some y value for those. And we're trying to come up with this line of best fit that"
+    },
+    {
+      "number": "output014",
+      "start": 147.66,
+      "end": 156.9,
+      "text": " best describes, hey, given some value x, what would be my best guess of what y is? So let's move on to"
+    },
+    {
+      "number": "output014",
+      "start": 156.9,
+      "end": 166.46,
+      "text": " how do we evaluate a linear regression model? So the first measure that I'm going to talk about is"
+    },
+    {
+      "number": "output014",
+      "start": 166.46,
+      "end": 177.44,
+      "text": " known as mean absolute error or M a e for short. Okay. And mean absolute error is basically saying,"
+    },
+    {
+      "number": "output014",
+      "start": 177.48000000000002,
+      "end": 185.4,
+      "text": " all right, let's take all the errors. So all these residuals that we talked about, let's sum up the"
+    },
+    {
+      "number": "output014",
+      "start": 185.4,
+      "end": 190.92000000000002,
+      "text": " distance for all of them and then take the average. And then that can describe, you know, how far"
+    },
+    {
+      "number": "output014",
+      "start": 190.98,
+      "end": 198.5,
+      "text": " off are we? So the mathematical formula for that would be, okay, let's take all the residuals."
+    },
+    {
+      "number": "output014",
+      "start": 201.66,
+      "end": 209.98,
+      "text": " All right, so this is the distance. Actually, let me redraw a plot down here. So suppose I have a"
+    },
+    {
+      "number": "output014",
+      "start": 209.98,
+      "end": 223.04,
+      "text": " data set like like this. And here, all of my data points, right? And now let's say my line looks"
+    },
+    {
+      "number": "output014",
+      "start": 223.04,
+      "end": 236.64,
+      "text": " something like that. So my mean absolute error would be summing up all of these values. This was a"
+    },
+    {
+      "number": "output014",
+      "start": 237.22,
+      "end": 244.82,
+      "text": " mistake. So summing up all of these, and then dividing by how many data points I have. So what would be"
+    },
+    {
+      "number": "output014",
+      "start": 244.85999999999999,
+      "end": 252.33999999999997,
+      "text": " all the residuals, it would be yi, right? So every single point minus y hat i. So the prediction for"
+    },
+    {
+      "number": "output014",
+      "start": 252.33999999999997,
+      "end": 262.06,
+      "text": " that on here. And then we're going to sum over all of the different eyes in our data set. Right. So I, and"
+    },
+    {
+      "number": "output014",
+      "start": 262.08,
+      "end": 266.76,
+      "text": " then we divide by the number of points we have. So actually, I'm going to rewrite this to make it a little"
+    },
+    {
+      "number": "output014",
+      "start": 266.76,
+      "end": 273.28000000000003,
+      "text": " clear. So I is equal to whatever the first data point is all the way through the end data point. And then we"
+    },
+    {
+      "number": "output014",
+      "start": 273.28000000000003,
+      "end": 282.04,
+      "text": " divide it by n, which is how many points there are. Okay, so this is our measure of MAE. And this is"
+    },
+    {
+      "number": "output014",
+      "start": 282.04,
+      "end": 290.96,
+      "text": " basically telling us, okay, in on average, this is the distance between our predicted value and the actual"
+    },
+    {
+      "number": "output014",
+      "start": 290.97999999999996,
+      "end": 302.7,
+      "text": " value in our training set. Okay. And MAE is good because it allows us to, you know, when we get this value"
+    },
+    {
+      "number": "output014",
+      "start": 302.7,
+      "end": 311.58,
+      "text": " here, we can literally directly compare it to whatever units the y value is in. So let's say y is, we're"
+    },
+    {
+      "number": "output014",
+      "start": 311.58,
+      "end": 320.94,
+      "text": " talking, you know, the prediction of the price of a house, right, in dollars. Once we have, once we calculate"
+    },
+    {
+      "number": "output014",
+      "start": 320.94,
+      "end": 330.2,
+      "text": " the MAE, we can literally say, Oh, the average, you know, price, the average, how much we're off by is"
+    },
+    {
+      "number": "output014",
+      "start": 330.2,
+      "end": 337.58,
+      "text": " literally this many dollars. Okay. So that's the mean absolute error. An evaluation technique that's also"
+    },
+    {
+      "number": "output014",
+      "start": 337.58,
+      "end": 348.91999999999996,
+      "text": " closely related to that is called the mean squared error. And this is MSE for short. Okay. Now, if I take this"
+    },
+    {
+      "number": "output014",
+      "start": 348.91999999999996,
+      "end": 358.7,
+      "text": " plot again, and I duplicate it and move it down here. Well, the gist of mean squared error is kind of the"
+    },
+    {
+      "number": "output014",
+      "start": 358.7,
+      "end": 365.82,
+      "text": " same, but instead of the absolute value, we're going to square. So now the MSE is something along the lines"
+    },
+    {
+      "number": "output014",
+      "start": 365.82,
+      "end": 375.02,
+      "text": " of, okay, let's sum up something, right? So we're going to sum up all of our errors. So now I'm going to do yi"
+    },
+    {
+      "number": "output014",
+      "start": 375.02,
+      "end": 381.78,
+      "text": " minus y hat i. But instead of absolute valuing them, I'm going to square them all. And then I'm going to"
+    },
+    {
+      "number": "output014",
+      "start": 381.78,
+      "end": 390.9,
+      "text": " divide by n in order to find the mean. So basically, now I'm taking all of these different values, and I'm"
+    },
+    {
+      "number": "output014",
+      "start": 390.9,
+      "end": 400.97999999999996,
+      "text": " squaring them first before I add them to one another. And then I divide by n. And the reason why we like using"
+    },
+    {
+      "number": "output014",
+      "start": 400.97999999999996,
+      "end": 409.17999999999995,
+      "text": " mean squared error is that it helps us punish large errors in the prediction. And later on MSE might be"
+    },
+    {
+      "number": "output014",
+      "start": 409.17999999999995,
+      "end": 416.09999999999997,
+      "text": " important because of differentiability, right? So a quadratic equation is differentiable, you know, if you're"
+    },
+    {
+      "number": "output014",
+      "start": 416.14000000000004,
+      "end": 421.90000000000003,
+      "text": " familiar with calculus, a quadratic equation is different, differentiable, whereas the absolute value function is not"
+    },
+    {
+      "number": "output014",
+      "start": 421.90000000000003,
+      "end": 427.74,
+      "text": " totally differentiable everywhere. But if you don't understand that, don't worry about it. You won't really need it"
+    },
+    {
+      "number": "output014",
+      "start": 427.74,
+      "end": 434.34000000000003,
+      "text": " right now. And now one downside of mean squared error is that once I calculate the mean squared error over here,"
+    },
+    {
+      "number": "output014",
+      "start": 434.78000000000003,
+      "end": 442.98,
+      "text": " and I go back over to y and I want to compare the values. Well, it gets a little bit trickier to do that, because"
+    },
+    {
+      "number": "output014",
+      "start": 443.74,
+      "end": 453.5,
+      "text": " now my mean squared error is in terms of y squared, right? It's this is now squared. So instead of just dollars, how, you"
+    },
+    {
+      "number": "output014",
+      "start": 453.5,
+      "end": 461.26,
+      "text": " know, how many dollars off am I, I'm talking how many dollars squared off am I? And that, you know, to humans, it"
+    },
+    {
+      "number": "output014",
+      "start": 461.3,
+      "end": 470.78000000000003,
+      "text": " doesn't really make that much sense, which is why we have created something known as the root mean square error. And I'm"
+    },
+    {
+      "number": "output014",
+      "start": 470.82,
+      "end": 481.09999999999997,
+      "text": " just going to copy this diagram over here, because it's very, very similar to mean squared error. Except now we take a"
+    },
+    {
+      "number": "output014",
+      "start": 481.09999999999997,
+      "end": 491.05999999999995,
+      "text": " big squared root. Okay, so this is RMSE, and we take the square root of that mean squared error. And so now the term in"
+    },
+    {
+      "number": "output014",
+      "start": 491.05999999999995,
+      "end": 498.97999999999996,
+      "text": " which, you know, we're defining our error is now in terms of that dollar sign symbol again. So that's a pro of"
+    },
+    {
+      "number": "output014",
+      "start": 499.02000000000004,
+      "end": 506.78000000000003,
+      "text": " root mean squared error is that now we can say, okay, our error, according to this metric is this many dollar signs off from"
+    },
+    {
+      "number": "output014",
+      "start": 506.78000000000003,
+      "end": 516.58,
+      "text": " our predictor. Okay, so it's in the same unit, which is one of the pros of root mean squared error. And now finally, there"
+    },
+    {
+      "number": "output014",
+      "start": 516.58,
+      "end": 524.22,
+      "text": " is the coefficient of determination, or r squared. And this is a formula for r squared. So r squared is equal to one minus"
+    },
+    {
+      "number": "output014",
+      "start": 524.22,
+      "end": 542.58,
+      "text": " RSS over TSS. Okay, so what does that mean? Basically, RSS stands for the sum of the squared residuals. So maybe it should"
+    },
+    {
+      "number": "output014",
+      "start": 542.58,
+      "end": 558.5,
+      "text": " be SSR instead, but RSS sum of the squared residuals. And this is equal to if I take the sum of all the values, and I take yi minus"
+    },
+    {
+      "number": "output014",
+      "start": 558.5,
+      "end": 570.5400000000001,
+      "text": " y hat, I and square that, that is my RSS, right, it's a sum of the squared residuals. Now TSS, let me actually use a different"
+    },
+    {
+      "number": "output014",
+      "start": 570.54,
+      "end": 592.26,
+      "text": " color for that. So TSS is the total sum of squares. And what that means is that instead of being with respect to this prediction, we are"
+    },
+    {
+      "number": "output014",
+      "start": 592.26,
+      "end": 600.02,
+      "text": " instead going to take each y value"
+    }
+  ],
+  "full_text": " same x axis. But instead of plotting now where they are relative to this y, I'm going to plot these errors. So now I'm going to plot y minus y hat like this. Okay. And now, you know, this one is slightly positive. So it might be here. This one down here is negative. It might be here. So our residual plot, it's literally just a plot of how, you know, the values are distributed around our line of best fit. So it looks like it might, you know, look something like this. Okay. So this might be our residual plot. And what normality means, so our assumptions are normality and homo skedasticity, skedasticity. I might have put you're that spelling. I don't really know. But what normality is saying is saying, okay, these residuals should be normally distributed. Okay. Around this line of best fit, it should follow a normal distribution. And now what homo skedasticity says, okay, our variance of these points should remain constant throughout. So this spread here should be approximately the same as this spread over here. Now, what's an example of where, you know, homo skedasticity is not held? Well, let's say that our original plot actually looks something like this. Okay. So now if we looked at the residuals for that, it might look something like that. And now if you we look at this spread of the points, it decreases, right? So now the spread is not constant, which means that homo skedasticity, this assumption would not be fulfilled. And it might not be appropriate to use linear regression. So that's just linear regression. Basically, we have a bunch of data points, we want to predict some y value for those. And we're trying to come up with this line of best fit that best describes, hey, given some value x, what would be my best guess of what y is? So let's move on to how do we evaluate a linear regression model? So the first measure that I'm going to talk about is known as mean absolute error or M a e for short. Okay. And mean absolute error is basically saying, all right, let's take all the errors. So all these residuals that we talked about, let's sum up the distance for all of them and then take the average. And then that can describe, you know, how far off are we? So the mathematical formula for that would be, okay, let's take all the residuals. All right, so this is the distance. Actually, let me redraw a plot down here. So suppose I have a data set like like this. And here, all of my data points, right? And now let's say my line looks something like that. So my mean absolute error would be summing up all of these values. This was a mistake. So summing up all of these, and then dividing by how many data points I have. So what would be all the residuals, it would be yi, right? So every single point minus y hat i. So the prediction for that on here. And then we're going to sum over all of the different eyes in our data set. Right. So I, and then we divide by the number of points we have. So actually, I'm going to rewrite this to make it a little clear. So I is equal to whatever the first data point is all the way through the end data point. And then we divide it by n, which is how many points there are. Okay, so this is our measure of MAE. And this is basically telling us, okay, in on average, this is the distance between our predicted value and the actual value in our training set. Okay. And MAE is good because it allows us to, you know, when we get this value here, we can literally directly compare it to whatever units the y value is in. So let's say y is, we're talking, you know, the prediction of the price of a house, right, in dollars. Once we have, once we calculate the MAE, we can literally say, Oh, the average, you know, price, the average, how much we're off by is literally this many dollars. Okay. So that's the mean absolute error. An evaluation technique that's also closely related to that is called the mean squared error. And this is MSE for short. Okay. Now, if I take this plot again, and I duplicate it and move it down here. Well, the gist of mean squared error is kind of the same, but instead of the absolute value, we're going to square. So now the MSE is something along the lines of, okay, let's sum up something, right? So we're going to sum up all of our errors. So now I'm going to do yi minus y hat i. But instead of absolute valuing them, I'm going to square them all. And then I'm going to divide by n in order to find the mean. So basically, now I'm taking all of these different values, and I'm squaring them first before I add them to one another. And then I divide by n. And the reason why we like using mean squared error is that it helps us punish large errors in the prediction. And later on MSE might be important because of differentiability, right? So a quadratic equation is differentiable, you know, if you're familiar with calculus, a quadratic equation is different, differentiable, whereas the absolute value function is not totally differentiable everywhere. But if you don't understand that, don't worry about it. You won't really need it right now. And now one downside of mean squared error is that once I calculate the mean squared error over here, and I go back over to y and I want to compare the values. Well, it gets a little bit trickier to do that, because now my mean squared error is in terms of y squared, right? It's this is now squared. So instead of just dollars, how, you know, how many dollars off am I, I'm talking how many dollars squared off am I? And that, you know, to humans, it doesn't really make that much sense, which is why we have created something known as the root mean square error. And I'm just going to copy this diagram over here, because it's very, very similar to mean squared error. Except now we take a big squared root. Okay, so this is RMSE, and we take the square root of that mean squared error. And so now the term in which, you know, we're defining our error is now in terms of that dollar sign symbol again. So that's a pro of root mean squared error is that now we can say, okay, our error, according to this metric is this many dollar signs off from our predictor. Okay, so it's in the same unit, which is one of the pros of root mean squared error. And now finally, there is the coefficient of determination, or r squared. And this is a formula for r squared. So r squared is equal to one minus RSS over TSS. Okay, so what does that mean? Basically, RSS stands for the sum of the squared residuals. So maybe it should be SSR instead, but RSS sum of the squared residuals. And this is equal to if I take the sum of all the values, and I take yi minus y hat, I and square that, that is my RSS, right, it's a sum of the squared residuals. Now TSS, let me actually use a different color for that. So TSS is the total sum of squares. And what that means is that instead of being with respect to this prediction, we are instead going to take each y value"
+}

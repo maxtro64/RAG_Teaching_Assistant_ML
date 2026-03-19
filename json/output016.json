@@ -1,0 +1,455 @@
+{
+  "chunks": [
+    {
+      "number": "output016",
+      "start": 0.0,
+      "end": 7.84,
+      "text": " So here, let's say, so this data frame is only going to be data frame where the hour,"
+    },
+    {
+      "number": "output016",
+      "start": 9.84,
+      "end": 12.88,
+      "text": " let's say it equals 12. Okay, so it's noon."
+    },
+    {
+      "number": "output016",
+      "start": 15.040000000000001,
+      "end": 19.92,
+      "text": " All right. So now you'll see that all the hours are equal to 12. And I'm actually going to now"
+    },
+    {
+      "number": "output016",
+      "start": 19.92,
+      "end": 28.16,
+      "text": " drop that column. Our access equals one."
+    },
+    {
+      "number": "output016",
+      "start": 30.8,
+      "end": 37.84,
+      "text": " All right. So if we run this cell, okay, so now we got rid of the hour in here. And we just have"
+    },
+    {
+      "number": "output016",
+      "start": 37.84,
+      "end": 44.16,
+      "text": " the bike count, the temperature, humidity, wind, visibility, and yada, yada, yada. All right."
+    },
+    {
+      "number": "output016",
+      "start": 44.16,
+      "end": 52.0,
+      "text": " So what I want to do is I'm going to actually plot all of these. So for I in all the columns,"
+    },
+    {
+      "number": "output016",
+      "start": 52.0,
+      "end": 58.56,
+      "text": " so the range, length of whatever its data frame is and all the columns, because I don't have bike"
+    },
+    {
+      "number": "output016",
+      "start": 58.56,
+      "end": 65.76,
+      "text": " count as actually it's my first thing. So what I'm going to do is say for a label and data frame"
+    },
+    {
+      "number": "output016",
+      "start": 66.48,
+      "end": 70.16,
+      "text": " columns, everything after the first thing. So that would give me the temperature and"
+    },
+    {
+      "number": "output016",
+      "start": 70.16,
+      "end": 79.44,
+      "text": " onwards. So these are all my features, right? I'm going to just scatter. So I want to see how that"
+    },
+    {
+      "number": "output016",
+      "start": 79.44,
+      "end": 89.36,
+      "text": " label, how that specific data, how that affects the bike count. So I'm going to plot the bike count"
+    },
+    {
+      "number": "output016",
+      "start": 89.36,
+      "end": 95.75999999999999,
+      "text": " on the y axis. And I'm going to plot, you know, whatever the specific label is on the x axis."
+    },
+    {
+      "number": "output016",
+      "start": 96.72,
+      "end": 106.47999999999999,
+      "text": " And I'm going to title this whatever the label is. And, you know, make my y label the bike count"
+    },
+    {
+      "number": "output016",
+      "start": 107.36,
+      "end": 120.72,
+      "text": " at noon and the x label as just the label. Okay, now I guess we don't even need the legend. So just show that plot."
+    },
+    {
+      "number": "output016",
+      "start": 126.16,
+      "end": 130.48000000000002,
+      "text": " All right. So it seems like functional is not really,"
+    },
+    {
+      "number": "output016",
+      "start": 130.48,
+      "end": 141.83999999999997,
+      "text": " doesn't really give us any utility. So then snow rain seems like this radiation,"
+    },
+    {
+      "number": "output016",
+      "start": 143.04,
+      "end": 151.04,
+      "text": " you know, is fairly linear, dew point temperature visibility, wind doesn't really seem like it does"
+    },
+    {
+      "number": "output016",
+      "start": 151.04,
+      "end": 157.12,
+      "text": " much humidity kind of maybe like an inverse relationship. But the temperature definitely"
+    },
+    {
+      "number": "output016",
+      "start": 157.12,
+      "end": 161.68,
+      "text": " looks like there's a relationship between that and the number of bikes, right? So what I'm actually"
+    },
+    {
+      "number": "output016",
+      "start": 161.68,
+      "end": 166.48000000000002,
+      "text": " going to do is I'm going to drop some of the ones that don't don't seem like they really matter. So"
+    },
+    {
+      "number": "output016",
+      "start": 166.48000000000002,
+      "end": 170.4,
+      "text": " maybe wind, you know, visibility."
+    },
+    {
+      "number": "output016",
+      "start": 174.32,
+      "end": 176.88,
+      "text": " Yeah, so I'm going to get rid of wind visibility and functional."
+    },
+    {
+      "number": "output016",
+      "start": 176.96,
+      "end": 190.64,
+      "text": " So let me now data frame. And I'm going to drop wind visibility and functional."
+    },
+    {
+      "number": "output016",
+      "start": 191.84,
+      "end": 199.04,
+      "text": " All right. And the axis again is the column. So that's one. So if I look at my data set now,"
+    },
+    {
+      "number": "output016",
+      "start": 200.24,
+      "end": 205.44,
+      "text": " I have just the temperature, the humidity, the dew point temperature, radiation, rain and snow."
+    },
+    {
+      "number": "output016",
+      "start": 206.07999999999998,
+      "end": 210.32,
+      "text": " So again, what I want to do is I want to split this into my training,"
+    },
+    {
+      "number": "output016",
+      "start": 210.88,
+      "end": 215.92,
+      "text": " my validation and my test data set, just as we talked before."
+    },
+    {
+      "number": "output016",
+      "start": 217.44,
+      "end": 223.84,
+      "text": " Here, we can use the exact same thing that we just did. And we can say numpy dot split"
+    },
+    {
+      "number": "output016",
+      "start": 224.56,
+      "end": 231.28,
+      "text": " and sample, you know, that the whole sample, and then create our splits"
+    },
+    {
+      "number": "output016",
+      "start": 231.68,
+      "end": 242.56,
+      "text": " of the data frame. And we're going to do that. But now set this to eight. Okay."
+    },
+    {
+      "number": "output016",
+      "start": 244.64,
+      "end": 250.88,
+      "text": " So I don't really care about, you know, the full grid, the full array. So I'm just going to use"
+    },
+    {
+      "number": "output016",
+      "start": 250.88,
+      "end": 260.4,
+      "text": " an underscore for that variable. But I will get my training x and y's. And actually, I don't have a"
+    },
+    {
+      "number": "output016",
+      "start": 262.23999999999995,
+      "end": 270.88,
+      "text": " function for getting the x and y's. So here, I'm going to write a function to find get x, y."
+    },
+    {
+      "number": "output016",
+      "start": 271.59999999999997,
+      "end": 277.03999999999996,
+      "text": " And I'm going to pass in the data frame. And I'm actually going to pass in what the name of the"
+    },
+    {
+      "number": "output016",
+      "start": 277.03999999999996,
+      "end": 287.11999999999995,
+      "text": " y label is and what the x what specific x labels I want to look at. So here, if that's none, then"
+    },
+    {
+      "number": "output016",
+      "start": 287.12,
+      "end": 291.68,
+      "text": " I'm just not like, I'm only going to I'm going to get everything from the data set. That's not the"
+    },
+    {
+      "number": "output016",
+      "start": 291.68,
+      "end": 303.52,
+      "text": " why like, so here, I'm actually going to make first a deep copy of my data frame. And that basically"
+    },
+    {
+      "number": "output016",
+      "start": 303.52,
+      "end": 310.8,
+      "text": " means I'm just copying everything over. If, if like, x labels is none. So if not x labels,"
+    },
+    {
+      "number": "output016",
+      "start": 311.44,
+      "end": 316.4,
+      "text": " then all I'm going to do is say, all right, x is going to be whatever this data frame is."
+    },
+    {
+      "number": "output016",
+      "start": 317.12,
+      "end": 324.0,
+      "text": " And I'm just going to take all the columns. So see for C and data frame dot columns,"
+    },
+    {
+      "number": "output016",
+      "start": 324.0,
+      "end": 330.08,
+      "text": " if C does not equal the y label, all right, and I'm going to get the values from that."
+    },
+    {
+      "number": "output016",
+      "start": 331.28000000000003,
+      "end": 338.96,
+      "text": " But if there is the x labels, well, okay, so in order to index only one thing, so like,"
+    },
+    {
+      "number": "output016",
+      "start": 338.96,
+      "end": 348.96,
+      "text": " let's say I pass in only one thing in here. Then my data frame is so let me make a case for that."
+    },
+    {
+      "number": "output016",
+      "start": 348.96,
+      "end": 355.67999999999995,
+      "text": " So if the length of x labels is equal to one, then what I'm going to do is just say that this"
+    },
+    {
+      "number": "output016",
+      "start": 356.96,
+      "end": 366.71999999999997,
+      "text": " is going to be x labels and add that just that label values and I actually need to reshape to"
+    },
+    {
+      "number": "output016",
+      "start": 366.72,
+      "end": 374.48,
+      "text": " make this 2d. So I'm going to pass in negative one comma one there. Now, otherwise, if I have like a"
+    },
+    {
+      "number": "output016",
+      "start": 374.48,
+      "end": 380.0,
+      "text": " list of specific x labels that I want to use, then I'm actually just going to say x is equal to data"
+    },
+    {
+      "number": "output016",
+      "start": 380.0,
+      "end": 388.72,
+      "text": " frame of those x labels dot values. And that should suffice. All right, so now that's just me"
+    },
+    {
+      "number": "output016",
+      "start": 388.72,
+      "end": 396.08000000000004,
+      "text": " extracting x. And in order to get my y, I'm going to do y equals data frame, and then passing the y"
+    },
+    {
+      "number": "output016",
+      "start": 396.15999999999997,
+      "end": 404.71999999999997,
+      "text": " label. And at the very end, I'm going to say data equals NP dot h stack. So I'm stacking them"
+    },
+    {
+      "number": "output016",
+      "start": 404.71999999999997,
+      "end": 413.84,
+      "text": " horizontally one next to the each other. And I'll take x and y and return that. Oh, but this needs"
+    },
+    {
+      "number": "output016",
+      "start": 413.84,
+      "end": 418.56,
+      "text": " to be values. And I'm actually going to reshape this to make it 2d as well so that we can do this"
+    },
+    {
+      "number": "output016",
+      "start": 418.56,
+      "end": 429.76,
+      "text": " h stack. And I will return data x y. So now I should be able to say, okay, get x y and take that"
+    },
+    {
+      "number": "output016",
+      "start": 429.76,
+      "end": 438.16,
+      "text": " data frame and the y label. So my y label is by count. And actually, so for the x label, I'm"
+    },
+    {
+      "number": "output016",
+      "start": 438.16,
+      "end": 444.08,
+      "text": " actually going to let's just do like one dimension right now. And earlier I got rid of the plots,"
+    },
+    {
+      "number": "output016",
+      "start": 444.08,
+      "end": 450.08,
+      "text": " but we had seen that maybe, you know, the temperature dimension does really well. And"
+    },
+    {
+      "number": "output016",
+      "start": 450.08,
+      "end": 458.0,
+      "text": " we might be able to use that to predict why. So I'm going to label this also that, you know,"
+    },
+    {
+      "number": "output016",
+      "start": 458.0,
+      "end": 466.4,
+      "text": " it's just using the temperature. And I am also going to do this again for, oh, this should be"
+    },
+    {
+      "number": "output016",
+      "start": 466.47999999999996,
+      "end": 474.56,
+      "text": " train. And this should be validation. And this should be a test. Because oh, that's Val."
+    },
+    {
+      "number": "output016",
+      "start": 475.67999999999995,
+      "end": 485.67999999999995,
+      "text": " All right. But here, this should be Val. And this should be test. All right. So we run this. And"
+    },
+    {
+      "number": "output016",
+      "start": 485.67999999999995,
+      "end": 492.32,
+      "text": " now we have our training validation and test data sets for just the temperature. So if I look at"
+    },
+    {
+      "number": "output016",
+      "start": 492.32,
+      "end": 499.76,
+      "text": " x train temp, it's literally just the temperature. Okay, and I'm doing this first to show you simple"
+    },
+    {
+      "number": "output016",
+      "start": 499.76,
+      "end": 506.8,
+      "text": " linear regression. All right. So right now I can create a regressor. So I can say the temp"
+    },
+    {
+      "number": "output016",
+      "start": 506.8,
+      "end": 512.48,
+      "text": " regressor here. And then I'm going to, you know, make a linear regression model. And just like"
+    },
+    {
+      "number": "output016",
+      "start": 512.48,
+      "end": 522.16,
+      "text": " before, I can simply fix fit my x train temp, y train temp in order to train train this linear"
+    },
+    {
+      "number": "output016",
+      "start": 522.16,
+      "end": 534.8,
+      "text": " regression model. All right. And then I can also, I can print this regressors coefficients. And the"
+    },
+    {
+      "number": "output016",
+      "start": 534.8,
+      "end": 543.6,
+      "text": " intercept. So if I do that, okay, this is the coefficient for whatever the temperature is."
+    },
+    {
+      "number": "output016",
+      "start": 543.6,
+      "end": 554.64,
+      "text": " And then the the x intercept. Okay. Or the y intercept. Sorry. All right. And I can, you know,"
+    },
+    {
+      "number": "output016",
+      "start": 554.64,
+      "end": 570.64,
+      "text": " score. So I can get the the r squared score. So I can score x test. And why test temp."
+    },
+    {
+      "number": "output016",
+      "start": 571.6,
+      "end": 577.76,
+      "text": " All right. So it's an r squared of around 0.38, which is better than zero, which would mean,"
+    },
+    {
+      "number": "output016",
+      "start": 577.76,
+      "end": 584.96,
+      "text": " hey, there's absolutely no association. But it's also not, you know, like a good, it depends on"
+    },
+    {
+      "number": "output016",
+      "start": 584.96,
+      "end": 589.68,
+      "text": " the context. But, you know, the higher that number is means the higher that the two variables would"
+    },
+    {
+      "number": "output016",
+      "start": 589.68,
+      "end": 596.3199999999999,
+      "text": " be correlated, right? Which here it's all right. It just means there's maybe some association between"
+    },
+    {
+      "number": "output016",
+      "start": 596.32,
+      "end": 599.84,
+      "text": " the two. But the reason why"
+    }
+  ],
+  "full_text": " So here, let's say, so this data frame is only going to be data frame where the hour, let's say it equals 12. Okay, so it's noon. All right. So now you'll see that all the hours are equal to 12. And I'm actually going to now drop that column. Our access equals one. All right. So if we run this cell, okay, so now we got rid of the hour in here. And we just have the bike count, the temperature, humidity, wind, visibility, and yada, yada, yada. All right. So what I want to do is I'm going to actually plot all of these. So for I in all the columns, so the range, length of whatever its data frame is and all the columns, because I don't have bike count as actually it's my first thing. So what I'm going to do is say for a label and data frame columns, everything after the first thing. So that would give me the temperature and onwards. So these are all my features, right? I'm going to just scatter. So I want to see how that label, how that specific data, how that affects the bike count. So I'm going to plot the bike count on the y axis. And I'm going to plot, you know, whatever the specific label is on the x axis. And I'm going to title this whatever the label is. And, you know, make my y label the bike count at noon and the x label as just the label. Okay, now I guess we don't even need the legend. So just show that plot. All right. So it seems like functional is not really, doesn't really give us any utility. So then snow rain seems like this radiation, you know, is fairly linear, dew point temperature visibility, wind doesn't really seem like it does much humidity kind of maybe like an inverse relationship. But the temperature definitely looks like there's a relationship between that and the number of bikes, right? So what I'm actually going to do is I'm going to drop some of the ones that don't don't seem like they really matter. So maybe wind, you know, visibility. Yeah, so I'm going to get rid of wind visibility and functional. So let me now data frame. And I'm going to drop wind visibility and functional. All right. And the axis again is the column. So that's one. So if I look at my data set now, I have just the temperature, the humidity, the dew point temperature, radiation, rain and snow. So again, what I want to do is I want to split this into my training, my validation and my test data set, just as we talked before. Here, we can use the exact same thing that we just did. And we can say numpy dot split and sample, you know, that the whole sample, and then create our splits of the data frame. And we're going to do that. But now set this to eight. Okay. So I don't really care about, you know, the full grid, the full array. So I'm just going to use an underscore for that variable. But I will get my training x and y's. And actually, I don't have a function for getting the x and y's. So here, I'm going to write a function to find get x, y. And I'm going to pass in the data frame. And I'm actually going to pass in what the name of the y label is and what the x what specific x labels I want to look at. So here, if that's none, then I'm just not like, I'm only going to I'm going to get everything from the data set. That's not the why like, so here, I'm actually going to make first a deep copy of my data frame. And that basically means I'm just copying everything over. If, if like, x labels is none. So if not x labels, then all I'm going to do is say, all right, x is going to be whatever this data frame is. And I'm just going to take all the columns. So see for C and data frame dot columns, if C does not equal the y label, all right, and I'm going to get the values from that. But if there is the x labels, well, okay, so in order to index only one thing, so like, let's say I pass in only one thing in here. Then my data frame is so let me make a case for that. So if the length of x labels is equal to one, then what I'm going to do is just say that this is going to be x labels and add that just that label values and I actually need to reshape to make this 2d. So I'm going to pass in negative one comma one there. Now, otherwise, if I have like a list of specific x labels that I want to use, then I'm actually just going to say x is equal to data frame of those x labels dot values. And that should suffice. All right, so now that's just me extracting x. And in order to get my y, I'm going to do y equals data frame, and then passing the y label. And at the very end, I'm going to say data equals NP dot h stack. So I'm stacking them horizontally one next to the each other. And I'll take x and y and return that. Oh, but this needs to be values. And I'm actually going to reshape this to make it 2d as well so that we can do this h stack. And I will return data x y. So now I should be able to say, okay, get x y and take that data frame and the y label. So my y label is by count. And actually, so for the x label, I'm actually going to let's just do like one dimension right now. And earlier I got rid of the plots, but we had seen that maybe, you know, the temperature dimension does really well. And we might be able to use that to predict why. So I'm going to label this also that, you know, it's just using the temperature. And I am also going to do this again for, oh, this should be train. And this should be validation. And this should be a test. Because oh, that's Val. All right. But here, this should be Val. And this should be test. All right. So we run this. And now we have our training validation and test data sets for just the temperature. So if I look at x train temp, it's literally just the temperature. Okay, and I'm doing this first to show you simple linear regression. All right. So right now I can create a regressor. So I can say the temp regressor here. And then I'm going to, you know, make a linear regression model. And just like before, I can simply fix fit my x train temp, y train temp in order to train train this linear regression model. All right. And then I can also, I can print this regressors coefficients. And the intercept. So if I do that, okay, this is the coefficient for whatever the temperature is. And then the the x intercept. Okay. Or the y intercept. Sorry. All right. And I can, you know, score. So I can get the the r squared score. So I can score x test. And why test temp. All right. So it's an r squared of around 0.38, which is better than zero, which would mean, hey, there's absolutely no association. But it's also not, you know, like a good, it depends on the context. But, you know, the higher that number is means the higher that the two variables would be correlated, right? Which here it's all right. It just means there's maybe some association between the two. But the reason why"
+}

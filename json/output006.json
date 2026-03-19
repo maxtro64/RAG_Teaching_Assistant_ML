@@ -1,0 +1,953 @@
+{
+  "chunks": [
+    {
+      "number": "output006",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " some of this column over here."
+    },
+    {
+      "number": "output006",
+      "start": 3.5,
+      "end": 4.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 4.8,
+      "end": 10.5,
+      "text": " So the first question that I have is what is the probability of having COVID given"
+    },
+    {
+      "number": "output006",
+      "start": 10.5,
+      "end": 12.0,
+      "text": " that you have a positive test?"
+    },
+    {
+      "number": "output006",
+      "start": 12.4,
+      "end": 15.200000000000001,
+      "text": " And in probability, we write that out like this."
+    },
+    {
+      "number": "output006",
+      "start": 15.200000000000001,
+      "end": 24.0,
+      "text": " So the probability of COVID given, so this line, that vertical line means"
+    },
+    {
+      "number": "output006",
+      "start": 24.400000000000002,
+      "end": 26.3,
+      "text": " given that, you know, some condition."
+    },
+    {
+      "number": "output006",
+      "start": 26.7,
+      "end": 29.8,
+      "text": " So given a positive test."
+    },
+    {
+      "number": "output006",
+      "start": 31.0,
+      "end": 31.6,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 32.0,
+      "end": 37.2,
+      "text": " So what is the probability of having COVID given a positive test?"
+    },
+    {
+      "number": "output006",
+      "start": 37.9,
+      "end": 43.0,
+      "text": " So what this is asking is saying, okay, let's go into this condition."
+    },
+    {
+      "number": "output006",
+      "start": 43.2,
+      "end": 49.900000000000006,
+      "text": " So the condition of having a positive test, that is this slice of the data,"
+    },
+    {
+      "number": "output006",
+      "start": 49.900000000000006,
+      "end": 50.2,
+      "text": " right?"
+    },
+    {
+      "number": "output006",
+      "start": 50.2,
+      "end": 53.0,
+      "text": " That means if you're in this slice of data, you have a positive test."
+    },
+    {
+      "number": "output006",
+      "start": 53.2,
+      "end": 57.5,
+      "text": " So given that we have a positive test given in this condition, in this"
+    },
+    {
+      "number": "output006",
+      "start": 57.5,
+      "end": 59.5,
+      "text": " circumstance, we have a positive test."
+    },
+    {
+      "number": "output006",
+      "start": 60.0,
+      "end": 62.3,
+      "text": " So what's the probability that we have COVID?"
+    },
+    {
+      "number": "output006",
+      "start": 63.2,
+      "end": 66.8,
+      "text": " Well, if we're just using this data, the number of people that have COVID is"
+    },
+    {
+      "number": "output006",
+      "start": 66.8,
+      "end": 68.0,
+      "text": " 531."
+    },
+    {
+      "number": "output006",
+      "start": 69.2,
+      "end": 74.2,
+      "text": " So I'm going to say that there's 531 people that have COVID."
+    },
+    {
+      "number": "output006",
+      "start": 75.1,
+      "end": 79.0,
+      "text": " And then now we divide that by the total number of people that have a positive"
+    },
+    {
+      "number": "output006",
+      "start": 79.0,
+      "end": 81.1,
+      "text": " test, which is 551."
+    },
+    {
+      "number": "output006",
+      "start": 84.0,
+      "end": 84.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 84.5,
+      "end": 88.9,
+      "text": " So that's the probability and doing a quick division."
+    },
+    {
+      "number": "output006",
+      "start": 89.5,
+      "end": 97.3,
+      "text": " We get that this is equal to around 96.4%."
+    },
+    {
+      "number": "output006",
+      "start": 98.4,
+      "end": 102.3,
+      "text": " So according to this data set, which is data that I made up off the top of my"
+    },
+    {
+      "number": "output006",
+      "start": 102.3,
+      "end": 107.2,
+      "text": " head, so it's not actually real COVID data, but according to this data,"
+    },
+    {
+      "number": "output006",
+      "start": 108.2,
+      "end": 115.5,
+      "text": " the probability of having COVID given that you tested positive is 96.4%."
+    },
+    {
+      "number": "output006",
+      "start": 117.4,
+      "end": 117.9,
+      "text": " All right."
+    },
+    {
+      "number": "output006",
+      "start": 117.9,
+      "end": 123.4,
+      "text": " Now with that, let's talk about Bayes rule, which is this section here."
+    },
+    {
+      "number": "output006",
+      "start": 123.9,
+      "end": 125.9,
+      "text": " Let's ignore this bottom part for now."
+    },
+    {
+      "number": "output006",
+      "start": 127.4,
+      "end": 132.4,
+      "text": " So Bayes rule is asking, okay, what is the probability of some event A happening"
+    },
+    {
+      "number": "output006",
+      "start": 132.9,
+      "end": 135.0,
+      "text": " given that B happened?"
+    },
+    {
+      "number": "output006",
+      "start": 135.0,
+      "end": 137.6,
+      "text": " So this we already know has happened."
+    },
+    {
+      "number": "output006",
+      "start": 137.6,
+      "end": 139.4,
+      "text": " This is our condition, right?"
+    },
+    {
+      "number": "output006",
+      "start": 141.6,
+      "end": 144.6,
+      "text": " Well, what if we don't have data for that, right?"
+    },
+    {
+      "number": "output006",
+      "start": 144.6,
+      "end": 148.4,
+      "text": " Like what if we don't know what the probability of A given B is?"
+    },
+    {
+      "number": "output006",
+      "start": 148.8,
+      "end": 152.1,
+      "text": " Well, Bayes rule is saying, okay, well, you can actually go and calculate it."
+    },
+    {
+      "number": "output006",
+      "start": 152.4,
+      "end": 157.0,
+      "text": " As long as you have the probability of B given A, the probability of A and the"
+    },
+    {
+      "number": "output006",
+      "start": 157.0,
+      "end": 158.0,
+      "text": " probability of B."
+    },
+    {
+      "number": "output006",
+      "start": 158.8,
+      "end": 159.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 159.4,
+      "end": 162.4,
+      "text": " And this is just a mathematical formula for that."
+    },
+    {
+      "number": "output006",
+      "start": 162.9,
+      "end": 163.3,
+      "text": " All right."
+    },
+    {
+      "number": "output006",
+      "start": 163.5,
+      "end": 163.9,
+      "text": " All right."
+    },
+    {
+      "number": "output006",
+      "start": 163.9,
+      "end": 169.70000000000002,
+      "text": " So here we have Bayes rule and let's actually see Bayes rule in action."
+    },
+    {
+      "number": "output006",
+      "start": 169.70000000000002,
+      "end": 171.3,
+      "text": " Let's use it on an example."
+    },
+    {
+      "number": "output006",
+      "start": 171.8,
+      "end": 176.10000000000002,
+      "text": " So here, let's say that we have some disease statistics."
+    },
+    {
+      "number": "output006",
+      "start": 176.10000000000002,
+      "end": 176.60000000000002,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 177.0,
+      "end": 182.5,
+      "text": " So not COVID different disease and we know that the probability of obtaining a"
+    },
+    {
+      "number": "output006",
+      "start": 182.5,
+      "end": 188.3,
+      "text": " false positive is 0.05 probability of obtaining a false negative is 0.01 and"
+    },
+    {
+      "number": "output006",
+      "start": 188.3,
+      "end": 190.70000000000002,
+      "text": " the probability of the disease is 0.1."
+    },
+    {
+      "number": "output006",
+      "start": 191.5,
+      "end": 191.79999999999998,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 191.79999999999998,
+      "end": 196.1,
+      "text": " What is the probability of the disease given that we got a positive test?"
+    },
+    {
+      "number": "output006",
+      "start": 197.0,
+      "end": 197.5,
+      "text": " Hmm."
+    },
+    {
+      "number": "output006",
+      "start": 197.7,
+      "end": 199.29999999999998,
+      "text": " How do we even go about solving this?"
+    },
+    {
+      "number": "output006",
+      "start": 200.39999999999998,
+      "end": 203.1,
+      "text": " So what, what do I mean by false positive?"
+    },
+    {
+      "number": "output006",
+      "start": 203.1,
+      "end": 204.89999999999998,
+      "text": " What's a different way to rewrite that?"
+    },
+    {
+      "number": "output006",
+      "start": 205.5,
+      "end": 211.1,
+      "text": " A false positive is when you test positive, but you don't actually have the disease."
+    },
+    {
+      "number": "output006",
+      "start": 211.1,
+      "end": 218.1,
+      "text": " So this here is a probability that you have a positive test given no disease."
+    },
+    {
+      "number": "output006",
+      "start": 219.29999999999998,
+      "end": 219.7,
+      "text": " Right."
+    },
+    {
+      "number": "output006",
+      "start": 220.6,
+      "end": 224.2,
+      "text": " And similarly for the false negative, it's a probability that you test negative"
+    },
+    {
+      "number": "output006",
+      "start": 224.2,
+      "end": 227.0,
+      "text": " given that you actually have the disease."
+    },
+    {
+      "number": "output006",
+      "start": 227.0,
+      "end": 236.6,
+      "text": " So if I put that into a chart, for example, and this might be my positive and"
+    },
+    {
+      "number": "output006",
+      "start": 236.6,
+      "end": 242.5,
+      "text": " negative tests and this might be my diseases disease and no disease."
+    },
+    {
+      "number": "output006",
+      "start": 244.29999999999998,
+      "end": 247.89999999999998,
+      "text": " Well, the probability that I test positive, but actually have no disease."
+    },
+    {
+      "number": "output006",
+      "start": 247.89999999999998,
+      "end": 248.1,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 248.1,
+      "end": 253.79999999999998,
+      "text": " That's 0.05 over here and then the false negatives up here for 0.01."
+    },
+    {
+      "number": "output006",
+      "start": 253.79999999999998,
+      "end": 256.1,
+      "text": " So I'm testing negative, but I don't actually have the disease."
+    },
+    {
+      "number": "output006",
+      "start": 258.1,
+      "end": 262.9,
+      "text": " This, so the probability that you test positive and you don't have the disease"
+    },
+    {
+      "number": "output006",
+      "start": 263.2,
+      "end": 266.0,
+      "text": " plus the probability that you test negative given that you don't have the"
+    },
+    {
+      "number": "output006",
+      "start": 266.0,
+      "end": 268.5,
+      "text": " disease that should sum up to one."
+    },
+    {
+      "number": "output006",
+      "start": 269.5,
+      "end": 269.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 269.8,
+      "end": 272.7,
+      "text": " Because if you don't have the disease, then you should have some probability"
+    },
+    {
+      "number": "output006",
+      "start": 272.7,
+      "end": 275.0,
+      "text": " that you're testing positive and some probably that you're testing negative,"
+    },
+    {
+      "number": "output006",
+      "start": 275.0,
+      "end": 278.3,
+      "text": " but that probability in total should be one."
+    },
+    {
+      "number": "output006",
+      "start": 279.9,
+      "end": 284.8,
+      "text": " So that means that the probability of negative and no disease, this should"
+    },
+    {
+      "number": "output006",
+      "start": 284.8,
+      "end": 285.9,
+      "text": " be the reciprocal."
+    },
+    {
+      "number": "output006",
+      "start": 285.9,
+      "end": 286.9,
+      "text": " This would be the opposite."
+    },
+    {
+      "number": "output006",
+      "start": 286.9,
+      "end": 292.3,
+      "text": " So it should be 0.95 because it's one minus whatever this probability is."
+    },
+    {
+      "number": "output006",
+      "start": 294.8,
+      "end": 297.7,
+      "text": " And then similarly, oops."
+    },
+    {
+      "number": "output006",
+      "start": 298.7,
+      "end": 306.59999999999997,
+      "text": " Up here, this should be 0.99 because the probability that we, you know, test"
+    },
+    {
+      "number": "output006",
+      "start": 306.59999999999997,
+      "end": 309.9,
+      "text": " negative and have the disease plus the probability that we test positive and"
+    },
+    {
+      "number": "output006",
+      "start": 309.9,
+      "end": 311.4,
+      "text": " have the disease should equal one."
+    },
+    {
+      "number": "output006",
+      "start": 312.3,
+      "end": 313.9,
+      "text": " So this is our probability chart."
+    },
+    {
+      "number": "output006",
+      "start": 313.9,
+      "end": 319.9,
+      "text": " And now this probability of disease being 0.1 just means I have 10% probability"
+    },
+    {
+      "number": "output006",
+      "start": 319.9,
+      "end": 321.8,
+      "text": " of actually of having the disease, right?"
+    },
+    {
+      "number": "output006",
+      "start": 321.8,
+      "end": 326.4,
+      "text": " Like in the general population, the probability that I have the disease"
+    },
+    {
+      "number": "output006",
+      "start": 326.4,
+      "end": 327.59999999999997,
+      "text": " is 0.1."
+    },
+    {
+      "number": "output006",
+      "start": 328.7,
+      "end": 329.3,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 329.3,
+      "end": 333.2,
+      "text": " So what is the probability that I have the disease given that I got a positive,"
+    },
+    {
+      "number": "output006",
+      "start": 333.3,
+      "end": 335.09999999999997,
+      "text": " I got a positive test."
+    },
+    {
+      "number": "output006",
+      "start": 336.09999999999997,
+      "end": 339.59999999999997,
+      "text": " Well, remember that we can write this out in terms of Bayes rule, right?"
+    },
+    {
+      "number": "output006",
+      "start": 339.59999999999997,
+      "end": 345.59999999999997,
+      "text": " So if I use this rule up here, this is a probability of a positive test given"
+    },
+    {
+      "number": "output006",
+      "start": 345.59999999999997,
+      "end": 353.9,
+      "text": " that I have the disease times the probability of the disease divided by"
+    },
+    {
+      "number": "output006",
+      "start": 353.9,
+      "end": 358.5,
+      "text": " the probability of the evidence, which is my positive test."
+    },
+    {
+      "number": "output006",
+      "start": 360.09999999999997,
+      "end": 360.4,
+      "text": " All right."
+    },
+    {
+      "number": "output006",
+      "start": 360.4,
+      "end": 362.29999999999995,
+      "text": " Now let's plug in some numbers for that."
+    },
+    {
+      "number": "output006",
+      "start": 362.5,
+      "end": 368.59999999999997,
+      "text": " The probability of having a positive test given that I have disease is 0.99."
+    },
+    {
+      "number": "output006",
+      "start": 369.4,
+      "end": 376.2,
+      "text": " And then the probability that I have the disease is this value over here, 0.1."
+    },
+    {
+      "number": "output006",
+      "start": 378.59999999999997,
+      "end": 379.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 380.2,
+      "end": 385.8,
+      "text": " And then the probability that I have a positive test at all should be, okay,"
+    },
+    {
+      "number": "output006",
+      "start": 385.8,
+      "end": 389.2,
+      "text": " what is the probability that I have a positive test given that I actually have"
+    },
+    {
+      "number": "output006",
+      "start": 389.2,
+      "end": 393.0,
+      "text": " the disease and then having the disease."
+    },
+    {
+      "number": "output006",
+      "start": 394.4,
+      "end": 399.09999999999997,
+      "text": " And then the other case where the probability of me having a negative test"
+    },
+    {
+      "number": "output006",
+      "start": 399.09999999999997,
+      "end": 406.09999999999997,
+      "text": " given or sorry, positive test giving no disease times the probability of not"
+    },
+    {
+      "number": "output006",
+      "start": 406.09999999999997,
+      "end": 407.5,
+      "text": " actually having a disease."
+    },
+    {
+      "number": "output006",
+      "start": 408.5,
+      "end": 409.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 409.0,
+      "end": 413.2,
+      "text": " So I can expand that probability of having a positive test out into these two"
+    },
+    {
+      "number": "output006",
+      "start": 413.2,
+      "end": 414.1,
+      "text": " different cases."
+    },
+    {
+      "number": "output006",
+      "start": 414.7,
+      "end": 416.4,
+      "text": " I have a disease and then I don't."
+    },
+    {
+      "number": "output006",
+      "start": 416.9,
+      "end": 421.0,
+      "text": " And then what's the probability of having positive tests in either one of those"
+    },
+    {
+      "number": "output006",
+      "start": 421.0,
+      "end": 421.6,
+      "text": " cases?"
+    },
+    {
+      "number": "output006",
+      "start": 422.6,
+      "end": 432.7,
+      "text": " So that expression would become 0.99 times 0.1 plus 0.05."
+    },
+    {
+      "number": "output006",
+      "start": 432.7,
+      "end": 436.4,
+      "text": " So that's a probability that I'm testing positive, but don't have the disease."
+    },
+    {
+      "number": "output006",
+      "start": 437.09999999999997,
+      "end": 439.29999999999995,
+      "text": " And the times of probably that don't actually have the disease."
+    },
+    {
+      "number": "output006",
+      "start": 439.29999999999995,
+      "end": 441.29999999999995,
+      "text": " So that's one minus 0.1."
+    },
+    {
+      "number": "output006",
+      "start": 441.5,
+      "end": 444.59999999999997,
+      "text": " The probability that the population doesn't have the disease is 90%."
+    },
+    {
+      "number": "output006",
+      "start": 445.4,
+      "end": 451.0,
+      "text": " So 0.9 and let's do that multiplication."
+    },
+    {
+      "number": "output006",
+      "start": 452.29999999999995,
+      "end": 461.7,
+      "text": " And I get an answer of 0.6875 or 68.75%."
+    },
+    {
+      "number": "output006",
+      "start": 464.5,
+      "end": 465.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 466.9,
+      "end": 467.29999999999995,
+      "text": " All right."
+    },
+    {
+      "number": "output006",
+      "start": 467.29999999999995,
+      "end": 473.5,
+      "text": " So we can actually expand that we can expand Bayes rule and apply it to"
+    },
+    {
+      "number": "output006",
+      "start": 473.5,
+      "end": 476.9,
+      "text": " classification and this is what we call naive Bayes."
+    },
+    {
+      "number": "output006",
+      "start": 477.59999999999997,
+      "end": 479.4,
+      "text": " So first a little terminology."
+    },
+    {
+      "number": "output006",
+      "start": 479.59999999999997,
+      "end": 485.59999999999997,
+      "text": " So the posterior is this over here because it's asking, Hey, what is the"
+    },
+    {
+      "number": "output006",
+      "start": 485.59999999999997,
+      "end": 489.2,
+      "text": " probability of some class CK?"
+    },
+    {
+      "number": "output006",
+      "start": 489.29999999999995,
+      "end": 493.2,
+      "text": " So by CK, I just mean, you know, the different categories."
+    },
+    {
+      "number": "output006",
+      "start": 493.2,
+      "end": 495.5,
+      "text": " So see for category or class or whatever."
+    },
+    {
+      "number": "output006",
+      "start": 495.8,
+      "end": 503.2,
+      "text": " So category one might be cats category two dogs category three lizards all"
+    },
+    {
+      "number": "output006",
+      "start": 503.2,
+      "end": 505.8,
+      "text": " the way we have K categories K just some number."
+    },
+    {
+      "number": "output006",
+      "start": 506.5,
+      "end": 506.9,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 507.6,
+      "end": 514.9,
+      "text": " So what is the probability of having of this specific sample X?"
+    },
+    {
+      "number": "output006",
+      "start": 514.9,
+      "end": 519.1,
+      "text": " So this is our feature vector of this one sample."
+    },
+    {
+      "number": "output006",
+      "start": 519.9,
+      "end": 523.7,
+      "text": " What is the probability of X fitting into category one, two, three,"
+    },
+    {
+      "number": "output006",
+      "start": 523.7,
+      "end": 525.2,
+      "text": " four, whatever, right?"
+    },
+    {
+      "number": "output006",
+      "start": 525.2,
+      "end": 526.4000000000001,
+      "text": " So that that's what this is asking."
+    },
+    {
+      "number": "output006",
+      "start": 526.4000000000001,
+      "end": 531.7,
+      "text": " What is the probability that, you know, it's actually from this class given"
+    },
+    {
+      "number": "output006",
+      "start": 532.2,
+      "end": 534.4000000000001,
+      "text": " all this evidence that we see the X's."
+    },
+    {
+      "number": "output006",
+      "start": 537.1,
+      "end": 541.1,
+      "text": " So the likelihood is this quantity over here."
+    },
+    {
+      "number": "output006",
+      "start": 541.1,
+      "end": 547.2,
+      "text": " It's saying, okay, well, given that, you know, assume, assume we are assume"
+    },
+    {
+      "number": "output006",
+      "start": 547.2,
+      "end": 549.2,
+      "text": " that this class is class CK."
+    },
+    {
+      "number": "output006",
+      "start": 549.5,
+      "end": 549.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output006",
+      "start": 549.7,
+      "end": 551.5,
+      "text": " Assume that this is a category."
+    },
+    {
+      "number": "output006",
+      "start": 552.2,
+      "end": 556.1,
+      "text": " Well, what is the likelihood of actually seeing X all these different"
+    },
+    {
+      "number": "output006",
+      "start": 556.1,
+      "end": 557.7,
+      "text": " features from that category?"
+    },
+    {
+      "number": "output006",
+      "start": 560.0,
+      "end": 562.0,
+      "text": " And then this here is the prior."
+    },
+    {
+      "number": "output006",
+      "start": 562.0,
+      "end": 566.6,
+      "text": " So like in the entire population of things, what are the probabilities?"
+    },
+    {
+      "number": "output006",
+      "start": 566.6,
+      "end": 568.6,
+      "text": " What is the probability of this class in general?"
+    },
+    {
+      "number": "output006",
+      "start": 568.6,
+      "end": 573.3,
+      "text": " Like if I have, you know, in my entire data set, what is the percentage?"
+    },
+    {
+      "number": "output006",
+      "start": 573.3,
+      "end": 576.6,
+      "text": " What is the chance that this image is a cat?"
+    },
+    {
+      "number": "output006",
+      "start": 576.6,
+      "end": 577.8,
+      "text": " How many cats do I have?"
+    },
+    {
+      "number": "output006",
+      "start": 578.5,
+      "end": 579.0,
+      "text": " Right?"
+    },
+    {
+      "number": "output006",
+      "start": 579.6,
+      "end": 583.9,
+      "text": " And then this down here is called the evidence because what we're trying"
+    },
+    {
+      "number": "output006",
+      "start": 583.9,
+      "end": 587.4,
+      "text": " to do is we're changing our prior."
+    },
+    {
+      "number": "output006",
+      "start": 587.5,
+      "end": 593.0,
+      "text": " We're creating this new posterior probability built upon the prior by"
+    },
+    {
+      "number": "output006",
+      "start": 593.0,
+      "end": 594.6,
+      "text": " using some sort of evidence, right?"
+    },
+    {
+      "number": "output006",
+      "start": 594.6,
+      "end": 596.8,
+      "text": " And that evidence is a probability of X."
+    },
+    {
+      "number": "output006",
+      "start": 597.8,
+      "end": 598.9,
+      "text": " So that's some vocab."
+    }
+  ],
+  "full_text": " some of this column over here. Okay. So the first question that I have is what is the probability of having COVID given that you have a positive test? And in probability, we write that out like this. So the probability of COVID given, so this line, that vertical line means given that, you know, some condition. So given a positive test. Okay. So what is the probability of having COVID given a positive test? So what this is asking is saying, okay, let's go into this condition. So the condition of having a positive test, that is this slice of the data, right? That means if you're in this slice of data, you have a positive test. So given that we have a positive test given in this condition, in this circumstance, we have a positive test. So what's the probability that we have COVID? Well, if we're just using this data, the number of people that have COVID is 531. So I'm going to say that there's 531 people that have COVID. And then now we divide that by the total number of people that have a positive test, which is 551. Okay. So that's the probability and doing a quick division. We get that this is equal to around 96.4%. So according to this data set, which is data that I made up off the top of my head, so it's not actually real COVID data, but according to this data, the probability of having COVID given that you tested positive is 96.4%. All right. Now with that, let's talk about Bayes rule, which is this section here. Let's ignore this bottom part for now. So Bayes rule is asking, okay, what is the probability of some event A happening given that B happened? So this we already know has happened. This is our condition, right? Well, what if we don't have data for that, right? Like what if we don't know what the probability of A given B is? Well, Bayes rule is saying, okay, well, you can actually go and calculate it. As long as you have the probability of B given A, the probability of A and the probability of B. Okay. And this is just a mathematical formula for that. All right. All right. So here we have Bayes rule and let's actually see Bayes rule in action. Let's use it on an example. So here, let's say that we have some disease statistics. Okay. So not COVID different disease and we know that the probability of obtaining a false positive is 0.05 probability of obtaining a false negative is 0.01 and the probability of the disease is 0.1. Okay. What is the probability of the disease given that we got a positive test? Hmm. How do we even go about solving this? So what, what do I mean by false positive? What's a different way to rewrite that? A false positive is when you test positive, but you don't actually have the disease. So this here is a probability that you have a positive test given no disease. Right. And similarly for the false negative, it's a probability that you test negative given that you actually have the disease. So if I put that into a chart, for example, and this might be my positive and negative tests and this might be my diseases disease and no disease. Well, the probability that I test positive, but actually have no disease. Okay. That's 0.05 over here and then the false negatives up here for 0.01. So I'm testing negative, but I don't actually have the disease. This, so the probability that you test positive and you don't have the disease plus the probability that you test negative given that you don't have the disease that should sum up to one. Okay. Because if you don't have the disease, then you should have some probability that you're testing positive and some probably that you're testing negative, but that probability in total should be one. So that means that the probability of negative and no disease, this should be the reciprocal. This would be the opposite. So it should be 0.95 because it's one minus whatever this probability is. And then similarly, oops. Up here, this should be 0.99 because the probability that we, you know, test negative and have the disease plus the probability that we test positive and have the disease should equal one. So this is our probability chart. And now this probability of disease being 0.1 just means I have 10% probability of actually of having the disease, right? Like in the general population, the probability that I have the disease is 0.1. Okay. So what is the probability that I have the disease given that I got a positive, I got a positive test. Well, remember that we can write this out in terms of Bayes rule, right? So if I use this rule up here, this is a probability of a positive test given that I have the disease times the probability of the disease divided by the probability of the evidence, which is my positive test. All right. Now let's plug in some numbers for that. The probability of having a positive test given that I have disease is 0.99. And then the probability that I have the disease is this value over here, 0.1. Okay. And then the probability that I have a positive test at all should be, okay, what is the probability that I have a positive test given that I actually have the disease and then having the disease. And then the other case where the probability of me having a negative test given or sorry, positive test giving no disease times the probability of not actually having a disease. Okay. So I can expand that probability of having a positive test out into these two different cases. I have a disease and then I don't. And then what's the probability of having positive tests in either one of those cases? So that expression would become 0.99 times 0.1 plus 0.05. So that's a probability that I'm testing positive, but don't have the disease. And the times of probably that don't actually have the disease. So that's one minus 0.1. The probability that the population doesn't have the disease is 90%. So 0.9 and let's do that multiplication. And I get an answer of 0.6875 or 68.75%. Okay. All right. So we can actually expand that we can expand Bayes rule and apply it to classification and this is what we call naive Bayes. So first a little terminology. So the posterior is this over here because it's asking, Hey, what is the probability of some class CK? So by CK, I just mean, you know, the different categories. So see for category or class or whatever. So category one might be cats category two dogs category three lizards all the way we have K categories K just some number. Okay. So what is the probability of having of this specific sample X? So this is our feature vector of this one sample. What is the probability of X fitting into category one, two, three, four, whatever, right? So that that's what this is asking. What is the probability that, you know, it's actually from this class given all this evidence that we see the X's. So the likelihood is this quantity over here. It's saying, okay, well, given that, you know, assume, assume we are assume that this class is class CK. Okay. Assume that this is a category. Well, what is the likelihood of actually seeing X all these different features from that category? And then this here is the prior. So like in the entire population of things, what are the probabilities? What is the probability of this class in general? Like if I have, you know, in my entire data set, what is the percentage? What is the chance that this image is a cat? How many cats do I have? Right? And then this down here is called the evidence because what we're trying to do is we're changing our prior. We're creating this new posterior probability built upon the prior by using some sort of evidence, right? And that evidence is a probability of X. So that's some vocab."
+}

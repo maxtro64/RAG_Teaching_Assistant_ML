@@ -1,0 +1,1061 @@
+{
+  "chunks": [
+    {
+      "number": "output020",
+      "start": 0.0,
+      "end": 4.34,
+      "text": " And this green would probably be somewhere,"
+    },
+    {
+      "number": "output020",
+      "start": 4.34,
+      "end": 6.62,
+      "text": " it's pretty similar to what we had before,"
+    },
+    {
+      "number": "output020",
+      "start": 6.62,
+      "end": 8.78,
+      "text": " but it seems like it'd be pulled down a bit."
+    },
+    {
+      "number": "output020",
+      "start": 8.78,
+      "end": 11.120000000000001,
+      "text": " So probably somewhere around there for green."
+    },
+    {
+      "number": "output020",
+      "start": 12.56,
+      "end": 16.34,
+      "text": " All right, and now again, we go back"
+    },
+    {
+      "number": "output020",
+      "start": 16.34,
+      "end": 21.34,
+      "text": " and we compute the distance between all the points"
+    },
+    {
+      "number": "output020",
+      "start": 21.66,
+      "end": 23.38,
+      "text": " and the centroids, and then we assign them"
+    },
+    {
+      "number": "output020",
+      "start": 23.38,
+      "end": 25.26,
+      "text": " to the closest centroid, okay?"
+    },
+    {
+      "number": "output020",
+      "start": 25.34,
+      "end": 30.340000000000003,
+      "text": " So the reds are all here, it's very clear."
+    },
+    {
+      "number": "output020",
+      "start": 30.42,
+      "end": 34.6,
+      "text": " Actually, let me just circle that in this."
+    },
+    {
+      "number": "output020",
+      "start": 36.22,
+      "end": 37.38,
+      "text": " It actually seems like this point"
+    },
+    {
+      "number": "output020",
+      "start": 37.38,
+      "end": 39.300000000000004,
+      "text": " is closer to this blue now."
+    },
+    {
+      "number": "output020",
+      "start": 39.300000000000004,
+      "end": 44.3,
+      "text": " So the blues seem like they would be maybe,"
+    },
+    {
+      "number": "output020",
+      "start": 45.900000000000006,
+      "end": 47.82,
+      "text": " this point looks like it'd be blue."
+    },
+    {
+      "number": "output020",
+      "start": 47.82,
+      "end": 50.260000000000005,
+      "text": " So all these look like they would be blue now,"
+    },
+    {
+      "number": "output020",
+      "start": 50.260000000000005,
+      "end": 54.38,
+      "text": " and the greens would probably be this cluster right here."
+    },
+    {
+      "number": "output020",
+      "start": 54.38,
+      "end": 59.38,
+      "text": " So we go back, we compute the centroids, bam."
+    },
+    {
+      "number": "output020",
+      "start": 61.980000000000004,
+      "end": 65.54,
+      "text": " This one probably like almost here, bam."
+    },
+    {
+      "number": "output020",
+      "start": 65.54,
+      "end": 70.54,
+      "text": " And then the green looks like it would be probably here-ish."
+    },
+    {
+      "number": "output020",
+      "start": 73.86,
+      "end": 78.86,
+      "text": " Okay, and now we go back and we compute the,"
+    },
+    {
+      "number": "output020",
+      "start": 79.54,
+      "end": 82.6,
+      "text": " we compute the clusters again."
+    },
+    {
+      "number": "output020",
+      "start": 82.6,
+      "end": 87.6,
+      "text": " So red, still this blue, I would argue"
+    },
+    {
+      "number": "output020",
+      "start": 88.55999999999999,
+      "end": 93.56,
+      "text": " is now this cluster here, and green is this cluster here."
+    },
+    {
+      "number": "output020",
+      "start": 94.67999999999999,
+      "end": 99.67999999999999,
+      "text": " So we go and we recompute the centroid, bam, bam,"
+    },
+    {
+      "number": "output020",
+      "start": 104.84,
+      "end": 107.96,
+      "text": " and bam."
+    },
+    {
+      "number": "output020",
+      "start": 107.96,
+      "end": 110.84,
+      "text": " And now if I were to go and assign all the points"
+    },
+    {
+      "number": "output020",
+      "start": 110.84,
+      "end": 114.92,
+      "text": " to clusters again, I would get the exact same thing."
+    },
+    {
+      "number": "output020",
+      "start": 114.92,
+      "end": 118.48,
+      "text": " And so that's when we know that we can stop iterating"
+    },
+    {
+      "number": "output020",
+      "start": 118.48,
+      "end": 121.72,
+      "text": " between steps two and three is when we've converged"
+    },
+    {
+      "number": "output020",
+      "start": 121.72,
+      "end": 126.2,
+      "text": " on some solution, when we've reached some stable point."
+    },
+    {
+      "number": "output020",
+      "start": 126.2,
+      "end": 127.88,
+      "text": " And so now, because none of these points"
+    },
+    {
+      "number": "output020",
+      "start": 127.88,
+      "end": 130.2,
+      "text": " are really changing out of their clusters anymore,"
+    },
+    {
+      "number": "output020",
+      "start": 130.2,
+      "end": 131.6,
+      "text": " we can go back to the user and say,"
+    },
+    {
+      "number": "output020",
+      "start": 131.6,
+      "end": 134.56,
+      "text": " hey, these are our three clusters."
+    },
+    {
+      "number": "output020",
+      "start": 134.56,
+      "end": 139.56,
+      "text": " Okay, and this process, something known as,"
+    },
+    {
+      "number": "output020",
+      "start": 140.56,
+      "end": 142.96,
+      "text": " expectation maximization."
+    },
+    {
+      "number": "output020",
+      "start": 150.2,
+      "end": 152.36,
+      "text": " This part where we're assigning the points"
+    },
+    {
+      "number": "output020",
+      "start": 152.36,
+      "end": 154.32,
+      "text": " to the closest centroid, this is something,"
+    },
+    {
+      "number": "output020",
+      "start": 154.32,
+      "end": 158.08,
+      "text": " this is our expectation step."
+    },
+    {
+      "number": "output020",
+      "start": 159.96,
+      "end": 163.2,
+      "text": " And this part where we're computing the new centroid,"
+    },
+    {
+      "number": "output020",
+      "start": 163.2,
+      "end": 166.94,
+      "text": " this is our maximization."
+    },
+    {
+      "number": "output020",
+      "start": 169.56,
+      "end": 171.76,
+      "text": " Step, okay?"
+    },
+    {
+      "number": "output020",
+      "start": 171.76,
+      "end": 175.16,
+      "text": " So that's expectation maximization."
+    },
+    {
+      "number": "output020",
+      "start": 175.16,
+      "end": 180.16,
+      "text": " And we use this in order to compute the centroids,"
+    },
+    {
+      "number": "output020",
+      "start": 180.32,
+      "end": 182.84,
+      "text": " assign all the points to clusters,"
+    },
+    {
+      "number": "output020",
+      "start": 182.84,
+      "end": 184.64000000000001,
+      "text": " according to those centroids,"
+    },
+    {
+      "number": "output020",
+      "start": 184.64000000000001,
+      "end": 186.8,
+      "text": " and then we're recomputing all of that over again"
+    },
+    {
+      "number": "output020",
+      "start": 186.8,
+      "end": 188.74,
+      "text": " until we reach some stable point"
+    },
+    {
+      "number": "output020",
+      "start": 188.74,
+      "end": 190.68,
+      "text": " where nothing is changing anymore."
+    },
+    {
+      "number": "output020",
+      "start": 191.6,
+      "end": 193.8,
+      "text": " All right, so that's our first example"
+    },
+    {
+      "number": "output020",
+      "start": 193.8,
+      "end": 196.44,
+      "text": " of unsupervised learning."
+    },
+    {
+      "number": "output020",
+      "start": 196.44,
+      "end": 197.64000000000001,
+      "text": " And basically what this is doing"
+    },
+    {
+      "number": "output020",
+      "start": 197.67999999999998,
+      "end": 199.23999999999998,
+      "text": " is trying to find some structure,"
+    },
+    {
+      "number": "output020",
+      "start": 199.23999999999998,
+      "end": 201.2,
+      "text": " some pattern in the data."
+    },
+    {
+      "number": "output020",
+      "start": 201.2,
+      "end": 203.55999999999997,
+      "text": " So if I came up with another point,"
+    },
+    {
+      "number": "output020",
+      "start": 204.48,
+      "end": 205.6,
+      "text": " might be somewhere here,"
+    },
+    {
+      "number": "output020",
+      "start": 205.6,
+      "end": 207.92,
+      "text": " I can say, oh, it looks like that's closer to,"
+    },
+    {
+      "number": "output020",
+      "start": 209.76,
+      "end": 211.44,
+      "text": " if this is A, B, C,"
+    },
+    {
+      "number": "output020",
+      "start": 211.44,
+      "end": 213.44,
+      "text": " it looks like that's closest to cluster B."
+    },
+    {
+      "number": "output020",
+      "start": 213.44,
+      "end": 216.64,
+      "text": " And so I would probably put it in cluster B."
+    },
+    {
+      "number": "output020",
+      "start": 216.64,
+      "end": 219.11999999999998,
+      "text": " Okay, so we can find some structure in the data"
+    },
+    {
+      "number": "output020",
+      "start": 219.11999999999998,
+      "end": 223.7,
+      "text": " based on just how the points are scattered"
+    },
+    {
+      "number": "output020",
+      "start": 223.7,
+      "end": 225.95999999999998,
+      "text": " relative to one another."
+    },
+    {
+      "number": "output020",
+      "start": 225.96,
+      "end": 228.24,
+      "text": " Now, the second unsupervised learning technique"
+    },
+    {
+      "number": "output020",
+      "start": 228.24,
+      "end": 229.56,
+      "text": " that I'm going to discuss with you guys,"
+    },
+    {
+      "number": "output020",
+      "start": 229.56,
+      "end": 233.38,
+      "text": " something noted, principle component analysis."
+    },
+    {
+      "number": "output020",
+      "start": 233.38,
+      "end": 235.64000000000001,
+      "text": " And the point of principle component analysis"
+    },
+    {
+      "number": "output020",
+      "start": 235.64000000000001,
+      "end": 240.08,
+      "text": " is very often it's used as a dimensionality reduction"
+    },
+    {
+      "number": "output020",
+      "start": 240.08,
+      "end": 241.28,
+      "text": " technique."
+    },
+    {
+      "number": "output020",
+      "start": 241.28,
+      "end": 244.10000000000002,
+      "text": " So let me write that down."
+    },
+    {
+      "number": "output020",
+      "start": 245.3,
+      "end": 248.52,
+      "text": " It's used for dimensionality reduction."
+    },
+    {
+      "number": "output020",
+      "start": 250.60000000000002,
+      "end": 252.62,
+      "text": " And what do I mean by dimensionality reduction"
+    },
+    {
+      "number": "output020",
+      "start": 252.66,
+      "end": 257.66,
+      "text": " is if I have a bunch of features like X1, X2, X3, X4, et cetera,"
+    },
+    {
+      "number": "output020",
+      "start": 258.94,
+      "end": 261.98,
+      "text": " can I just reduce that down to one dimension"
+    },
+    {
+      "number": "output020",
+      "start": 261.98,
+      "end": 263.7,
+      "text": " that gives me the most information"
+    },
+    {
+      "number": "output020",
+      "start": 263.7,
+      "end": 265.08,
+      "text": " about how all of these points"
+    },
+    {
+      "number": "output020",
+      "start": 265.08,
+      "end": 267.18,
+      "text": " are spread relative to one another."
+    },
+    {
+      "number": "output020",
+      "start": 267.18,
+      "end": 269.0,
+      "text": " And that's what PCA is for."
+    },
+    {
+      "number": "output020",
+      "start": 269.0,
+      "end": 271.18,
+      "text": " So PCA, principle component analysis."
+    },
+    {
+      "number": "output020",
+      "start": 273.06,
+      "end": 277.02,
+      "text": " Let's say I have some points"
+    },
+    {
+      "number": "output020",
+      "start": 278.02,
+      "end": 283.02,
+      "text": " in the X0 and X1 feature space."
+    },
+    {
+      "number": "output020",
+      "start": 283.74,
+      "end": 288.44,
+      "text": " Okay, so these points might be spread,"
+    },
+    {
+      "number": "output020",
+      "start": 288.44,
+      "end": 291.94,
+      "text": " something like this."
+    },
+    {
+      "number": "output020",
+      "start": 299.65999999999997,
+      "end": 300.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output020",
+      "start": 302.12,
+      "end": 304.82,
+      "text": " So for example, if this were"
+    },
+    {
+      "number": "output020",
+      "start": 305.82,
+      "end": 308.78,
+      "text": " something to do with housing prices,"
+    },
+    {
+      "number": "output020",
+      "start": 308.78,
+      "end": 312.96,
+      "text": " right, this here might be X0 might be,"
+    },
+    {
+      "number": "output020",
+      "start": 312.96,
+      "end": 317.96,
+      "text": " hey, years since built, right?"
+    },
+    {
+      "number": "output020",
+      "start": 318.5,
+      "end": 319.65999999999997,
+      "text": " Since the house was built"
+    },
+    {
+      "number": "output020",
+      "start": 319.65999999999997,
+      "end": 324.65999999999997,
+      "text": " and X1 might be square footage of the house."
+    },
+    {
+      "number": "output020",
+      "start": 328.21999999999997,
+      "end": 329.44,
+      "text": " All right, so like years since built,"
+    },
+    {
+      "number": "output020",
+      "start": 329.44,
+      "end": 331.62,
+      "text": " I mean like right now it's been,"
+    },
+    {
+      "number": "output020",
+      "start": 331.66,
+      "end": 334.68,
+      "text": " you know, 22 years since a house in 2000 was built."
+    },
+    {
+      "number": "output020",
+      "start": 335.78000000000003,
+      "end": 338.46,
+      "text": " Now, principle component analysis is just saying,"
+    },
+    {
+      "number": "output020",
+      "start": 338.46,
+      "end": 340.06,
+      "text": " all right, let's say we wanna build a model"
+    },
+    {
+      "number": "output020",
+      "start": 340.06,
+      "end": 341.26,
+      "text": " or let's say we wanna, you know,"
+    },
+    {
+      "number": "output020",
+      "start": 341.26,
+      "end": 345.14,
+      "text": " display something about our data,"
+    },
+    {
+      "number": "output020",
+      "start": 345.14,
+      "end": 349.56,
+      "text": " but we don't have two axes to show it on."
+    },
+    {
+      "number": "output020",
+      "start": 349.56,
+      "end": 352.54,
+      "text": " How do we display, you know,"
+    },
+    {
+      "number": "output020",
+      "start": 352.54,
+      "end": 354.94,
+      "text": " how do we demonstrate that this point"
+    },
+    {
+      "number": "output020",
+      "start": 354.94,
+      "end": 357.86,
+      "text": " is a further away from this point than this point?"
+    },
+    {
+      "number": "output020",
+      "start": 358.54,
+      "end": 363.54,
+      "text": " And we can do that using principle component analysis."
+    },
+    {
+      "number": "output020",
+      "start": 364.06,
+      "end": 368.06,
+      "text": " So take what you know about linear regression"
+    },
+    {
+      "number": "output020",
+      "start": 368.06,
+      "end": 369.62,
+      "text": " and just forget about it for a second."
+    },
+    {
+      "number": "output020",
+      "start": 369.62,
+      "end": 371.14,
+      "text": " Otherwise you might get confused."
+    },
+    {
+      "number": "output020",
+      "start": 371.14,
+      "end": 376.14,
+      "text": " PCA is a way of trying to find direction in the space"
+    },
+    {
+      "number": "output020",
+      "start": 377.82,
+      "end": 379.5,
+      "text": " with the largest variance."
+    },
+    {
+      "number": "output020",
+      "start": 379.5,
+      "end": 381.7,
+      "text": " So this principle component,"
+    },
+    {
+      "number": "output020",
+      "start": 381.7,
+      "end": 386.2,
+      "text": " what that means is basically the component."
+    },
+    {
+      "number": "output020",
+      "start": 388.86,
+      "end": 392.62,
+      "text": " So some direction in this space"
+    },
+    {
+      "number": "output020",
+      "start": 395.78000000000003,
+      "end": 400.78000000000003,
+      "text": " with the largest variance, okay?"
+    },
+    {
+      "number": "output020",
+      "start": 401.66,
+      "end": 404.98,
+      "text": " It tells us the most about our data set"
+    },
+    {
+      "number": "output020",
+      "start": 404.98,
+      "end": 406.92,
+      "text": " without the two different dimensions."
+    },
+    {
+      "number": "output020",
+      "start": 406.92,
+      "end": 408.58000000000004,
+      "text": " Like let's say we have these two different dimensions"
+    },
+    {
+      "number": "output020",
+      "start": 408.58000000000004,
+      "end": 409.94,
+      "text": " and somebody's telling us,"
+    },
+    {
+      "number": "output020",
+      "start": 409.94,
+      "end": 411.58000000000004,
+      "text": " hey, you only get one dimension"
+    },
+    {
+      "number": "output020",
+      "start": 411.58000000000004,
+      "end": 413.54,
+      "text": " in order to show your data set."
+    },
+    {
+      "number": "output020",
+      "start": 413.54,
+      "end": 415.94,
+      "text": " What dimension, like what do we do?"
+    },
+    {
+      "number": "output020",
+      "start": 415.94,
+      "end": 419.34,
+      "text": " We want to project our data onto a single dimension."
+    },
+    {
+      "number": "output020",
+      "start": 420.26,
+      "end": 424.21999999999997,
+      "text": " All right, so that in this case might be a dimension"
+    },
+    {
+      "number": "output020",
+      "start": 424.21999999999997,
+      "end": 426.82,
+      "text": " that looks something like this."
+    },
+    {
+      "number": "output020",
+      "start": 426.82,
+      "end": 428.06,
+      "text": " And you might say, okay,"
+    },
+    {
+      "number": "output020",
+      "start": 428.06,
+      "end": 431.74,
+      "text": " we're not gonna talk about linear regression, okay?"
+    },
+    {
+      "number": "output020",
+      "start": 431.74,
+      "end": 433.14,
+      "text": " We don't have a Y value."
+    },
+    {
+      "number": "output020",
+      "start": 433.14,
+      "end": 434.94,
+      "text": " So linear regression, this would be Y."
+    },
+    {
+      "number": "output020",
+      "start": 434.94,
+      "end": 436.56,
+      "text": " This is not Y, okay?"
+    },
+    {
+      "number": "output020",
+      "start": 436.56,
+      "end": 438.62,
+      "text": " We don't have a label for that."
+    },
+    {
+      "number": "output020",
+      "start": 438.62,
+      "end": 441.2,
+      "text": " Instead, what we're doing is we're taking"
+    },
+    {
+      "number": "output020",
+      "start": 441.2,
+      "end": 442.9,
+      "text": " the right angle projection."
+    },
+    {
+      "number": "output020",
+      "start": 442.94,
+      "end": 445.97999999999996,
+      "text": " So all of these take, that's not very visible,"
+    },
+    {
+      "number": "output020",
+      "start": 446.85999999999996,
+      "end": 451.34,
+      "text": " but take this right angle projection onto this line."
+    },
+    {
+      "number": "output020",
+      "start": 453.15999999999997,
+      "end": 455.21999999999997,
+      "text": " And what PCA is doing is saying, okay,"
+    },
+    {
+      "number": "output020",
+      "start": 455.21999999999997,
+      "end": 459.58,
+      "text": " map all of these points onto this one dimensional space."
+    },
+    {
+      "number": "output020",
+      "start": 459.58,
+      "end": 464.41999999999996,
+      "text": " So the transformed data set would be here."
+    },
+    {
+      "number": "output020",
+      "start": 464.54,
+      "end": 465.38,
+      "text": " Okay."
+    },
+    {
+      "number": "output020",
+      "start": 471.94,
+      "end": 474.3,
+      "text": " This one's on the data set, or on the line."
+    },
+    {
+      "number": "output020",
+      "start": 474.3,
+      "end": 475.66,
+      "text": " So we just put that there."
+    },
+    {
+      "number": "output020",
+      "start": 476.66,
+      "end": 481.14,
+      "text": " But now this would be our new one dimensional data set."
+    },
+    {
+      "number": "output020",
+      "start": 481.14,
+      "end": 483.82,
+      "text": " Okay, it's not our prediction or anything."
+    },
+    {
+      "number": "output020",
+      "start": 483.82,
+      "end": 485.90000000000003,
+      "text": " This is our new data set."
+    },
+    {
+      "number": "output020",
+      "start": 485.90000000000003,
+      "end": 487.18,
+      "text": " If somebody came to us said,"
+    },
+    {
+      "number": "output020",
+      "start": 487.18,
+      "end": 489.3,
+      "text": " you only get one dimension,"
+    },
+    {
+      "number": "output020",
+      "start": 489.3,
+      "end": 490.94,
+      "text": " you only get one number to represent"
+    },
+    {
+      "number": "output020",
+      "start": 490.94,
+      "end": 493.1,
+      "text": " each of these 2D points,"
+    },
+    {
+      "number": "output020",
+      "start": 493.1,
+      "end": 494.90000000000003,
+      "text": " what number would you give me?"
+    },
+    {
+      "number": "output020",
+      "start": 494.90000000000003,
+      "end": 499.20000000000005,
+      "text": " This would be the number that we gave."
+    },
+    {
+      "number": "output020",
+      "start": 500.06,
+      "end": 501.3,
+      "text": " Okay."
+    },
+    {
+      "number": "output020",
+      "start": 501.3,
+      "end": 504.22,
+      "text": " This in this direction,"
+    },
+    {
+      "number": "output020",
+      "start": 504.22,
+      "end": 508.66,
+      "text": " this is where our points are the most spread out, right?"
+    },
+    {
+      "number": "output020",
+      "start": 508.66,
+      "end": 513.1800000000001,
+      "text": " If I took this plot, and let me actually duplicate this,"
+    },
+    {
+      "number": "output020",
+      "start": 513.1800000000001,
+      "end": 516.74,
+      "text": " so I don't have to rewrite anything,"
+    },
+    {
+      "number": "output020",
+      "start": 518.1,
+      "end": 520.82,
+      "text": " or so I don't have to erase and then redraw anything."
+    },
+    {
+      "number": "output020",
+      "start": 521.82,
+      "end": 523.98,
+      "text": " Let me get rid of some of this stuff."
+    },
+    {
+      "number": "output020",
+      "start": 527.1800000000001,
+      "end": 528.7800000000001,
+      "text": " And I just got rid of a point there too,"
+    },
+    {
+      "number": "output020",
+      "start": 528.7800000000001,
+      "end": 530.1,
+      "text": " so let me draw that back."
+    },
+    {
+      "number": "output020",
+      "start": 533.82,
+      "end": 534.9000000000001,
+      "text": " All right."
+    },
+    {
+      "number": "output020",
+      "start": 534.9000000000001,
+      "end": 537.0200000000001,
+      "text": " So if this were my original data point,"
+    },
+    {
+      "number": "output020",
+      "start": 537.0200000000001,
+      "end": 539.38,
+      "text": " what if I had taken, you know,"
+    },
+    {
+      "number": "output020",
+      "start": 539.38,
+      "end": 544.0200000000001,
+      "text": " this to be the PCA dimension?"
+    },
+    {
+      "number": "output020",
+      "start": 544.0200000000001,
+      "end": 545.0600000000001,
+      "text": " Okay."
+    },
+    {
+      "number": "output020",
+      "start": 545.0600000000001,
+      "end": 549.74,
+      "text": " Well, I then would have points"
+    },
+    {
+      "number": "output020",
+      "start": 550.82,
+      "end": 554.5400000000001,
+      "text": " that, let me actually do that in different color."
+    },
+    {
+      "number": "output020",
+      "start": 555.62,
+      "end": 559.94,
+      "text": " So if I were to draw a right angle to this for every point,"
+    },
+    {
+      "number": "output020",
+      "start": 563.5400000000001,
+      "end": 566.9000000000001,
+      "text": " my points would look something like this."
+    },
+    {
+      "number": "output020",
+      "start": 573.62,
+      "end": 575.3000000000001,
+      "text": " And so just intuitively looking"
+    },
+    {
+      "number": "output020",
+      "start": 575.3000000000001,
+      "end": 577.74,
+      "text": " at these two different plots,"
+    },
+    {
+      "number": "output020",
+      "start": 577.74,
+      "end": 579.6600000000001,
+      "text": " this top one and this one,"
+    },
+    {
+      "number": "output020",
+      "start": 579.66,
+      "end": 581.5799999999999,
+      "text": " we can see that the points are squished"
+    },
+    {
+      "number": "output020",
+      "start": 581.5799999999999,
+      "end": 584.1,
+      "text": " a little bit closer together, right?"
+    },
+    {
+      "number": "output020",
+      "start": 584.1,
+      "end": 585.9,
+      "text": " Which means that the variance,"
+    },
+    {
+      "number": "output020",
+      "start": 585.9,
+      "end": 589.06,
+      "text": " that's not the space with the largest variance."
+    },
+    {
+      "number": "output020",
+      "start": 589.06,
+      "end": 590.78,
+      "text": " The thing about the largest variance"
+    },
+    {
+      "number": "output020",
+      "start": 592.54,
+      "end": 596.5799999999999,
+      "text": " is that this will give us the most discrimination"
+    },
+    {
+      "number": "output020",
+      "start": 596.5799999999999,
+      "end": 598.66,
+      "text": " between all of these points."
+    },
+    {
+      "number": "output020",
+      "start": 598.66,
+      "end": 599.66,
+      "text": " The larger the variance,"
+    },
+    {
+      "number": "output020",
+      "start": 599.66,
+      "end": 602.66,
+      "text": " the further the difference between the points."
+    }
+  ],
+  "full_text": " And this green would probably be somewhere, it's pretty similar to what we had before, but it seems like it'd be pulled down a bit. So probably somewhere around there for green. All right, and now again, we go back and we compute the distance between all the points and the centroids, and then we assign them to the closest centroid, okay? So the reds are all here, it's very clear. Actually, let me just circle that in this. It actually seems like this point is closer to this blue now. So the blues seem like they would be maybe, this point looks like it'd be blue. So all these look like they would be blue now, and the greens would probably be this cluster right here. So we go back, we compute the centroids, bam. This one probably like almost here, bam. And then the green looks like it would be probably here-ish. Okay, and now we go back and we compute the, we compute the clusters again. So red, still this blue, I would argue is now this cluster here, and green is this cluster here. So we go and we recompute the centroid, bam, bam, and bam. And now if I were to go and assign all the points to clusters again, I would get the exact same thing. And so that's when we know that we can stop iterating between steps two and three is when we've converged on some solution, when we've reached some stable point. And so now, because none of these points are really changing out of their clusters anymore, we can go back to the user and say, hey, these are our three clusters. Okay, and this process, something known as, expectation maximization. This part where we're assigning the points to the closest centroid, this is something, this is our expectation step. And this part where we're computing the new centroid, this is our maximization. Step, okay? So that's expectation maximization. And we use this in order to compute the centroids, assign all the points to clusters, according to those centroids, and then we're recomputing all of that over again until we reach some stable point where nothing is changing anymore. All right, so that's our first example of unsupervised learning. And basically what this is doing is trying to find some structure, some pattern in the data. So if I came up with another point, might be somewhere here, I can say, oh, it looks like that's closer to, if this is A, B, C, it looks like that's closest to cluster B. And so I would probably put it in cluster B. Okay, so we can find some structure in the data based on just how the points are scattered relative to one another. Now, the second unsupervised learning technique that I'm going to discuss with you guys, something noted, principle component analysis. And the point of principle component analysis is very often it's used as a dimensionality reduction technique. So let me write that down. It's used for dimensionality reduction. And what do I mean by dimensionality reduction is if I have a bunch of features like X1, X2, X3, X4, et cetera, can I just reduce that down to one dimension that gives me the most information about how all of these points are spread relative to one another. And that's what PCA is for. So PCA, principle component analysis. Let's say I have some points in the X0 and X1 feature space. Okay, so these points might be spread, something like this. Okay. So for example, if this were something to do with housing prices, right, this here might be X0 might be, hey, years since built, right? Since the house was built and X1 might be square footage of the house. All right, so like years since built, I mean like right now it's been, you know, 22 years since a house in 2000 was built. Now, principle component analysis is just saying, all right, let's say we wanna build a model or let's say we wanna, you know, display something about our data, but we don't have two axes to show it on. How do we display, you know, how do we demonstrate that this point is a further away from this point than this point? And we can do that using principle component analysis. So take what you know about linear regression and just forget about it for a second. Otherwise you might get confused. PCA is a way of trying to find direction in the space with the largest variance. So this principle component, what that means is basically the component. So some direction in this space with the largest variance, okay? It tells us the most about our data set without the two different dimensions. Like let's say we have these two different dimensions and somebody's telling us, hey, you only get one dimension in order to show your data set. What dimension, like what do we do? We want to project our data onto a single dimension. All right, so that in this case might be a dimension that looks something like this. And you might say, okay, we're not gonna talk about linear regression, okay? We don't have a Y value. So linear regression, this would be Y. This is not Y, okay? We don't have a label for that. Instead, what we're doing is we're taking the right angle projection. So all of these take, that's not very visible, but take this right angle projection onto this line. And what PCA is doing is saying, okay, map all of these points onto this one dimensional space. So the transformed data set would be here. Okay. This one's on the data set, or on the line. So we just put that there. But now this would be our new one dimensional data set. Okay, it's not our prediction or anything. This is our new data set. If somebody came to us said, you only get one dimension, you only get one number to represent each of these 2D points, what number would you give me? This would be the number that we gave. Okay. This in this direction, this is where our points are the most spread out, right? If I took this plot, and let me actually duplicate this, so I don't have to rewrite anything, or so I don't have to erase and then redraw anything. Let me get rid of some of this stuff. And I just got rid of a point there too, so let me draw that back. All right. So if this were my original data point, what if I had taken, you know, this to be the PCA dimension? Okay. Well, I then would have points that, let me actually do that in different color. So if I were to draw a right angle to this for every point, my points would look something like this. And so just intuitively looking at these two different plots, this top one and this one, we can see that the points are squished a little bit closer together, right? Which means that the variance, that's not the space with the largest variance. The thing about the largest variance is that this will give us the most discrimination between all of these points. The larger the variance, the further the difference between the points."
+}

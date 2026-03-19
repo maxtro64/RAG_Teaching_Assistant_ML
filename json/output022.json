@@ -1,0 +1,833 @@
+{
+  "chunks": [
+    {
+      "number": "output022",
+      "start": 0.0,
+      "end": 4.8,
+      "text": " the some of the clustering examples that we talked about and try to implement those."
+    },
+    {
+      "number": "output022",
+      "start": 5.32,
+      "end": 9.16,
+      "text": " The first thing that we're going to do is just straight up clustering."
+    },
+    {
+      "number": "output022",
+      "start": 10.0,
+      "end": 16.2,
+      "text": " So, uh, what we learned about was K means clustering."
+    },
+    {
+      "number": "output022",
+      "start": 16.240000000000002,
+      "end": 21.64,
+      "text": " So from SK learn, I'm going to import, uh, K means."
+    },
+    {
+      "number": "output022",
+      "start": 23.56,
+      "end": 23.900000000000002,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 24.9,
+      "end": 31.82,
+      "text": " And just for the sake of being able to run, you know, any X and any Y, I'm just"
+    },
+    {
+      "number": "output022",
+      "start": 31.82,
+      "end": 35.7,
+      "text": " going to say, Hey, let's use some X."
+    },
+    {
+      "number": "output022",
+      "start": 35.82,
+      "end": 38.3,
+      "text": " Um, what's a good one?"
+    },
+    {
+      "number": "output022",
+      "start": 38.3,
+      "end": 38.86,
+      "text": " Maybe."
+    },
+    {
+      "number": "output022",
+      "start": 39.94,
+      "end": 40.54,
+      "text": " Hmm."
+    },
+    {
+      "number": "output022",
+      "start": 41.019999999999996,
+      "end": 43.379999999999995,
+      "text": " I mean, perimeter asymmetry could be a good one."
+    },
+    {
+      "number": "output022",
+      "start": 43.9,
+      "end": 45.22,
+      "text": " So X could be perimeter."
+    },
+    {
+      "number": "output022",
+      "start": 45.9,
+      "end": 47.5,
+      "text": " Y could be asymmetry."
+    },
+    {
+      "number": "output022",
+      "start": 50.46,
+      "end": 50.86,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 51.82,
+      "end": 58.34,
+      "text": " And for this, the X values, I'm going to just extract those specific values."
+    },
+    {
+      "number": "output022",
+      "start": 59.980000000000004,
+      "end": 60.379999999999995,
+      "text": " All right."
+    },
+    {
+      "number": "output022",
+      "start": 60.94,
+      "end": 67.53999999999999,
+      "text": " Well, let's make a K means, uh, algorithm, or let's, you know, define this."
+    },
+    {
+      "number": "output022",
+      "start": 67.9,
+      "end": 73.86,
+      "text": " So K means, and in this specific case, we know that the number of clusters is three."
+    },
+    {
+      "number": "output022",
+      "start": 73.86,
+      "end": 74.82,
+      "text": " So let's just use that."
+    },
+    {
+      "number": "output022",
+      "start": 75.53999999999999,
+      "end": 79.5,
+      "text": " And I'm going to fit this against this X that I've just defined right here."
+    },
+    {
+      "number": "output022",
+      "start": 81.7,
+      "end": 82.1,
+      "text": " Right."
+    },
+    {
+      "number": "output022",
+      "start": 83.34,
+      "end": 90.94,
+      "text": " So, um, you know, if I create this clusters, so one thing, one cool thing is I can"
+    },
+    {
+      "number": "output022",
+      "start": 90.94,
+      "end": 97.53999999999999,
+      "text": " actually go to this clusters and I can say K mean dot labels and it'll give, give me."
+    },
+    {
+      "number": "output022",
+      "start": 101.38,
+      "end": 104.98,
+      "text": " If I can type correctly, it'll give me what its predictions for all the clusters are."
+    },
+    {
+      "number": "output022",
+      "start": 105.46000000000001,
+      "end": 110.06,
+      "text": " And our actual, oops, not that."
+    },
+    {
+      "number": "output022",
+      "start": 110.18,
+      "end": 116.62,
+      "text": " Um, if we go to the data frame and we get the class and the values from those, we"
+    },
+    {
+      "number": "output022",
+      "start": 116.62,
+      "end": 121.06,
+      "text": " can actually compare these two and say, Hey, like, you know, everything gen, in"
+    },
+    {
+      "number": "output022",
+      "start": 121.06,
+      "end": 125.26,
+      "text": " general, most of the zeros that it's predicted are the ones, right?"
+    },
+    {
+      "number": "output022",
+      "start": 125.26,
+      "end": 127.98,
+      "text": " And in general, the twos are the twos here."
+    },
+    {
+      "number": "output022",
+      "start": 128.02,
+      "end": 131.86,
+      "text": " And then this third class one, okay, that corresponds to three."
+    },
+    {
+      "number": "output022",
+      "start": 132.58,
+      "end": 134.34,
+      "text": " Now remember, these are separate classes."
+    },
+    {
+      "number": "output022",
+      "start": 134.58,
+      "end": 137.38,
+      "text": " So the labels, what we actually call them don't really matter."
+    },
+    {
+      "number": "output022",
+      "start": 137.70000000000002,
+      "end": 141.9,
+      "text": " We can say, Oh, map zero to one, map two to two and map one to three."
+    },
+    {
+      "number": "output022",
+      "start": 142.54,
+      "end": 142.9,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 142.9,
+      "end": 149.38,
+      "text": " And our, you know, our mapping would do fairly well, but we can actually"
+    },
+    {
+      "number": "output022",
+      "start": 149.38,
+      "end": 156.7,
+      "text": " visualize this and in order to do that, I'm going to create this cluster cluster"
+    },
+    {
+      "number": "output022",
+      "start": 156.7,
+      "end": 157.3,
+      "text": " data frame."
+    },
+    {
+      "number": "output022",
+      "start": 157.82,
+      "end": 164.18,
+      "text": " So I'm going to create a data frame and I'm going to pass in, um, a horizontally"
+    },
+    {
+      "number": "output022",
+      "start": 164.22,
+      "end": 166.98000000000002,
+      "text": " stacked array with X."
+    },
+    {
+      "number": "output022",
+      "start": 167.34,
+      "end": 176.1,
+      "text": " So my values for X and Y and then, um, the clusters that I have here, but I'm"
+    },
+    {
+      "number": "output022",
+      "start": 176.1,
+      "end": 177.22,
+      "text": " going to reshape them."
+    },
+    {
+      "number": "output022",
+      "start": 177.34,
+      "end": 178.3,
+      "text": " So it's 2d."
+    },
+    {
+      "number": "output022",
+      "start": 180.38,
+      "end": 180.78,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 181.70000000000002,
+      "end": 188.78,
+      "text": " And the columns, the labels for that are going to be X, Y and class."
+    },
+    {
+      "number": "output022",
+      "start": 190.54000000000002,
+      "end": 190.94,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 191.54,
+      "end": 191.78,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 192.82,
+      "end": 201.34,
+      "text": " So I'm going to go ahead and do that same Seaborn scatter plot again, where X is"
+    },
+    {
+      "number": "output022",
+      "start": 201.34,
+      "end": 202.74,
+      "text": " X, Y is Y."
+    },
+    {
+      "number": "output022",
+      "start": 203.22,
+      "end": 209.98,
+      "text": " And now, uh, the hue is again, the class and the data is now this cluster data"
+    },
+    {
+      "number": "output022",
+      "start": 209.98,
+      "end": 210.38,
+      "text": " frame."
+    },
+    {
+      "number": "output022",
+      "start": 211.1,
+      "end": 211.42,
+      "text": " All right."
+    },
+    {
+      "number": "output022",
+      "start": 211.42,
+      "end": 219.57999999999998,
+      "text": " So this here, this here is my, um, K means."
+    },
+    {
+      "number": "output022",
+      "start": 220.94,
+      "end": 222.85999999999999,
+      "text": " Like I guess classes."
+    },
+    {
+      "number": "output022",
+      "start": 226.62,
+      "end": 228.3,
+      "text": " So K means kind of looks like this."
+    },
+    {
+      "number": "output022",
+      "start": 228.9,
+      "end": 235.14,
+      "text": " If I come down here and I plot, you know, my original data frame, this is my"
+    },
+    {
+      "number": "output022",
+      "start": 235.14,
+      "end": 239.5,
+      "text": " original classes with respect to this specific X and Y."
+    },
+    {
+      "number": "output022",
+      "start": 240.06,
+      "end": 243.7,
+      "text": " And you'll see that honestly, like it doesn't do too poorly."
+    },
+    {
+      "number": "output022",
+      "start": 244.22,
+      "end": 244.54,
+      "text": " Yeah."
+    },
+    {
+      "number": "output022",
+      "start": 244.54,
+      "end": 247.57999999999998,
+      "text": " There's, I mean, the colors are different, but that's fine."
+    },
+    {
+      "number": "output022",
+      "start": 248.06,
+      "end": 254.34,
+      "text": " Um, for the most part, it, it gets information of the clusters, right?"
+    },
+    {
+      "number": "output022",
+      "start": 255.54000000000002,
+      "end": 258.54,
+      "text": " And now we can do that with higher dimensions."
+    },
+    {
+      "number": "output022",
+      "start": 262.3,
+      "end": 267.14,
+      "text": " So with the higher dimensions, if we make X equal to, you know, all the columns"
+    },
+    {
+      "number": "output022",
+      "start": 267.14,
+      "end": 273.14,
+      "text": " except for the last one, which is our class, um, we can do the exact same thing."
+    },
+    {
+      "number": "output022",
+      "start": 273.97999999999996,
+      "end": 285.3,
+      "text": " So here, and we can predict this."
+    },
+    {
+      "number": "output022",
+      "start": 285.86,
+      "end": 294.74,
+      "text": " Uh, but now our columns are equal to our data frame columns all the way to the"
+    },
+    {
+      "number": "output022",
+      "start": 294.74,
+      "end": 298.65999999999997,
+      "text": " last one and then with this class actually, so we can literally just say"
+    },
+    {
+      "number": "output022",
+      "start": 298.70000000000005,
+      "end": 304.3,
+      "text": " data frame columns and we can fit all of this."
+    },
+    {
+      "number": "output022",
+      "start": 305.58000000000004,
+      "end": 310.02000000000004,
+      "text": " And now if I want to plot the K means classes."
+    },
+    {
+      "number": "output022",
+      "start": 311.62,
+      "end": 312.02000000000004,
+      "text": " All right."
+    },
+    {
+      "number": "output022",
+      "start": 312.02000000000004,
+      "end": 317.46000000000004,
+      "text": " So this was my, uh, that's my clustered and my original."
+    },
+    {
+      "number": "output022",
+      "start": 318.42,
+      "end": 322.82000000000005,
+      "text": " So actually let me see if I can get these on the same page."
+    },
+    {
+      "number": "output022",
+      "start": 324.18,
+      "end": 327.86,
+      "text": " So yeah, I mean, pretty similar to what we just saw, but what's actually"
+    },
+    {
+      "number": "output022",
+      "start": 327.86,
+      "end": 336.3,
+      "text": " really cool is even something like, you know, if we change, so what's one of them"
+    },
+    {
+      "number": "output022",
+      "start": 336.3,
+      "end": 338.18,
+      "text": " where they were like on top of each other."
+    },
+    {
+      "number": "output022",
+      "start": 344.54,
+      "end": 344.98,
+      "text": " Ah, okay."
+    },
+    {
+      "number": "output022",
+      "start": 344.98,
+      "end": 347.42,
+      "text": " So compactness and asymmetry, this one's messy."
+    },
+    {
+      "number": "output022",
+      "start": 348.1,
+      "end": 348.38,
+      "text": " Right."
+    },
+    {
+      "number": "output022",
+      "start": 348.38,
+      "end": 356.82,
+      "text": " So if I come down here and I say, uh, compactness and asymmetry and I'm trying"
+    },
+    {
+      "number": "output022",
+      "start": 356.86,
+      "end": 360.3,
+      "text": " to do this in 2D, this is what my scatter plot."
+    },
+    {
+      "number": "output022",
+      "start": 360.3,
+      "end": 366.5,
+      "text": " So this is what, you know, my K means is telling me for these two dimensions for"
+    },
+    {
+      "number": "output022",
+      "start": 366.5,
+      "end": 371.86,
+      "text": " compactness and asymmetry, if we just look at those two, these are our three classes."
+    },
+    {
+      "number": "output022",
+      "start": 372.02,
+      "end": 372.5,
+      "text": " Right."
+    },
+    {
+      "number": "output022",
+      "start": 372.62,
+      "end": 376.9,
+      "text": " And we know that the original looks something like this and are these two"
+    },
+    {
+      "number": "output022",
+      "start": 376.94,
+      "end": 379.02,
+      "text": " remotely alike?"
+    },
+    {
+      "number": "output022",
+      "start": 379.21999999999997,
+      "end": 379.58,
+      "text": " No."
+    },
+    {
+      "number": "output022",
+      "start": 381.02,
+      "end": 381.21999999999997,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 381.21999999999997,
+      "end": 385.38,
+      "text": " So now if I come back down here and I rerun this higher dimensions one, but"
+    },
+    {
+      "number": "output022",
+      "start": 385.38,
+      "end": 391.5,
+      "text": " actually this clusters, uh, I need to get the labels of the K means again."
+    },
+    {
+      "number": "output022",
+      "start": 394.65999999999997,
+      "end": 394.94,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 394.94,
+      "end": 401.02,
+      "text": " So if I rerun this with higher dimensions, well, if we zoom out and we take a look"
+    },
+    {
+      "number": "output022",
+      "start": 401.02,
+      "end": 407.62,
+      "text": " at these two, sure, the colors are mixed up, but in general, there, the three"
+    },
+    {
+      "number": "output022",
+      "start": 407.62,
+      "end": 410.38,
+      "text": " groups are there, right?"
+    },
+    {
+      "number": "output022",
+      "start": 410.42,
+      "end": 414.74,
+      "text": " This does a much better job at assessing, okay, what group is what?"
+    },
+    {
+      "number": "output022",
+      "start": 415.65999999999997,
+      "end": 423.34,
+      "text": " So for example, we could relabel, uh, the one in the original class to two and then"
+    },
+    {
+      "number": "output022",
+      "start": 423.34,
+      "end": 425.3,
+      "text": " we could make, sorry."
+    },
+    {
+      "number": "output022",
+      "start": 425.34,
+      "end": 425.54,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 425.54,
+      "end": 431.65999999999997,
+      "text": " This is kind of confusing, but for example, if this light pink were projected onto"
+    },
+    {
+      "number": "output022",
+      "start": 432.38,
+      "end": 438.46,
+      "text": " this darker pink here and then this dark one was actually the light pink and this"
+    },
+    {
+      "number": "output022",
+      "start": 438.54,
+      "end": 442.62,
+      "text": " light one was this dark one, then you kind of see like these correspond to one"
+    },
+    {
+      "number": "output022",
+      "start": 442.62,
+      "end": 443.21999999999997,
+      "text": " another, right?"
+    },
+    {
+      "number": "output022",
+      "start": 443.26000000000005,
+      "end": 447.54,
+      "text": " Like even these two up here are the same class as all the other ones over here,"
+    },
+    {
+      "number": "output022",
+      "start": 447.54,
+      "end": 449.38000000000005,
+      "text": " which are the same in the same color."
+    },
+    {
+      "number": "output022",
+      "start": 450.14000000000004,
+      "end": 452.54,
+      "text": " So you don't want to compare the two colors between the plots."
+    },
+    {
+      "number": "output022",
+      "start": 452.82000000000005,
+      "end": 456.86,
+      "text": " You want to compare which points are in what colors in each of the plots."
+    },
+    {
+      "number": "output022",
+      "start": 457.38000000000005,
+      "end": 460.26000000000005,
+      "text": " So that's one cool application."
+    },
+    {
+      "number": "output022",
+      "start": 460.3,
+      "end": 463.38000000000005,
+      "text": " So this is how K means functions."
+    },
+    {
+      "number": "output022",
+      "start": 463.38000000000005,
+      "end": 467.66,
+      "text": " It's basically taking all the data sets and saying, all right, where are my"
+    },
+    {
+      "number": "output022",
+      "start": 467.66,
+      "end": 470.5,
+      "text": " clusters given these pieces of data?"
+    },
+    {
+      "number": "output022",
+      "start": 470.9,
+      "end": 473.98,
+      "text": " And then the next thing that we talked about is PCA."
+    },
+    {
+      "number": "output022",
+      "start": 474.18,
+      "end": 480.58,
+      "text": " So PCA, we're reducing the dimension, but we're mapping all these like, you know,"
+    },
+    {
+      "number": "output022",
+      "start": 480.58,
+      "end": 481.98,
+      "text": " seven dimensions."
+    },
+    {
+      "number": "output022",
+      "start": 482.42,
+      "end": 485.26,
+      "text": " I don't know if there are seven, I made that number up, but we're mapping"
+    },
+    {
+      "number": "output022",
+      "start": 485.26,
+      "end": 489.54,
+      "text": " multiple dimensions into a lower dimension number, right?"
+    },
+    {
+      "number": "output022",
+      "start": 489.62,
+      "end": 491.22,
+      "text": " And so let's see how that works."
+    },
+    {
+      "number": "output022",
+      "start": 492.22,
+      "end": 498.3,
+      "text": " So from SK learn decomposition, I can import PCA and that will be my PCA model."
+    },
+    {
+      "number": "output022",
+      "start": 499.3,
+      "end": 505.58,
+      "text": " So if I do PCA components, so this is how many dimensions you want to map it into."
+    },
+    {
+      "number": "output022",
+      "start": 505.98,
+      "end": 508.1,
+      "text": " And, you know, for this exercise, let's do two."
+    },
+    {
+      "number": "output022",
+      "start": 509.14,
+      "end": 509.38,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 509.38,
+      "end": 517.74,
+      "text": " So now I'm taking the top two dimensions and my transformed X is going to be PCA.fit"
+    },
+    {
+      "number": "output022",
+      "start": 517.94,
+      "end": 522.38,
+      "text": " transform and the same X that I had up here."
+    },
+    {
+      "number": "output022",
+      "start": 522.62,
+      "end": 522.9,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 522.9,
+      "end": 527.54,
+      "text": " So all the other, all the values, basically, area, perimeter, compactness, length,"
+    },
+    {
+      "number": "output022",
+      "start": 527.8199999999999,
+      "end": 529.06,
+      "text": " with a symmetry groove."
+    },
+    {
+      "number": "output022",
+      "start": 530.14,
+      "end": 530.62,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 531.98,
+      "end": 535.62,
+      "text": " So let's run that and we've transformed it."
+    },
+    {
+      "number": "output022",
+      "start": 536.0999999999999,
+      "end": 540.5,
+      "text": " So let's look at what the shape of X used to be."
+    },
+    {
+      "number": "output022",
+      "start": 540.5,
+      "end": 541.4599999999999,
+      "text": " So there, okay."
+    },
+    {
+      "number": "output022",
+      "start": 541.4599999999999,
+      "end": 542.4599999999999,
+      "text": " So seven was right."
+    },
+    {
+      "number": "output022",
+      "start": 542.4599999999999,
+      "end": 548.18,
+      "text": " I had 210 samples each seven, seven features long, basically."
+    },
+    {
+      "number": "output022",
+      "start": 548.8199999999999,
+      "end": 558.18,
+      "text": " And now my transformed X is 210 samples, but only of length two, which means that I"
+    },
+    {
+      "number": "output022",
+      "start": 558.18,
+      "end": 560.78,
+      "text": " only have two dimensions now that I'm plotting."
+    },
+    {
+      "number": "output022",
+      "start": 561.5,
+      "end": 566.3399999999999,
+      "text": " And we can actually even take a look at, you know, the first five things."
+    },
+    {
+      "number": "output022",
+      "start": 567.18,
+      "end": 567.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output022",
+      "start": 567.5,
+      "end": 570.3,
+      "text": " So now we see each, each one is a two dimensional point."
+    },
+    {
+      "number": "output022",
+      "start": 570.3,
+      "end": 577.78,
+      "text": " Each sample is now a two dimensional point in our new, in our new dimensions."
+    },
+    {
+      "number": "output022",
+      "start": 578.8199999999999,
+      "end": 590.54,
+      "text": " So what's cool is I can actually scatter these zero and transformed X."
+    },
+    {
+      "number": "output022",
+      "start": 592.5799999999999,
+      "end": 597.26,
+      "text": " So I actually have to take the columns here."
+    },
+    {
+      "number": "output022",
+      "start": 597.8599999999999,
+      "end": 599.42,
+      "text": " And if I show that."
+    }
+  ],
+  "full_text": " the some of the clustering examples that we talked about and try to implement those. The first thing that we're going to do is just straight up clustering. So, uh, what we learned about was K means clustering. So from SK learn, I'm going to import, uh, K means. Okay. And just for the sake of being able to run, you know, any X and any Y, I'm just going to say, Hey, let's use some X. Um, what's a good one? Maybe. Hmm. I mean, perimeter asymmetry could be a good one. So X could be perimeter. Y could be asymmetry. Okay. And for this, the X values, I'm going to just extract those specific values. All right. Well, let's make a K means, uh, algorithm, or let's, you know, define this. So K means, and in this specific case, we know that the number of clusters is three. So let's just use that. And I'm going to fit this against this X that I've just defined right here. Right. So, um, you know, if I create this clusters, so one thing, one cool thing is I can actually go to this clusters and I can say K mean dot labels and it'll give, give me. If I can type correctly, it'll give me what its predictions for all the clusters are. And our actual, oops, not that. Um, if we go to the data frame and we get the class and the values from those, we can actually compare these two and say, Hey, like, you know, everything gen, in general, most of the zeros that it's predicted are the ones, right? And in general, the twos are the twos here. And then this third class one, okay, that corresponds to three. Now remember, these are separate classes. So the labels, what we actually call them don't really matter. We can say, Oh, map zero to one, map two to two and map one to three. Okay. And our, you know, our mapping would do fairly well, but we can actually visualize this and in order to do that, I'm going to create this cluster cluster data frame. So I'm going to create a data frame and I'm going to pass in, um, a horizontally stacked array with X. So my values for X and Y and then, um, the clusters that I have here, but I'm going to reshape them. So it's 2d. Okay. And the columns, the labels for that are going to be X, Y and class. Okay. Okay. So I'm going to go ahead and do that same Seaborn scatter plot again, where X is X, Y is Y. And now, uh, the hue is again, the class and the data is now this cluster data frame. All right. So this here, this here is my, um, K means. Like I guess classes. So K means kind of looks like this. If I come down here and I plot, you know, my original data frame, this is my original classes with respect to this specific X and Y. And you'll see that honestly, like it doesn't do too poorly. Yeah. There's, I mean, the colors are different, but that's fine. Um, for the most part, it, it gets information of the clusters, right? And now we can do that with higher dimensions. So with the higher dimensions, if we make X equal to, you know, all the columns except for the last one, which is our class, um, we can do the exact same thing. So here, and we can predict this. Uh, but now our columns are equal to our data frame columns all the way to the last one and then with this class actually, so we can literally just say data frame columns and we can fit all of this. And now if I want to plot the K means classes. All right. So this was my, uh, that's my clustered and my original. So actually let me see if I can get these on the same page. So yeah, I mean, pretty similar to what we just saw, but what's actually really cool is even something like, you know, if we change, so what's one of them where they were like on top of each other. Ah, okay. So compactness and asymmetry, this one's messy. Right. So if I come down here and I say, uh, compactness and asymmetry and I'm trying to do this in 2D, this is what my scatter plot. So this is what, you know, my K means is telling me for these two dimensions for compactness and asymmetry, if we just look at those two, these are our three classes. Right. And we know that the original looks something like this and are these two remotely alike? No. Okay. So now if I come back down here and I rerun this higher dimensions one, but actually this clusters, uh, I need to get the labels of the K means again. Okay. So if I rerun this with higher dimensions, well, if we zoom out and we take a look at these two, sure, the colors are mixed up, but in general, there, the three groups are there, right? This does a much better job at assessing, okay, what group is what? So for example, we could relabel, uh, the one in the original class to two and then we could make, sorry. Okay. This is kind of confusing, but for example, if this light pink were projected onto this darker pink here and then this dark one was actually the light pink and this light one was this dark one, then you kind of see like these correspond to one another, right? Like even these two up here are the same class as all the other ones over here, which are the same in the same color. So you don't want to compare the two colors between the plots. You want to compare which points are in what colors in each of the plots. So that's one cool application. So this is how K means functions. It's basically taking all the data sets and saying, all right, where are my clusters given these pieces of data? And then the next thing that we talked about is PCA. So PCA, we're reducing the dimension, but we're mapping all these like, you know, seven dimensions. I don't know if there are seven, I made that number up, but we're mapping multiple dimensions into a lower dimension number, right? And so let's see how that works. So from SK learn decomposition, I can import PCA and that will be my PCA model. So if I do PCA components, so this is how many dimensions you want to map it into. And, you know, for this exercise, let's do two. Okay. So now I'm taking the top two dimensions and my transformed X is going to be PCA.fit transform and the same X that I had up here. Okay. So all the other, all the values, basically, area, perimeter, compactness, length, with a symmetry groove. Okay. So let's run that and we've transformed it. So let's look at what the shape of X used to be. So there, okay. So seven was right. I had 210 samples each seven, seven features long, basically. And now my transformed X is 210 samples, but only of length two, which means that I only have two dimensions now that I'm plotting. And we can actually even take a look at, you know, the first five things. Okay. So now we see each, each one is a two dimensional point. Each sample is now a two dimensional point in our new, in our new dimensions. So what's cool is I can actually scatter these zero and transformed X. So I actually have to take the columns here. And if I show that."
+}

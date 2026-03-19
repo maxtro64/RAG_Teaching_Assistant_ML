@@ -1,0 +1,281 @@
+{
+  "chunks": [
+    {
+      "number": "output023",
+      "start": 0.0,
+      "end": 6.640000000000001,
+      "text": " Basically, we've just taken this like seven dimensional thing and we've made it into a"
+    },
+    {
+      "number": "output023",
+      "start": 6.640000000000001,
+      "end": 10.92,
+      "text": " single or I guess to a two dimensional representation."
+    },
+    {
+      "number": "output023",
+      "start": 10.92,
+      "end": 13.4,
+      "text": " So that's a point of PCA."
+    },
+    {
+      "number": "output023",
+      "start": 13.4,
+      "end": 19.64,
+      "text": " And actually, let's go ahead and do the same clustering exercise as we did up here."
+    },
+    {
+      "number": "output023",
+      "start": 19.64,
+      "end": 28.240000000000002,
+      "text": " If I take the can means this PCA data frame, I can let's construct data frame out of that"
+    },
+    {
+      "number": "output023",
+      "start": 28.24,
+      "end": 32.64,
+      "text": " and the data frame is going to be H stack."
+    },
+    {
+      "number": "output023",
+      "start": 32.64,
+      "end": 40.44,
+      "text": " I'm going to take this transformed X and the clusters that reshape."
+    },
+    {
+      "number": "output023",
+      "start": 40.44,
+      "end": 46.16,
+      "text": " So actually, instead of cluster, I'm going to use k means dot labels and I need to reshape"
+    },
+    {
+      "number": "output023",
+      "start": 46.16,
+      "end": 48.28,
+      "text": " this."
+    },
+    {
+      "number": "output023",
+      "start": 48.28,
+      "end": 53.64,
+      "text": " So it's 2D so we can do the H stack."
+    },
+    {
+      "number": "output023",
+      "start": 53.64,
+      "end": 64.16,
+      "text": " And for the columns, I'm going to set this to PCA one PCA two and class."
+    },
+    {
+      "number": "output023",
+      "start": 64.16,
+      "end": 69.24,
+      "text": " So now if I take this, I can also do the same for the truth."
+    },
+    {
+      "number": "output023",
+      "start": 69.24,
+      "end": 75.84,
+      "text": " But instead of the k means labels, I want from the data frame the original classes."
+    },
+    {
+      "number": "output023",
+      "start": 75.84,
+      "end": 78.56,
+      "text": " And I'm just going to take the values from that."
+    },
+    {
+      "number": "output023",
+      "start": 78.56,
+      "end": 85.28,
+      "text": " And so now I have a data frame for the k means with PCA and then a data frame for the truth"
+    },
+    {
+      "number": "output023",
+      "start": 85.28,
+      "end": 87.2,
+      "text": " with also the PCA."
+    },
+    {
+      "number": "output023",
+      "start": 87.2,
+      "end": 92.8,
+      "text": " And I can now plot these similarly to how I plotted these up here."
+    },
+    {
+      "number": "output023",
+      "start": 92.8,
+      "end": 104.0,
+      "text": " So let me actually take these two and said the cluster data frame."
+    },
+    {
+      "number": "output023",
+      "start": 104.0,
+      "end": 110.76,
+      "text": " I want the this is the k means PCA data frame."
+    },
+    {
+      "number": "output023",
+      "start": 110.76,
+      "end": 119.28,
+      "text": " This is still going to be class, but now X and Y are going to be the two PCA dimensions."
+    },
+    {
+      "number": "output023",
+      "start": 119.28,
+      "end": 128.0,
+      "text": " So these are my two PCA dimensions and you can see that they're pretty spread out."
+    },
+    {
+      "number": "output023",
+      "start": 128.0,
+      "end": 132.44,
+      "text": " And then here, I'm going to go to my truth classes."
+    },
+    {
+      "number": "output023",
+      "start": 132.44,
+      "end": 139.24,
+      "text": " And it's PCA one PCA two, but instead of k means this should be truth PCA data frame."
+    },
+    {
+      "number": "output023",
+      "start": 139.24,
+      "end": 146.07999999999998,
+      "text": " So you can see that like in the truth data frame along these two dimensions, we actually"
+    },
+    {
+      "number": "output023",
+      "start": 146.07999999999998,
+      "end": 149.68,
+      "text": " are doing fairly well in terms of separation, right?"
+    },
+    {
+      "number": "output023",
+      "start": 149.68,
+      "end": 156.32,
+      "text": " It does seem like this is slightly more separable than the other like dimensions that we had"
+    },
+    {
+      "number": "output023",
+      "start": 156.32,
+      "end": 159.6,
+      "text": " been looking at up here."
+    },
+    {
+      "number": "output023",
+      "start": 159.6,
+      "end": 163.0,
+      "text": " So that's a good sign."
+    },
+    {
+      "number": "output023",
+      "start": 163.0,
+      "end": 166.07999999999998,
+      "text": " And up here, you can see that, hey, some of these correspond to one another."
+    },
+    {
+      "number": "output023",
+      "start": 166.07999999999998,
+      "end": 171.4,
+      "text": " I mean, for the most part, our algorithm, our unsupervised clustering algorithm is able"
+    },
+    {
+      "number": "output023",
+      "start": 171.4,
+      "end": 177.6,
+      "text": " to give us is able to spit out, you know, what the proper labels are."
+    },
+    {
+      "number": "output023",
+      "start": 177.6,
+      "end": 184.07999999999998,
+      "text": " I mean, if you map these specific labels to the different types of kernels, but for example,"
+    },
+    {
+      "number": "output023",
+      "start": 184.07999999999998,
+      "end": 187.04,
+      "text": " this one might all be the comma kernel kernels and same here."
+    },
+    {
+      "number": "output023",
+      "start": 187.04,
+      "end": 188.95999999999998,
+      "text": " And then these might all be the Canadian kernels."
+    },
+    {
+      "number": "output023",
+      "start": 189.08,
+      "end": 190.68,
+      "text": " These might all be the Canadian kernels."
+    },
+    {
+      "number": "output023",
+      "start": 191.52,
+      "end": 195.20000000000002,
+      "text": " So it does struggle a little bit with, you know, where they overlap."
+    },
+    {
+      "number": "output023",
+      "start": 196.28,
+      "end": 201.68,
+      "text": " But for the most part, our algorithm is able to find the three different categories and"
+    },
+    {
+      "number": "output023",
+      "start": 202.16,
+      "end": 206.72,
+      "text": " do a fairly good job at predicting them without without any information from us."
+    },
+    {
+      "number": "output023",
+      "start": 206.72,
+      "end": 210.0,
+      "text": " We haven't given our algorithm any labels."
+    },
+    {
+      "number": "output023",
+      "start": 210.4,
+      "end": 212.24,
+      "text": " So that's a gist of unsupervised learning."
+    },
+    {
+      "number": "output023",
+      "start": 212.84,
+      "end": 214.84,
+      "text": " I hope you guys enjoyed this course."
+    },
+    {
+      "number": "output023",
+      "start": 214.88,
+      "end": 217.76000000000002,
+      "text": " I hope, you know, a lot of these examples made sense."
+    },
+    {
+      "number": "output023",
+      "start": 218.56,
+      "end": 223.92,
+      "text": " If there are certain things that I have done and, you know, you're somebody with more experience"
+    },
+    {
+      "number": "output023",
+      "start": 223.92,
+      "end": 228.48,
+      "text": " than me, please feel free to correct me in the comments and we can all as a community"
+    },
+    {
+      "number": "output023",
+      "start": 228.48,
+      "end": 229.72,
+      "text": " learn from this together."
+    },
+    {
+      "number": "output023",
+      "start": 230.16,
+      "end": 232.0,
+      "text": " So thank you all for watching."
+    }
+  ],
+  "full_text": " Basically, we've just taken this like seven dimensional thing and we've made it into a single or I guess to a two dimensional representation. So that's a point of PCA. And actually, let's go ahead and do the same clustering exercise as we did up here. If I take the can means this PCA data frame, I can let's construct data frame out of that and the data frame is going to be H stack. I'm going to take this transformed X and the clusters that reshape. So actually, instead of cluster, I'm going to use k means dot labels and I need to reshape this. So it's 2D so we can do the H stack. And for the columns, I'm going to set this to PCA one PCA two and class. So now if I take this, I can also do the same for the truth. But instead of the k means labels, I want from the data frame the original classes. And I'm just going to take the values from that. And so now I have a data frame for the k means with PCA and then a data frame for the truth with also the PCA. And I can now plot these similarly to how I plotted these up here. So let me actually take these two and said the cluster data frame. I want the this is the k means PCA data frame. This is still going to be class, but now X and Y are going to be the two PCA dimensions. So these are my two PCA dimensions and you can see that they're pretty spread out. And then here, I'm going to go to my truth classes. And it's PCA one PCA two, but instead of k means this should be truth PCA data frame. So you can see that like in the truth data frame along these two dimensions, we actually are doing fairly well in terms of separation, right? It does seem like this is slightly more separable than the other like dimensions that we had been looking at up here. So that's a good sign. And up here, you can see that, hey, some of these correspond to one another. I mean, for the most part, our algorithm, our unsupervised clustering algorithm is able to give us is able to spit out, you know, what the proper labels are. I mean, if you map these specific labels to the different types of kernels, but for example, this one might all be the comma kernel kernels and same here. And then these might all be the Canadian kernels. These might all be the Canadian kernels. So it does struggle a little bit with, you know, where they overlap. But for the most part, our algorithm is able to find the three different categories and do a fairly good job at predicting them without without any information from us. We haven't given our algorithm any labels. So that's a gist of unsupervised learning. I hope you guys enjoyed this course. I hope, you know, a lot of these examples made sense. If there are certain things that I have done and, you know, you're somebody with more experience than me, please feel free to correct me in the comments and we can all as a community learn from this together. So thank you all for watching."
+}

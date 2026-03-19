@@ -1,0 +1,857 @@
+{
+  "chunks": [
+    {
+      "number": "output000",
+      "start": 0.0,
+      "end": 6.16,
+      "text": " Kylie Ying has worked at many interesting places such as MIT, CERN, and Free Code Camp."
+    },
+    {
+      "number": "output000",
+      "start": 6.16,
+      "end": 9.76,
+      "text": " She's a physicist, engineer, and basically a genius."
+    },
+    {
+      "number": "output000",
+      "start": 9.76,
+      "end": 14.16,
+      "text": " And now she's going to teach you about machine learning in a way that is accessible to absolute"
+    },
+    {
+      "number": "output000",
+      "start": 14.16,
+      "end": 15.16,
+      "text": " beginners."
+    },
+    {
+      "number": "output000",
+      "start": 15.16,
+      "end": 16.64,
+      "text": " What's up, you guys?"
+    },
+    {
+      "number": "output000",
+      "start": 16.64,
+      "end": 20.740000000000002,
+      "text": " So welcome to machine learning for everyone."
+    },
+    {
+      "number": "output000",
+      "start": 20.740000000000002,
+      "end": 24.96,
+      "text": " If you are someone who is interested in machine learning and you think you are considered"
+    },
+    {
+      "number": "output000",
+      "start": 24.96,
+      "end": 29.080000000000002,
+      "text": " as everyone, then this video is for you."
+    },
+    {
+      "number": "output000",
+      "start": 29.08,
+      "end": 33.199999999999996,
+      "text": " In this video, we'll talk about supervised and unsupervised learning models."
+    },
+    {
+      "number": "output000",
+      "start": 33.199999999999996,
+      "end": 37.92,
+      "text": " We'll go through maybe a little bit of the logic or math behind them, and then we'll"
+    },
+    {
+      "number": "output000",
+      "start": 37.92,
+      "end": 43.08,
+      "text": " also see how we can program it on Google Colab."
+    },
+    {
+      "number": "output000",
+      "start": 43.08,
+      "end": 48.239999999999995,
+      "text": " If there are certain things that I have done, and you're somebody with more experience"
+    },
+    {
+      "number": "output000",
+      "start": 48.239999999999995,
+      "end": 52.84,
+      "text": " than me, please feel free to correct me in the comments, and we can all as a community"
+    },
+    {
+      "number": "output000",
+      "start": 52.84,
+      "end": 54.76,
+      "text": " learn from this together."
+    },
+    {
+      "number": "output000",
+      "start": 54.76,
+      "end": 58.36,
+      "text": " So with that, let's just dive right in."
+    },
+    {
+      "number": "output000",
+      "start": 58.36,
+      "end": 61.8,
+      "text": " Without wasting any time, let's just dive straight into the code, and I will be teaching"
+    },
+    {
+      "number": "output000",
+      "start": 61.8,
+      "end": 65.24,
+      "text": " you guys concepts as we go."
+    },
+    {
+      "number": "output000",
+      "start": 65.24,
+      "end": 71.56,
+      "text": " So this here is the UCI machine learning repository, and basically they just have a"
+    },
+    {
+      "number": "output000",
+      "start": 71.56,
+      "end": 73.96,
+      "text": " ton of data sets that we can access."
+    },
+    {
+      "number": "output000",
+      "start": 73.96,
+      "end": 79.0,
+      "text": " And I found this really cool one called the Magic Gamma Telescope data set."
+    },
+    {
+      "number": "output000",
+      "start": 79.0,
+      "end": 83.52,
+      "text": " So in this data set, if you don't want to read all of this information to summarize"
+    },
+    {
+      "number": "output000",
+      "start": 83.52,
+      "end": 88.75999999999999,
+      "text": " what I think is going on, is there's this gamma telescope, and we have all these high"
+    },
+    {
+      "number": "output000",
+      "start": 88.75999999999999,
+      "end": 91.24,
+      "text": " energy particles hitting the telescope."
+    },
+    {
+      "number": "output000",
+      "start": 91.24,
+      "end": 97.19999999999999,
+      "text": " Now there's a camera, there's a detector that actually records certain patterns of how this"
+    },
+    {
+      "number": "output000",
+      "start": 97.19999999999999,
+      "end": 103.92,
+      "text": " light hits the camera, and we can use properties of those patterns in order to predict what"
+    },
+    {
+      "number": "output000",
+      "start": 103.92,
+      "end": 106.52,
+      "text": " type of particle caused that radiation."
+    },
+    {
+      "number": "output000",
+      "start": 106.52,
+      "end": 113.8,
+      "text": " So whether it was a gamma particle, or some other head like Hadron."
+    },
+    {
+      "number": "output000",
+      "start": 113.8,
+      "end": 119.1,
+      "text": " Down here, these are all of the attributes of those patterns that we collect in the camera."
+    },
+    {
+      "number": "output000",
+      "start": 119.1,
+      "end": 124.8,
+      "text": " So you can see that there's, you know, some length, width, size, asymmetry, etc."
+    },
+    {
+      "number": "output000",
+      "start": 124.8,
+      "end": 129.51999999999998,
+      "text": " Now we're going to use all these properties to help us discriminate the patterns and whether"
+    },
+    {
+      "number": "output000",
+      "start": 129.51999999999998,
+      "end": 133.35999999999999,
+      "text": " or not they came from a gamma particle or Hadron."
+    },
+    {
+      "number": "output000",
+      "start": 133.36,
+      "end": 139.36,
+      "text": " So in order to do this, we're going to come up here, go to the data folder, and you're"
+    },
+    {
+      "number": "output000",
+      "start": 139.36,
+      "end": 145.32000000000002,
+      "text": " going to click this magic zero four data, and we're going to download that."
+    },
+    {
+      "number": "output000",
+      "start": 145.32000000000002,
+      "end": 149.08,
+      "text": " Now over here, I have a co lab notebook open."
+    },
+    {
+      "number": "output000",
+      "start": 149.08,
+      "end": 154.36,
+      "text": " So you go to co lab dot research dot Google dot com, you start a new notebook."
+    },
+    {
+      "number": "output000",
+      "start": 154.36,
+      "end": 160.84,
+      "text": " And I'm just going to call this the magic data set."
+    },
+    {
+      "number": "output000",
+      "start": 160.84,
+      "end": 165.12,
+      "text": " So actually, I'm going to call this code camp magic example."
+    },
+    {
+      "number": "output000",
+      "start": 165.12,
+      "end": 166.88,
+      "text": " Okay."
+    },
+    {
+      "number": "output000",
+      "start": 166.88,
+      "end": 170.36,
+      "text": " So with that, I'm going to first start with some imports."
+    },
+    {
+      "number": "output000",
+      "start": 170.36,
+      "end": 174.52,
+      "text": " So I will import, you know, I always import numpy."
+    },
+    {
+      "number": "output000",
+      "start": 174.52,
+      "end": 179.36,
+      "text": " I always import pandas."
+    },
+    {
+      "number": "output000",
+      "start": 179.36,
+      "end": 186.24,
+      "text": " And I always import matplotlib."
+    },
+    {
+      "number": "output000",
+      "start": 186.24,
+      "end": 190.8,
+      "text": " And then we'll import other things as we go."
+    },
+    {
+      "number": "output000",
+      "start": 190.8,
+      "end": 198.12,
+      "text": " So yeah, we run that in order to run the cell, you can either click this play button here"
+    },
+    {
+      "number": "output000",
+      "start": 198.12,
+      "end": 203.52,
+      "text": " or you can on my computer, it's just shift enter and that that will run the cell."
+    },
+    {
+      "number": "output000",
+      "start": 203.52,
+      "end": 208.04000000000002,
+      "text": " And here I'm just going to, or I'm just going to, you know, let you guys know, okay, this"
+    },
+    {
+      "number": "output000",
+      "start": 208.04000000000002,
+      "end": 210.20000000000002,
+      "text": " is where I found the data set."
+    },
+    {
+      "number": "output000",
+      "start": 210.20000000000002,
+      "end": 215.52,
+      "text": " So I've copied and pasted this actually, but this is just where I found the data set."
+    },
+    {
+      "number": "output000",
+      "start": 215.52,
+      "end": 220.48000000000002,
+      "text": " And in order to import that downloaded file that we we got from the computer, we're going"
+    },
+    {
+      "number": "output000",
+      "start": 220.48,
+      "end": 224.72,
+      "text": " to go over here to this folder thing."
+    },
+    {
+      "number": "output000",
+      "start": 224.72,
+      "end": 230.2,
+      "text": " And I am literally just going to drag and drop that file into here."
+    },
+    {
+      "number": "output000",
+      "start": 230.2,
+      "end": 232.6,
+      "text": " Okay."
+    },
+    {
+      "number": "output000",
+      "start": 232.6,
+      "end": 235.95999999999998,
+      "text": " So in order to take a look at, you know, what does this file consist of?"
+    },
+    {
+      "number": "output000",
+      "start": 235.95999999999998,
+      "end": 236.95999999999998,
+      "text": " Do we have the labels?"
+    },
+    {
+      "number": "output000",
+      "start": 236.95999999999998,
+      "end": 237.95999999999998,
+      "text": " Do we not?"
+    },
+    {
+      "number": "output000",
+      "start": 237.95999999999998,
+      "end": 244.83999999999997,
+      "text": " I mean, we could open it on our computer, but we can also just do pandas read CSV and we"
+    },
+    {
+      "number": "output000",
+      "start": 244.84,
+      "end": 248.84,
+      "text": " can pass in the name of this file."
+    },
+    {
+      "number": "output000",
+      "start": 248.84,
+      "end": 250.52,
+      "text": " And let's see what it returns."
+    },
+    {
+      "number": "output000",
+      "start": 250.52,
+      "end": 253.84,
+      "text": " So it doesn't seem like we have the label."
+    },
+    {
+      "number": "output000",
+      "start": 253.84,
+      "end": 257.96,
+      "text": " So let's go back to here."
+    },
+    {
+      "number": "output000",
+      "start": 257.96,
+      "end": 263.76,
+      "text": " I'm just going to make the columns, the column labels, all of these attribute names over here."
+    },
+    {
+      "number": "output000",
+      "start": 263.76,
+      "end": 269.64,
+      "text": " So I'm just going to take these values and make that the column names."
+    },
+    {
+      "number": "output000",
+      "start": 269.64,
+      "end": 270.84000000000003,
+      "text": " All right."
+    },
+    {
+      "number": "output000",
+      "start": 270.84000000000003,
+      "end": 272.16,
+      "text": " How do I do that?"
+    },
+    {
+      "number": "output000",
+      "start": 272.16,
+      "end": 278.56,
+      "text": " So basically, I will come back here and I will create a list called calls."
+    },
+    {
+      "number": "output000",
+      "start": 278.56,
+      "end": 286.56,
+      "text": " And I will type in all of those things with size."
+    },
+    {
+      "number": "output000",
+      "start": 286.56,
+      "end": 292.32000000000005,
+      "text": " And we also have a one."
+    },
+    {
+      "number": "output000",
+      "start": 292.32000000000005,
+      "end": 295.32000000000005,
+      "text": " We have symmetry."
+    },
+    {
+      "number": "output000",
+      "start": 295.32,
+      "end": 303.32,
+      "text": " Fm three long fm three trans f alpha."
+    },
+    {
+      "number": "output000",
+      "start": 303.32,
+      "end": 305.88,
+      "text": " What else do we have?"
+    },
+    {
+      "number": "output000",
+      "start": 305.88,
+      "end": 311.71999999999997,
+      "text": " F disk and class and class."
+    },
+    {
+      "number": "output000",
+      "start": 311.71999999999997,
+      "end": 312.71999999999997,
+      "text": " Okay."
+    },
+    {
+      "number": "output000",
+      "start": 312.71999999999997,
+      "end": 313.71999999999997,
+      "text": " Great."
+    },
+    {
+      "number": "output000",
+      "start": 313.71999999999997,
+      "end": 318.36,
+      "text": " Now, in order to label those as these columns down here in our data frame."
+    },
+    {
+      "number": "output000",
+      "start": 318.36,
+      "end": 323.4,
+      "text": " So basically this command here just reads some CSV file that you pass in CSV is comma"
+    },
+    {
+      "number": "output000",
+      "start": 323.4,
+      "end": 330.23999999999995,
+      "text": " about comma separated values and turns that into a panda's data frame object."
+    },
+    {
+      "number": "output000",
+      "start": 330.23999999999995,
+      "end": 337.03999999999996,
+      "text": " So now if I pass in a names here, then it basically assigns these labels to the columns"
+    },
+    {
+      "number": "output000",
+      "start": 337.03999999999996,
+      "end": 338.35999999999996,
+      "text": " of this data set."
+    },
+    {
+      "number": "output000",
+      "start": 338.35999999999996,
+      "end": 342.52,
+      "text": " So I'm going to set this data frame equal to DF."
+    },
+    {
+      "number": "output000",
+      "start": 342.52,
+      "end": 347.52,
+      "text": " And then if we call the head is just like, give me the first five things."
+    },
+    {
+      "number": "output000",
+      "start": 347.52,
+      "end": 350.76,
+      "text": " Now you'll see that we have labels for all of these."
+    },
+    {
+      "number": "output000",
+      "start": 350.76,
+      "end": 351.76,
+      "text": " Okay."
+    },
+    {
+      "number": "output000",
+      "start": 351.76,
+      "end": 352.76,
+      "text": " All right."
+    },
+    {
+      "number": "output000",
+      "start": 353.52,
+      "end": 358.84,
+      "text": " So one thing that you might notice is that over here, the class labels, we have G and"
+    },
+    {
+      "number": "output000",
+      "start": 358.84,
+      "end": 359.84,
+      "text": " H."
+    },
+    {
+      "number": "output000",
+      "start": 359.84,
+      "end": 368.28,
+      "text": " So if I actually go down here and I do data frame class.unique, you'll see that I have"
+    },
+    {
+      "number": "output000",
+      "start": 368.28,
+      "end": 373.24,
+      "text": " either G's or H's and these stand for gammas or hadrons."
+    },
+    {
+      "number": "output000",
+      "start": 373.24,
+      "end": 376.48,
+      "text": " And our computer is not so good at understanding letters, right?"
+    },
+    {
+      "number": "output000",
+      "start": 376.48,
+      "end": 379.08,
+      "text": " Our computer is really good at understanding numbers."
+    },
+    {
+      "number": "output000",
+      "start": 379.08,
+      "end": 384.2,
+      "text": " So what we're going to do is we're going to convert this to zero for G and one for H."
+    },
+    {
+      "number": "output000",
+      "start": 384.2,
+      "end": 395.24,
+      "text": " So here I'm going to set this equal to this whether or not that equals G."
+    },
+    {
+      "number": "output000",
+      "start": 395.24,
+      "end": 398.36,
+      "text": " And then I'm just going to say as type int."
+    },
+    {
+      "number": "output000",
+      "start": 398.36,
+      "end": 403.47999999999996,
+      "text": " So what this should do is convert this entire column."
+    },
+    {
+      "number": "output000",
+      "start": 403.47999999999996,
+      "end": 405.84,
+      "text": " If it equals G, then this is true."
+    },
+    {
+      "number": "output000",
+      "start": 405.84,
+      "end": 407.24,
+      "text": " So I guess that would be one."
+    },
+    {
+      "number": "output000",
+      "start": 407.24,
+      "end": 409.32,
+      "text": " And then if it's H, it would be false."
+    },
+    {
+      "number": "output000",
+      "start": 409.32,
+      "end": 410.40000000000003,
+      "text": " So that would be zero."
+    },
+    {
+      "number": "output000",
+      "start": 410.40000000000003,
+      "end": 412.56,
+      "text": " But I'm just converting G and H to one and zero."
+    },
+    {
+      "number": "output000",
+      "start": 412.56,
+      "end": 414.0,
+      "text": " It doesn't really matter."
+    },
+    {
+      "number": "output000",
+      "start": 414.0,
+      "end": 421.2,
+      "text": " Like if G is one and H is zero or vice versa."
+    },
+    {
+      "number": "output000",
+      "start": 421.2,
+      "end": 424.40000000000003,
+      "text": " Let me just take a step back right now and talk about this data set."
+    },
+    {
+      "number": "output000",
+      "start": 424.40000000000003,
+      "end": 432.36,
+      "text": " So here I have some data frame and I have all of these different values for each entry."
+    },
+    {
+      "number": "output000",
+      "start": 432.36,
+      "end": 436.56,
+      "text": " Now this is a, you know, each of these is one sample."
+    },
+    {
+      "number": "output000",
+      "start": 436.56,
+      "end": 438.4,
+      "text": " It's one example."
+    },
+    {
+      "number": "output000",
+      "start": 438.4,
+      "end": 440.76,
+      "text": " It's one item in our data set."
+    },
+    {
+      "number": "output000",
+      "start": 440.76,
+      "end": 442.0,
+      "text": " It's one data point."
+    },
+    {
+      "number": "output000",
+      "start": 442.0,
+      "end": 445.6,
+      "text": " All of these things are kind of the same thing when I mentioned, oh, this is one example"
+    },
+    {
+      "number": "output000",
+      "start": 445.6,
+      "end": 448.28000000000003,
+      "text": " or this is one sample or whatever."
+    },
+    {
+      "number": "output000",
+      "start": 448.28000000000003,
+      "end": 454.32,
+      "text": " Now each of these samples, they have, you know, one quality for each or one value for each"
+    },
+    {
+      "number": "output000",
+      "start": 454.32,
+      "end": 457.0,
+      "text": " of these labels up here."
+    },
+    {
+      "number": "output000",
+      "start": 457.0,
+      "end": 458.72,
+      "text": " And then it has the class."
+    },
+    {
+      "number": "output000",
+      "start": 458.72,
+      "end": 464.12,
+      "text": " Now what we're going to do in this specific example is try to predict for future, you"
+    },
+    {
+      "number": "output000",
+      "start": 464.12,
+      "end": 470.84000000000003,
+      "text": " know, samples, whether the class is G for gamma or H for Hadron."
+    },
+    {
+      "number": "output000",
+      "start": 470.84000000000003,
+      "end": 474.92,
+      "text": " And that is something known as classification."
+    },
+    {
+      "number": "output000",
+      "start": 474.92,
+      "end": 482.28000000000003,
+      "text": " Now all of these up here, these are known as our features and features are just things"
+    },
+    {
+      "number": "output000",
+      "start": 482.28000000000003,
+      "end": 487.24,
+      "text": " that we're going to pass into our model in order to help us predict the label, which"
+    },
+    {
+      "number": "output000",
+      "start": 487.24,
+      "end": 489.92,
+      "text": " in this case is the class column."
+    },
+    {
+      "number": "output000",
+      "start": 489.92,
+      "end": 495.8,
+      "text": " So for, you know, sample zero, I have 10 different features."
+    },
+    {
+      "number": "output000",
+      "start": 495.8,
+      "end": 502.76,
+      "text": " So I have 10 different values that I can pass into some model and I can spit out, you know,"
+    },
+    {
+      "number": "output000",
+      "start": 502.76,
+      "end": 504.52000000000004,
+      "text": " the class, the label."
+    },
+    {
+      "number": "output000",
+      "start": 504.52000000000004,
+      "end": 511.28000000000003,
+      "text": " And I know the true label here is G. So this is, this is actually supervised learning."
+    },
+    {
+      "number": "output000",
+      "start": 511.28000000000003,
+      "end": 513.52,
+      "text": " All right."
+    },
+    {
+      "number": "output000",
+      "start": 513.52,
+      "end": 519.04,
+      "text": " So before I move on, let me just give you a quick little crash course on what I just"
+    },
+    {
+      "number": "output000",
+      "start": 519.16,
+      "end": 520.16,
+      "text": " said."
+    },
+    {
+      "number": "output000",
+      "start": 520.16,
+      "end": 523.68,
+      "text": " This is machine learning for everyone."
+    },
+    {
+      "number": "output000",
+      "start": 523.68,
+      "end": 527.4399999999999,
+      "text": " Well the first question is what is machine learning?"
+    },
+    {
+      "number": "output000",
+      "start": 527.4399999999999,
+      "end": 532.88,
+      "text": " Well machine learning is a sub domain of computer science that focuses on certain algorithms"
+    },
+    {
+      "number": "output000",
+      "start": 532.88,
+      "end": 538.04,
+      "text": " which might help a computer learn from data without a programmer being there telling the"
+    },
+    {
+      "number": "output000",
+      "start": 538.04,
+      "end": 540.8,
+      "text": " computer exactly what to do."
+    },
+    {
+      "number": "output000",
+      "start": 540.8,
+      "end": 544.7199999999999,
+      "text": " That's what we call explicit programming."
+    },
+    {
+      "number": "output000",
+      "start": 544.7199999999999,
+      "end": 547.52,
+      "text": " So you might have heard of AI and ML and data science."
+    },
+    {
+      "number": "output000",
+      "start": 547.52,
+      "end": 550.4,
+      "text": " What is the difference between all of these?"
+    },
+    {
+      "number": "output000",
+      "start": 550.4,
+      "end": 555.6,
+      "text": " So AI is artificial intelligence and that's an area of computer science where the goal"
+    },
+    {
+      "number": "output000",
+      "start": 555.6,
+      "end": 564.28,
+      "text": " is to enable computers and machines to perform human like tasks and simulate human behavior."
+    },
+    {
+      "number": "output000",
+      "start": 564.28,
+      "end": 571.12,
+      "text": " Now machine learning is a subset of AI that tries to solve one specific problem and make"
+    },
+    {
+      "number": "output000",
+      "start": 571.12,
+      "end": 575.68,
+      "text": " predictions using certain data."
+    },
+    {
+      "number": "output000",
+      "start": 575.8399999999999,
+      "end": 581.64,
+      "text": " Data science is a field that attempts to find patterns and draw insights from data and that"
+    },
+    {
+      "number": "output000",
+      "start": 581.64,
+      "end": 584.56,
+      "text": " might mean we're using machine learning."
+    },
+    {
+      "number": "output000",
+      "start": 584.56,
+      "end": 591.12,
+      "text": " So all of these fields kind of overlap and all of them might use machine learning."
+    },
+    {
+      "number": "output000",
+      "start": 591.12,
+      "end": 593.64,
+      "text": " So there are a few types of machine learning."
+    },
+    {
+      "number": "output000",
+      "start": 593.64,
+      "end": 599.4,
+      "text": " The first one is supervised learning and in supervised learning we're using labeled inputs."
+    },
+    {
+      "number": "output000",
+      "start": 599.4,
+      "end": 599.9599999999999,
+      "text": " So this means..."
+    }
+  ],
+  "full_text": " Kylie Ying has worked at many interesting places such as MIT, CERN, and Free Code Camp. She's a physicist, engineer, and basically a genius. And now she's going to teach you about machine learning in a way that is accessible to absolute beginners. What's up, you guys? So welcome to machine learning for everyone. If you are someone who is interested in machine learning and you think you are considered as everyone, then this video is for you. In this video, we'll talk about supervised and unsupervised learning models. We'll go through maybe a little bit of the logic or math behind them, and then we'll also see how we can program it on Google Colab. If there are certain things that I have done, and you're somebody with more experience than me, please feel free to correct me in the comments, and we can all as a community learn from this together. So with that, let's just dive right in. Without wasting any time, let's just dive straight into the code, and I will be teaching you guys concepts as we go. So this here is the UCI machine learning repository, and basically they just have a ton of data sets that we can access. And I found this really cool one called the Magic Gamma Telescope data set. So in this data set, if you don't want to read all of this information to summarize what I think is going on, is there's this gamma telescope, and we have all these high energy particles hitting the telescope. Now there's a camera, there's a detector that actually records certain patterns of how this light hits the camera, and we can use properties of those patterns in order to predict what type of particle caused that radiation. So whether it was a gamma particle, or some other head like Hadron. Down here, these are all of the attributes of those patterns that we collect in the camera. So you can see that there's, you know, some length, width, size, asymmetry, etc. Now we're going to use all these properties to help us discriminate the patterns and whether or not they came from a gamma particle or Hadron. So in order to do this, we're going to come up here, go to the data folder, and you're going to click this magic zero four data, and we're going to download that. Now over here, I have a co lab notebook open. So you go to co lab dot research dot Google dot com, you start a new notebook. And I'm just going to call this the magic data set. So actually, I'm going to call this code camp magic example. Okay. So with that, I'm going to first start with some imports. So I will import, you know, I always import numpy. I always import pandas. And I always import matplotlib. And then we'll import other things as we go. So yeah, we run that in order to run the cell, you can either click this play button here or you can on my computer, it's just shift enter and that that will run the cell. And here I'm just going to, or I'm just going to, you know, let you guys know, okay, this is where I found the data set. So I've copied and pasted this actually, but this is just where I found the data set. And in order to import that downloaded file that we we got from the computer, we're going to go over here to this folder thing. And I am literally just going to drag and drop that file into here. Okay. So in order to take a look at, you know, what does this file consist of? Do we have the labels? Do we not? I mean, we could open it on our computer, but we can also just do pandas read CSV and we can pass in the name of this file. And let's see what it returns. So it doesn't seem like we have the label. So let's go back to here. I'm just going to make the columns, the column labels, all of these attribute names over here. So I'm just going to take these values and make that the column names. All right. How do I do that? So basically, I will come back here and I will create a list called calls. And I will type in all of those things with size. And we also have a one. We have symmetry. Fm three long fm three trans f alpha. What else do we have? F disk and class and class. Okay. Great. Now, in order to label those as these columns down here in our data frame. So basically this command here just reads some CSV file that you pass in CSV is comma about comma separated values and turns that into a panda's data frame object. So now if I pass in a names here, then it basically assigns these labels to the columns of this data set. So I'm going to set this data frame equal to DF. And then if we call the head is just like, give me the first five things. Now you'll see that we have labels for all of these. Okay. All right. So one thing that you might notice is that over here, the class labels, we have G and H. So if I actually go down here and I do data frame class.unique, you'll see that I have either G's or H's and these stand for gammas or hadrons. And our computer is not so good at understanding letters, right? Our computer is really good at understanding numbers. So what we're going to do is we're going to convert this to zero for G and one for H. So here I'm going to set this equal to this whether or not that equals G. And then I'm just going to say as type int. So what this should do is convert this entire column. If it equals G, then this is true. So I guess that would be one. And then if it's H, it would be false. So that would be zero. But I'm just converting G and H to one and zero. It doesn't really matter. Like if G is one and H is zero or vice versa. Let me just take a step back right now and talk about this data set. So here I have some data frame and I have all of these different values for each entry. Now this is a, you know, each of these is one sample. It's one example. It's one item in our data set. It's one data point. All of these things are kind of the same thing when I mentioned, oh, this is one example or this is one sample or whatever. Now each of these samples, they have, you know, one quality for each or one value for each of these labels up here. And then it has the class. Now what we're going to do in this specific example is try to predict for future, you know, samples, whether the class is G for gamma or H for Hadron. And that is something known as classification. Now all of these up here, these are known as our features and features are just things that we're going to pass into our model in order to help us predict the label, which in this case is the class column. So for, you know, sample zero, I have 10 different features. So I have 10 different values that I can pass into some model and I can spit out, you know, the class, the label. And I know the true label here is G. So this is, this is actually supervised learning. All right. So before I move on, let me just give you a quick little crash course on what I just said. This is machine learning for everyone. Well the first question is what is machine learning? Well machine learning is a sub domain of computer science that focuses on certain algorithms which might help a computer learn from data without a programmer being there telling the computer exactly what to do. That's what we call explicit programming. So you might have heard of AI and ML and data science. What is the difference between all of these? So AI is artificial intelligence and that's an area of computer science where the goal is to enable computers and machines to perform human like tasks and simulate human behavior. Now machine learning is a subset of AI that tries to solve one specific problem and make predictions using certain data. Data science is a field that attempts to find patterns and draw insights from data and that might mean we're using machine learning. So all of these fields kind of overlap and all of them might use machine learning. So there are a few types of machine learning. The first one is supervised learning and in supervised learning we're using labeled inputs. So this means..."
+}

@@ -1,0 +1,755 @@
+{
+  "chunks": [
+    {
+      "number": "output018",
+      "start": 0.0,
+      "end": 8.08,
+      "text": " We can repeat the exact same exercise with our multiple linear regressions."
+    },
+    {
+      "number": "output018",
+      "start": 8.08,
+      "end": 9.08,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 9.08,
+      "end": 11.56,
+      "text": " But I'm actually going to skip that part."
+    },
+    {
+      "number": "output018",
+      "start": 11.56,
+      "end": 14.120000000000001,
+      "text": " I will leave that as an exercise to the viewer."
+    },
+    {
+      "number": "output018",
+      "start": 14.120000000000001,
+      "end": 15.120000000000001,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 15.120000000000001,
+      "end": 18.92,
+      "text": " So now what would happen if we use a neural net, a real neural net instead of just, you"
+    },
+    {
+      "number": "output018",
+      "start": 18.92,
+      "end": 21.68,
+      "text": " know, one single node in order to predict this."
+    },
+    {
+      "number": "output018",
+      "start": 21.68,
+      "end": 24.12,
+      "text": " So let's start on that code."
+    },
+    {
+      "number": "output018",
+      "start": 24.12,
+      "end": 25.68,
+      "text": " We already have our normalizer."
+    },
+    {
+      "number": "output018",
+      "start": 25.68,
+      "end": 29.400000000000002,
+      "text": " So I'm actually going to take the same setup here."
+    },
+    {
+      "number": "output018",
+      "start": 29.4,
+      "end": 35.76,
+      "text": " But instead of, you know, this one dense layer, I'm going to set this equal to 32 units."
+    },
+    {
+      "number": "output018",
+      "start": 35.76,
+      "end": 40.08,
+      "text": " And for my activation, I'm going to use RELU."
+    },
+    {
+      "number": "output018",
+      "start": 40.08,
+      "end": 43.56,
+      "text": " And now let's duplicate that."
+    },
+    {
+      "number": "output018",
+      "start": 43.56,
+      "end": 45.959999999999994,
+      "text": " And for the final output, I just want one answer."
+    },
+    {
+      "number": "output018",
+      "start": 45.959999999999994,
+      "end": 47.8,
+      "text": " So I just want one cell."
+    },
+    {
+      "number": "output018",
+      "start": 47.8,
+      "end": 52.76,
+      "text": " And this activation is also going to be RELU because I can't ever have less than zero bikes."
+    },
+    {
+      "number": "output018",
+      "start": 52.76,
+      "end": 54.2,
+      "text": " So I'm just going to set that as RELU."
+    },
+    {
+      "number": "output018",
+      "start": 54.2,
+      "end": 57.12,
+      "text": " I'm just going to name this the neural net model."
+    },
+    {
+      "number": "output018",
+      "start": 57.12,
+      "end": 58.12,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 58.32,
+      "end": 62.72,
+      "text": " And at the bottom, I'm going to have this neural net model."
+    },
+    {
+      "number": "output018",
+      "start": 62.72,
+      "end": 65.6,
+      "text": " I'm going to have this neural net model."
+    },
+    {
+      "number": "output018",
+      "start": 65.6,
+      "end": 71.24,
+      "text": " I'm going to compile."
+    },
+    {
+      "number": "output018",
+      "start": 71.24,
+      "end": 80.0,
+      "text": " And I will actually use the same compiler here, but instead of instead of a learning rate"
+    },
+    {
+      "number": "output018",
+      "start": 80.0,
+      "end": 83.24,
+      "text": " of 0.01, I'll use 0.001."
+    },
+    {
+      "number": "output018",
+      "start": 83.24,
+      "end": 85.24,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 85.24,
+      "end": 87.44,
+      "text": " And I'm going to train this here."
+    },
+    {
+      "number": "output018",
+      "start": 87.44,
+      "end": 93.2,
+      "text": " So the history is this neural net model."
+    },
+    {
+      "number": "output018",
+      "start": 93.2,
+      "end": 107.28,
+      "text": " And I'm going to fit that against X train temp, Y train temp and valid validation data."
+    },
+    {
+      "number": "output018",
+      "start": 107.28,
+      "end": 116.2,
+      "text": " I'm going to set this again equal to X val temp and Y val temp."
+    },
+    {
+      "number": "output018",
+      "start": 116.2,
+      "end": 119.92,
+      "text": " Now for the verbose, I'm going to set that equal to zero."
+    },
+    {
+      "number": "output018",
+      "start": 119.92,
+      "end": 122.84,
+      "text": " Epox, let's do 100."
+    },
+    {
+      "number": "output018",
+      "start": 122.84,
+      "end": 128.08,
+      "text": " And here for the batch size, actually, let's just not do a batch size right now."
+    },
+    {
+      "number": "output018",
+      "start": 128.08,
+      "end": 129.08,
+      "text": " Let's just try it."
+    },
+    {
+      "number": "output018",
+      "start": 129.08,
+      "end": 133.56,
+      "text": " Let's see what happens here."
+    },
+    {
+      "number": "output018",
+      "start": 133.56,
+      "end": 138.76,
+      "text": " And again, we can plot the loss of this history after it's done training."
+    },
+    {
+      "number": "output018",
+      "start": 138.76,
+      "end": 141.92000000000002,
+      "text": " So let's just run this."
+    },
+    {
+      "number": "output018",
+      "start": 141.92000000000002,
+      "end": 143.48000000000002,
+      "text": " And that's not what we're supposed to get."
+    },
+    {
+      "number": "output018",
+      "start": 143.48,
+      "end": 145.72,
+      "text": " So what is going on?"
+    },
+    {
+      "number": "output018",
+      "start": 145.72,
+      "end": 147.76,
+      "text": " Here is sequential."
+    },
+    {
+      "number": "output018",
+      "start": 147.76,
+      "end": 162.23999999999998,
+      "text": " We have our temperature normalizer, which I'm wondering now if we have to re-do that."
+    },
+    {
+      "number": "output018",
+      "start": 162.23999999999998,
+      "end": 166.12,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 166.12,
+      "end": 167.79999999999998,
+      "text": " So we do see this decline."
+    },
+    {
+      "number": "output018",
+      "start": 167.79999999999998,
+      "end": 173.44,
+      "text": " It's an interesting curve, but we do see it eventually."
+    },
+    {
+      "number": "output018",
+      "start": 173.52,
+      "end": 176.8,
+      "text": " So this is our loss, which, all right, it's decreasing."
+    },
+    {
+      "number": "output018",
+      "start": 176.8,
+      "end": 178.2,
+      "text": " That's a good sign."
+    },
+    {
+      "number": "output018",
+      "start": 178.2,
+      "end": 182.88,
+      "text": " And actually, what's interesting is let's just, let's plot this model again."
+    },
+    {
+      "number": "output018",
+      "start": 182.88,
+      "end": 190.96,
+      "text": " So here instead of that, and you'll see that we actually have this like curve that looks"
+    },
+    {
+      "number": "output018",
+      "start": 190.96,
+      "end": 191.96,
+      "text": " something like this."
+    },
+    {
+      "number": "output018",
+      "start": 191.96,
+      "end": 196.76,
+      "text": " So actually, what if I got rid of this activation?"
+    },
+    {
+      "number": "output018",
+      "start": 196.76,
+      "end": 203.0,
+      "text": " Let's train this again and see what happens."
+    },
+    {
+      "number": "output018",
+      "start": 203.0,
+      "end": 204.28,
+      "text": " All right."
+    },
+    {
+      "number": "output018",
+      "start": 204.28,
+      "end": 211.84,
+      "text": " So even when I got rid of that RELU at the end, it kind of knows, hey, you know, if it's"
+    },
+    {
+      "number": "output018",
+      "start": 211.84,
+      "end": 220.39999999999998,
+      "text": " not the best model, if we had maybe one more layer in here, these are just things that you"
+    },
+    {
+      "number": "output018",
+      "start": 220.39999999999998,
+      "end": 222.2,
+      "text": " have to play around with."
+    },
+    {
+      "number": "output018",
+      "start": 222.2,
+      "end": 227.56,
+      "text": " When you're working with machine learning, it's like, you don't really know what the"
+    },
+    {
+      "number": "output018",
+      "start": 227.56,
+      "end": 230.44,
+      "text": " best model is going to be."
+    },
+    {
+      "number": "output018",
+      "start": 230.44,
+      "end": 238.2,
+      "text": " For example, this also is not brilliant, but I guess it's okay."
+    },
+    {
+      "number": "output018",
+      "start": 238.2,
+      "end": 244.67999999999998,
+      "text": " So my point is though that with a neural net, I mean, this is not brilliant, but also there's"
+    },
+    {
+      "number": "output018",
+      "start": 244.67999999999998,
+      "end": 246.67999999999998,
+      "text": " like no data down here, right?"
+    },
+    {
+      "number": "output018",
+      "start": 246.67999999999998,
+      "end": 248.6,
+      "text": " So it's kind of hard for our model to predict."
+    },
+    {
+      "number": "output018",
+      "start": 248.6,
+      "end": 252.76,
+      "text": " In fact, we probably should have started the prediction somewhere around here."
+    },
+    {
+      "number": "output018",
+      "start": 252.76,
+      "end": 256.12,
+      "text": " My point though is that with this neural net model, you can see that this is no longer"
+    },
+    {
+      "number": "output018",
+      "start": 256.12,
+      "end": 261.88,
+      "text": " a linear predictor, but yet we still get an estimate of the value, right?"
+    },
+    {
+      "number": "output018",
+      "start": 261.88,
+      "end": 270.24,
+      "text": " And we can repeat this exact same exercise with the multiple inputs."
+    },
+    {
+      "number": "output018",
+      "start": 270.24,
+      "end": 282.8,
+      "text": " So here, if I now pass in all of the data, so this is my all normalizer, and I should"
+    },
+    {
+      "number": "output018",
+      "start": 282.8,
+      "end": 286.56,
+      "text": " just be able to pass in that."
+    },
+    {
+      "number": "output018",
+      "start": 286.56,
+      "end": 294.32,
+      "text": " So let's move this to the next cell."
+    },
+    {
+      "number": "output018",
+      "start": 294.4,
+      "end": 299.04,
+      "text": " I'm going to pass in my all normalizer and let's compile it."
+    },
+    {
+      "number": "output018",
+      "start": 299.04,
+      "end": 302.96,
+      "text": " Yeah, those parameters look good."
+    },
+    {
+      "number": "output018",
+      "start": 302.96,
+      "end": 304.15999999999997,
+      "text": " Great."
+    },
+    {
+      "number": "output018",
+      "start": 304.15999999999997,
+      "end": 310.96,
+      "text": " So here with the history, when we're trying to fit this model instead of temp, we're going"
+    },
+    {
+      "number": "output018",
+      "start": 310.96,
+      "end": 316.88,
+      "text": " to use our larger data set with all the features."
+    },
+    {
+      "number": "output018",
+      "start": 316.88,
+      "end": 322.08,
+      "text": " Let's just train that."
+    },
+    {
+      "number": "output018",
+      "start": 322.15999999999997,
+      "end": 325.84,
+      "text": " Of course, we want to plot the loss."
+    },
+    {
+      "number": "output018",
+      "start": 331.52,
+      "end": 335.68,
+      "text": " Okay, so that's what our loss looks like."
+    },
+    {
+      "number": "output018",
+      "start": 335.68,
+      "end": 339.44,
+      "text": " It's an interesting curve, but it's decreasing."
+    },
+    {
+      "number": "output018",
+      "start": 339.44,
+      "end": 343.59999999999997,
+      "text": " So before we saw that our R squared score was around 0.52."
+    },
+    {
+      "number": "output018",
+      "start": 343.59999999999997,
+      "end": 346.24,
+      "text": " Well, we don't really have that with a neural net anymore."
+    },
+    {
+      "number": "output018",
+      "start": 346.24,
+      "end": 350.64,
+      "text": " But one thing that we can measure is, hey, what is the mean squared error?"
+    },
+    {
+      "number": "output018",
+      "start": 350.96,
+      "end": 367.52,
+      "text": " So if I come down here and I compare the two mean squared errors, so I can predict x test all."
+    },
+    {
+      "number": "output018",
+      "start": 367.52,
+      "end": 368.96,
+      "text": " Right?"
+    },
+    {
+      "number": "output018",
+      "start": 370.56,
+      "end": 373.36,
+      "text": " So these are my predictions using that linear regressor."
+    },
+    {
+      "number": "output018",
+      "start": 374.0,
+      "end": 376.4,
+      "text": " Well, linear multiple linear regressor."
+    },
+    {
+      "number": "output018",
+      "start": 376.4,
+      "end": 381.12,
+      "text": " So these are my why predictions, the regression."
+    },
+    {
+      "number": "output018",
+      "start": 381.12,
+      "end": 381.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 384.56,
+      "end": 387.91999999999996,
+      "text": " I'm actually going to do that at the bottom."
+    },
+    {
+      "number": "output018",
+      "start": 387.91999999999996,
+      "end": 392.64,
+      "text": " So let me just copy and paste that cell and bring it down here."
+    },
+    {
+      "number": "output018",
+      "start": 392.64,
+      "end": 402.88,
+      "text": " So now I'm going to calculate the mean squared error for both the linear regressor and the neural net."
+    },
+    {
+      "number": "output018",
+      "start": 402.88,
+      "end": 408.8,
+      "text": " Okay, so this is my linear and this is my neural net."
+    },
+    {
+      "number": "output018",
+      "start": 408.8,
+      "end": 418.96,
+      "text": " So if I use my neural net model and I predict x test all, I get my two, you know, different y predictions."
+    },
+    {
+      "number": "output018",
+      "start": 420.15999999999997,
+      "end": 425.04,
+      "text": " And I can calculate the mean squared error."
+    },
+    {
+      "number": "output018",
+      "start": 425.04,
+      "end": 425.36,
+      "text": " Right?"
+    },
+    {
+      "number": "output018",
+      "start": 425.36,
+      "end": 432.56,
+      "text": " So if I want to get the mean squared error and I have y prediction and y real,"
+    },
+    {
+      "number": "output018",
+      "start": 433.36,
+      "end": 439.84,
+      "text": " I can do num pi dot square and then I would need the y prediction minus, you know, the real."
+    },
+    {
+      "number": "output018",
+      "start": 439.84,
+      "end": 442.08,
+      "text": " So this, this is basically squaring everything."
+    },
+    {
+      "number": "output018",
+      "start": 444.15999999999997,
+      "end": 449.12,
+      "text": " And this should be a vector."
+    },
+    {
+      "number": "output018",
+      "start": 449.12,
+      "end": 457.36,
+      "text": " So if I just take this entire thing and take the mean of that, that should give me the mse."
+    },
+    {
+      "number": "output018",
+      "start": 457.36,
+      "end": 459.2,
+      "text": " So let's let's just try that out."
+    },
+    {
+      "number": "output018",
+      "start": 463.76,
+      "end": 468.96,
+      "text": " And the y real is y test all."
+    },
+    {
+      "number": "output018",
+      "start": 469.76,
+      "end": 470.08,
+      "text": " Right."
+    },
+    {
+      "number": "output018",
+      "start": 470.08,
+      "end": 472.56,
+      "text": " So that's my mean squared error for the linear regressor."
+    },
+    {
+      "number": "output018",
+      "start": 473.36,
+      "end": 478.15999999999997,
+      "text": " And this is my mean squared error for the neural net."
+    },
+    {
+      "number": "output018",
+      "start": 482.08,
+      "end": 483.04,
+      "text": " So that's interesting."
+    },
+    {
+      "number": "output018",
+      "start": 483.76,
+      "end": 485.76,
+      "text": " I will debug this live, I guess."
+    },
+    {
+      "number": "output018",
+      "start": 486.96,
+      "end": 491.84,
+      "text": " So my guess is that it's probably coming from this normalization layer."
+    },
+    {
+      "number": "output018",
+      "start": 493.12,
+      "end": 497.84,
+      "text": " Um, because this input shape is probably just six."
+    },
+    {
+      "number": "output018",
+      "start": 505.6,
+      "end": 509.92,
+      "text": " And okay, so that works now."
+    },
+    {
+      "number": "output018",
+      "start": 510.96,
+      "end": 517.76,
+      "text": " And the reason why is because like my inputs are only for every vector is only a one dimensional"
+    },
+    {
+      "number": "output018",
+      "start": 517.76,
+      "end": 519.28,
+      "text": " vector of length six."
+    },
+    {
+      "number": "output018",
+      "start": 519.28,
+      "end": 525.2,
+      "text": " So I should have, I should have just had six comma, which is a tuple of size six from the start,"
+    },
+    {
+      "number": "output018",
+      "start": 525.2,
+      "end": 528.3199999999999,
+      "text": " or it's a, it's a tuple containing one element, which is just six."
+    },
+    {
+      "number": "output018",
+      "start": 530.08,
+      "end": 530.64,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 530.64,
+      "end": 537.36,
+      "text": " So it's actually interesting that my neural net results seem like they, they have a larger"
+    },
+    {
+      "number": "output018",
+      "start": 537.36,
+      "end": 540.4,
+      "text": " mean squared error than my linear regressor."
+    },
+    {
+      "number": "output018",
+      "start": 541.1999999999999,
+      "end": 550.24,
+      "text": " Um, one thing that we can look at is we can actually plot the real versus, you know, the"
+    },
+    {
+      "number": "output018",
+      "start": 550.24,
+      "end": 554.3199999999999,
+      "text": " the actual results versus what the predictions are."
+    },
+    {
+      "number": "output018",
+      "start": 554.88,
+      "end": 563.84,
+      "text": " So if I say some axis and I use pl t dot axes and make these equal,"
+    },
+    {
+      "number": "output018",
+      "start": 564.1600000000001,
+      "end": 569.44,
+      "text": " then I can scatter the, the y, you know, the test."
+    },
+    {
+      "number": "output018",
+      "start": 569.44,
+      "end": 576.24,
+      "text": " So what the actual values are on the x axis and then what the prediction are on the x axis."
+    },
+    {
+      "number": "output018",
+      "start": 576.96,
+      "end": 577.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 578.4,
+      "end": 583.44,
+      "text": " Uh, and I can label this as the linear regression predictions."
+    },
+    {
+      "number": "output018",
+      "start": 586.8000000000001,
+      "end": 587.2800000000001,
+      "text": " Okay."
+    },
+    {
+      "number": "output018",
+      "start": 587.2800000000001,
+      "end": 588.88,
+      "text": " So then let me just label my axes."
+    },
+    {
+      "number": "output018",
+      "start": 588.88,
+      "end": 592.48,
+      "text": " So the x axis I'm going to say is the true values."
+    },
+    {
+      "number": "output018",
+      "start": 592.48,
+      "end": 599.84,
+      "text": " The y axis is going to be my linear regression predictions."
+    }
+  ],
+  "full_text": " We can repeat the exact same exercise with our multiple linear regressions. Okay. But I'm actually going to skip that part. I will leave that as an exercise to the viewer. Okay. So now what would happen if we use a neural net, a real neural net instead of just, you know, one single node in order to predict this. So let's start on that code. We already have our normalizer. So I'm actually going to take the same setup here. But instead of, you know, this one dense layer, I'm going to set this equal to 32 units. And for my activation, I'm going to use RELU. And now let's duplicate that. And for the final output, I just want one answer. So I just want one cell. And this activation is also going to be RELU because I can't ever have less than zero bikes. So I'm just going to set that as RELU. I'm just going to name this the neural net model. Okay. And at the bottom, I'm going to have this neural net model. I'm going to have this neural net model. I'm going to compile. And I will actually use the same compiler here, but instead of instead of a learning rate of 0.01, I'll use 0.001. Okay. And I'm going to train this here. So the history is this neural net model. And I'm going to fit that against X train temp, Y train temp and valid validation data. I'm going to set this again equal to X val temp and Y val temp. Now for the verbose, I'm going to set that equal to zero. Epox, let's do 100. And here for the batch size, actually, let's just not do a batch size right now. Let's just try it. Let's see what happens here. And again, we can plot the loss of this history after it's done training. So let's just run this. And that's not what we're supposed to get. So what is going on? Here is sequential. We have our temperature normalizer, which I'm wondering now if we have to re-do that. Okay. So we do see this decline. It's an interesting curve, but we do see it eventually. So this is our loss, which, all right, it's decreasing. That's a good sign. And actually, what's interesting is let's just, let's plot this model again. So here instead of that, and you'll see that we actually have this like curve that looks something like this. So actually, what if I got rid of this activation? Let's train this again and see what happens. All right. So even when I got rid of that RELU at the end, it kind of knows, hey, you know, if it's not the best model, if we had maybe one more layer in here, these are just things that you have to play around with. When you're working with machine learning, it's like, you don't really know what the best model is going to be. For example, this also is not brilliant, but I guess it's okay. So my point is though that with a neural net, I mean, this is not brilliant, but also there's like no data down here, right? So it's kind of hard for our model to predict. In fact, we probably should have started the prediction somewhere around here. My point though is that with this neural net model, you can see that this is no longer a linear predictor, but yet we still get an estimate of the value, right? And we can repeat this exact same exercise with the multiple inputs. So here, if I now pass in all of the data, so this is my all normalizer, and I should just be able to pass in that. So let's move this to the next cell. I'm going to pass in my all normalizer and let's compile it. Yeah, those parameters look good. Great. So here with the history, when we're trying to fit this model instead of temp, we're going to use our larger data set with all the features. Let's just train that. Of course, we want to plot the loss. Okay, so that's what our loss looks like. It's an interesting curve, but it's decreasing. So before we saw that our R squared score was around 0.52. Well, we don't really have that with a neural net anymore. But one thing that we can measure is, hey, what is the mean squared error? So if I come down here and I compare the two mean squared errors, so I can predict x test all. Right? So these are my predictions using that linear regressor. Well, linear multiple linear regressor. So these are my why predictions, the regression. Okay. I'm actually going to do that at the bottom. So let me just copy and paste that cell and bring it down here. So now I'm going to calculate the mean squared error for both the linear regressor and the neural net. Okay, so this is my linear and this is my neural net. So if I use my neural net model and I predict x test all, I get my two, you know, different y predictions. And I can calculate the mean squared error. Right? So if I want to get the mean squared error and I have y prediction and y real, I can do num pi dot square and then I would need the y prediction minus, you know, the real. So this, this is basically squaring everything. And this should be a vector. So if I just take this entire thing and take the mean of that, that should give me the mse. So let's let's just try that out. And the y real is y test all. Right. So that's my mean squared error for the linear regressor. And this is my mean squared error for the neural net. So that's interesting. I will debug this live, I guess. So my guess is that it's probably coming from this normalization layer. Um, because this input shape is probably just six. And okay, so that works now. And the reason why is because like my inputs are only for every vector is only a one dimensional vector of length six. So I should have, I should have just had six comma, which is a tuple of size six from the start, or it's a, it's a tuple containing one element, which is just six. Okay. So it's actually interesting that my neural net results seem like they, they have a larger mean squared error than my linear regressor. Um, one thing that we can look at is we can actually plot the real versus, you know, the the actual results versus what the predictions are. So if I say some axis and I use pl t dot axes and make these equal, then I can scatter the, the y, you know, the test. So what the actual values are on the x axis and then what the prediction are on the x axis. Okay. Uh, and I can label this as the linear regression predictions. Okay. So then let me just label my axes. So the x axis I'm going to say is the true values. The y axis is going to be my linear regression predictions."
+}

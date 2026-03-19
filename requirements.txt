@@ -1,0 +1,10 @@
+chromadb
+requests
+streamlit
+pandas
+numpy
+joblib
+whisper
+scikit-learn
+langchain-community
+ollama

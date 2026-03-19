@@ -1,0 +1,731 @@
+{
+  "chunks": [
+    {
+      "number": "output007",
+      "start": 0.0,
+      "end": 7.36,
+      "text": " And this here is a rule for naive base."
+    },
+    {
+      "number": "output007",
+      "start": 9.08,
+      "end": 9.56,
+      "text": " Whoa."
+    },
+    {
+      "number": "output007",
+      "start": 9.68,
+      "end": 9.92,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 9.92,
+      "end": 13.0,
+      "text": " Let's digest that a little bit."
+    },
+    {
+      "number": "output007",
+      "start": 13.0,
+      "end": 13.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 14.200000000000001,
+      "end": 16.72,
+      "text": " So what is, let me use a different color."
+    },
+    {
+      "number": "output007",
+      "start": 16.72,
+      "end": 20.36,
+      "text": " What is this side of the equation asking?"
+    },
+    {
+      "number": "output007",
+      "start": 21.16,
+      "end": 27.68,
+      "text": " It's asking, what is the probability that we are in some class K, CK, given that,"
+    },
+    {
+      "number": "output007",
+      "start": 27.68,
+      "end": 29.32,
+      "text": " you know, this is my first input."
+    },
+    {
+      "number": "output007",
+      "start": 29.32,
+      "end": 30.48,
+      "text": " This is my second input."
+    },
+    {
+      "number": "output007",
+      "start": 30.48,
+      "end": 33.2,
+      "text": " This is, you know, my third, fourth, this is my end input."
+    },
+    {
+      "number": "output007",
+      "start": 33.76,
+      "end": 39.2,
+      "text": " So let's say that our classification is, do we play soccer today or not?"
+    },
+    {
+      "number": "output007",
+      "start": 40.120000000000005,
+      "end": 40.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 40.44,
+      "end": 44.44,
+      "text": " And let's say our X's are, okay, is it, how much wind is there?"
+    },
+    {
+      "number": "output007",
+      "start": 44.44,
+      "end": 49.24,
+      "text": " How much rain is there and what day of the week is it?"
+    },
+    {
+      "number": "output007",
+      "start": 49.480000000000004,
+      "end": 51.08,
+      "text": " So let's say that it's raining."
+    },
+    {
+      "number": "output007",
+      "start": 51.08,
+      "end": 52.96,
+      "text": " It's not windy, but it's Wednesday."
+    },
+    {
+      "number": "output007",
+      "start": 53.24,
+      "end": 54.519999999999996,
+      "text": " Do we play soccer or do we not?"
+    },
+    {
+      "number": "output007",
+      "start": 56.08,
+      "end": 58.32,
+      "text": " So let's use Bayes rule on this."
+    },
+    {
+      "number": "output007",
+      "start": 58.48,
+      "end": 71.68,
+      "text": " So this here is equal to the probability of X1, X2, all these joint probabilities,"
+    },
+    {
+      "number": "output007",
+      "start": 72.2,
+      "end": 81.16,
+      "text": " given class K times the probability of that class, all over the probability of this evidence."
+    },
+    {
+      "number": "output007",
+      "start": 84.4,
+      "end": 84.84,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 85.56,
+      "end": 87.44,
+      "text": " So what is this fancy symbol over here?"
+    },
+    {
+      "number": "output007",
+      "start": 87.44,
+      "end": 98.4,
+      "text": " This means proportional to, so how our equal sign means it's equal to this, like little squiggly sign means that this is proportional to."
+    },
+    {
+      "number": "output007",
+      "start": 99.96000000000001,
+      "end": 100.48,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 101.12,
+      "end": 108.2,
+      "text": " And this denominator over here, you might notice that it has no impact on the class."
+    },
+    {
+      "number": "output007",
+      "start": 108.2,
+      "end": 111.0,
+      "text": " Like this, that number doesn't depend on the class, right?"
+    },
+    {
+      "number": "output007",
+      "start": 111.0,
+      "end": 114.36,
+      "text": " So this is going to be constant for all of our different classes."
+    },
+    {
+      "number": "output007",
+      "start": 115.24,
+      "end": 117.6,
+      "text": " So what I'm going to do is make things simpler."
+    },
+    {
+      "number": "output007",
+      "start": 117.6,
+      "end": 127.6,
+      "text": " So I'm just going to say that this probability X1, X2, all the way to XN, this is going to be proportional to the numerator."
+    },
+    {
+      "number": "output007",
+      "start": 127.6,
+      "end": 130.6,
+      "text": " I don't care about the denominator because it's the same for every single class."
+    },
+    {
+      "number": "output007",
+      "start": 131.0,
+      "end": 141.79999999999998,
+      "text": " So this is proportional to X1, X2, XN, given class K times the probability of that class."
+    },
+    {
+      "number": "output007",
+      "start": 142.6,
+      "end": 143.07999999999998,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 144.28,
+      "end": 144.88,
+      "text": " All right."
+    },
+    {
+      "number": "output007",
+      "start": 145.51999999999998,
+      "end": 154.07999999999998,
+      "text": " So in naive Bayes, the point of it being naive is that we're actually this joint probability."
+    },
+    {
+      "number": "output007",
+      "start": 154.07999999999998,
+      "end": 158.24,
+      "text": " We're just assuming that all of these different things are all independent."
+    },
+    {
+      "number": "output007",
+      "start": 158.24,
+      "end": 172.52,
+      "text": " So in my soccer example, you know, the probability that we're playing soccer or the probability that, you know, it's windy and it's rainy and, and it's Wednesday, all of these things are independent."
+    },
+    {
+      "number": "output007",
+      "start": 172.52,
+      "end": 174.64000000000001,
+      "text": " We're assuming that they're independent."
+    },
+    {
+      "number": "output007",
+      "start": 175.64000000000001,
+      "end": 183.28,
+      "text": " So that means that I can actually write this part of the equation here as this."
+    },
+    {
+      "number": "output007",
+      "start": 183.28,
+      "end": 188.56,
+      "text": " So each term in here, I can just multiply all of them together."
+    },
+    {
+      "number": "output007",
+      "start": 188.56,
+      "end": 208.16,
+      "text": " So the probability of the first feature given that it's class K times the probability of second feature given that's probably like class K all the way up until, you know, the end feature of given that it's class K."
+    },
+    {
+      "number": "output007",
+      "start": 209.68,
+      "end": 211.92000000000002,
+      "text": " So this expands to all of this."
+    },
+    {
+      "number": "output007",
+      "start": 212.92,
+      "end": 213.35999999999999,
+      "text": " All right."
+    },
+    {
+      "number": "output007",
+      "start": 213.79999999999998,
+      "end": 221.6,
+      "text": " Which means that this here is now proportional to the thing that we just expanded times this."
+    },
+    {
+      "number": "output007",
+      "start": 222.48,
+      "end": 224.95999999999998,
+      "text": " So I'm going to write that out."
+    },
+    {
+      "number": "output007",
+      "start": 225.0,
+      "end": 227.51999999999998,
+      "text": " So the probability of that class."
+    },
+    {
+      "number": "output007",
+      "start": 228.48,
+      "end": 231.95999999999998,
+      "text": " And I'm actually going to use this symbol."
+    },
+    {
+      "number": "output007",
+      "start": 231.95999999999998,
+      "end": 235.35999999999999,
+      "text": " So what this means is it's a huge multiplication."
+    },
+    {
+      "number": "output007",
+      "start": 235.35999999999999,
+      "end": 239.23999999999998,
+      "text": " It means multiply everything to the right of this."
+    },
+    {
+      "number": "output007",
+      "start": 239.48000000000002,
+      "end": 247.24,
+      "text": " So this probability X given some class K, but do it for all the eyes."
+    },
+    {
+      "number": "output007",
+      "start": 247.24,
+      "end": 249.76000000000002,
+      "text": " So I, what is I?"
+    },
+    {
+      "number": "output007",
+      "start": 249.8,
+      "end": 255.60000000000002,
+      "text": " Okay, we're going to go from the first X I all the way to the end."
+    },
+    {
+      "number": "output007",
+      "start": 255.88,
+      "end": 260.88,
+      "text": " So that means for every single I, we're just multiplying these probabilities together."
+    },
+    {
+      "number": "output007",
+      "start": 261.84000000000003,
+      "end": 264.96000000000004,
+      "text": " And that's where this up here comes from."
+    },
+    {
+      "number": "output007",
+      "start": 265.88,
+      "end": 270.64,
+      "text": " So to wrap this up, oops, this should be a line to wrap this up in plain English."
+    },
+    {
+      "number": "output007",
+      "start": 270.64,
+      "end": 286.12,
+      "text": " Basically, what this is saying is a probability that, you know, we're in some category, given that we have all these different features is proportional to the probability of that class in general times the probability of each of those features."
+    },
+    {
+      "number": "output007",
+      "start": 286.56,
+      "end": 289.35999999999996,
+      "text": " Given that we're in this one class that we're testing."
+    },
+    {
+      "number": "output007",
+      "start": 290.16,
+      "end": 305.6,
+      "text": " So the probability of it, you know, of us playing soccer today, given that it's rainy, not windy and, and it's Wednesday is proportional to, okay, well, what is, what is the probability that we play soccer anyways?"
+    },
+    {
+      "number": "output007",
+      "start": 306.36,
+      "end": 314.76,
+      "text": " And then times the probability that it's rainy, given that we're playing soccer times the probability that it's not windy, given that we're playing soccer."
+    },
+    {
+      "number": "output007",
+      "start": 314.76,
+      "end": 316.76,
+      "text": " So how many times are we playing soccer when it's windy?"
+    },
+    {
+      "number": "output007",
+      "start": 316.96,
+      "end": 323.96,
+      "text": " You know, and then how many times are what's the probability that's Wednesday, given that we're playing soccer?"
+    },
+    {
+      "number": "output007",
+      "start": 325.15999999999997,
+      "end": 325.64,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 327.36,
+      "end": 331.28,
+      "text": " So how do we use this in order to make a classification?"
+    },
+    {
+      "number": "output007",
+      "start": 332.32,
+      "end": 333.68,
+      "text": " So that's where this comes in."
+    },
+    {
+      "number": "output007",
+      "start": 333.92,
+      "end": 340.92,
+      "text": " Our Y hat, our predicted Y is going to be equal to something called the arg max."
+    },
+    {
+      "number": "output007",
+      "start": 341.92,
+      "end": 345.92,
+      "text": " And then this expression over here, because we want to take the arg max."
+    },
+    {
+      "number": "output007",
+      "start": 346.32,
+      "end": 347.32,
+      "text": " Well, we want it."
+    },
+    {
+      "number": "output007",
+      "start": 348.12,
+      "end": 358.32,
+      "text": " So, okay, if I write out this again, this means the probability of being in some class CK given all of our evidence."
+    },
+    {
+      "number": "output007",
+      "start": 361.32,
+      "end": 368.72,
+      "text": " Well, we're going to take the K that maximizes this expression on the right."
+    },
+    {
+      "number": "output007",
+      "start": 369.72,
+      "end": 370.92,
+      "text": " That's what arg max means."
+    },
+    {
+      "number": "output007",
+      "start": 370.92,
+      "end": 378.12,
+      "text": " So if K is in zero, oops, one through K, so this is how many categories there are."
+    },
+    {
+      "number": "output007",
+      "start": 378.52000000000004,
+      "end": 387.72,
+      "text": " We're going to go through each K and we're going to solve this expression over here and find the K that makes that the largest."
+    },
+    {
+      "number": "output007",
+      "start": 388.72,
+      "end": 389.12,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 389.72,
+      "end": 395.52000000000004,
+      "text": " And remember that instead of writing this, we have now a formula."
+    },
+    {
+      "number": "output007",
+      "start": 395.72,
+      "end": 397.12,
+      "text": " Thanks to Bayes rule."
+    },
+    {
+      "number": "output007",
+      "start": 398.12,
+      "end": 401.92,
+      "text": " For helping us approximate that, right?"
+    },
+    {
+      "number": "output007",
+      "start": 401.92,
+      "end": 406.92,
+      "text": " And something that maybe we can, we maybe we have like the evidence for that."
+    },
+    {
+      "number": "output007",
+      "start": 407.12,
+      "end": 409.52,
+      "text": " We have the answers for that based on our training set."
+    },
+    {
+      "number": "output007",
+      "start": 411.72,
+      "end": 420.12,
+      "text": " So this principle of going through each of these and finding whatever class, whatever category maximizes this expression on the right."
+    },
+    {
+      "number": "output007",
+      "start": 420.12,
+      "end": 431.92,
+      "text": " This is something known as MAP for short or maximum a posteriori."
+    },
+    {
+      "number": "output007",
+      "start": 433.92,
+      "end": 435.12,
+      "text": " Pick the hypothesis."
+    },
+    {
+      "number": "output007",
+      "start": 435.12,
+      "end": 440.92,
+      "text": " So pick the K that is the most probable so that we minimize the probability of misclassification."
+    },
+    {
+      "number": "output007",
+      "start": 442.32,
+      "end": 442.92,
+      "text": " All right."
+    },
+    {
+      "number": "output007",
+      "start": 443.62,
+      "end": 445.72,
+      "text": " So that is MAP."
+    },
+    {
+      "number": "output007",
+      "start": 446.02,
+      "end": 448.72,
+      "text": " That is naive Bayes."
+    },
+    {
+      "number": "output007",
+      "start": 448.72,
+      "end": 450.32000000000005,
+      "text": " Back to the notebook."
+    },
+    {
+      "number": "output007",
+      "start": 450.32000000000005,
+      "end": 465.12,
+      "text": " So just like how I imported K nearest K neighbors classifier up here for naive Bayes, I can go to SK learn that naive Bayes and I can import Gaussian naive Bayes."
+    },
+    {
+      "number": "output007",
+      "start": 466.12,
+      "end": 466.72,
+      "text": " All right."
+    },
+    {
+      "number": "output007",
+      "start": 467.32000000000005,
+      "end": 470.32000000000005,
+      "text": " And here I'm going to say my naive Bayes model is equal."
+    },
+    {
+      "number": "output007",
+      "start": 470.32000000000005,
+      "end": 472.72,
+      "text": " This is very similar to what we had above."
+    },
+    {
+      "number": "output007",
+      "start": 472.72,
+      "end": 484.12,
+      "text": " And I'm just going to say with this model, we are going to fit X train and Y train."
+    },
+    {
+      "number": "output007",
+      "start": 485.32000000000005,
+      "end": 486.12,
+      "text": " All right."
+    },
+    {
+      "number": "output007",
+      "start": 486.12,
+      "end": 486.92,
+      "text": " Just like above."
+    },
+    {
+      "number": "output007",
+      "start": 487.12,
+      "end": 495.12,
+      "text": " So this I might actually have to so I'm going to set that and exactly just like above."
+    },
+    {
+      "number": "output007",
+      "start": 495.52,
+      "end": 501.52,
+      "text": " So I'm going to set that and exactly just like above."
+    },
+    {
+      "number": "output007",
+      "start": 501.52,
+      "end": 503.32,
+      "text": " I'm going to make my prediction."
+    },
+    {
+      "number": "output007",
+      "start": 505.02,
+      "end": 507.92,
+      "text": " So here I'm going to instead use my naive Bayes model."
+    },
+    {
+      "number": "output007",
+      "start": 509.32,
+      "end": 514.62,
+      "text": " And of course I'm going to run the classification report again."
+    },
+    {
+      "number": "output007",
+      "start": 515.62,
+      "end": 517.92,
+      "text": " So I'm actually just going to put these in the same cell."
+    },
+    {
+      "number": "output007",
+      "start": 518.52,
+      "end": 524.62,
+      "text": " But here we have the white the new y prediction and then why test is still our original test data set."
+    },
+    {
+      "number": "output007",
+      "start": 525.02,
+      "end": 528.02,
+      "text": " So if I run this, you'll see that."
+    },
+    {
+      "number": "output007",
+      "start": 528.92,
+      "end": 529.42,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 529.42,
+      "end": 530.42,
+      "text": " What's going on here?"
+    },
+    {
+      "number": "output007",
+      "start": 530.42,
+      "end": 533.02,
+      "text": " We get worse scores, right?"
+    },
+    {
+      "number": "output007",
+      "start": 533.22,
+      "end": 549.22,
+      "text": " Our precision for all of them, they look slightly worse and our, you know, for our precision, our recall our F1 score, they look slightly worse for all the different categories and our total accuracy."
+    },
+    {
+      "number": "output007",
+      "start": 549.42,
+      "end": 552.42,
+      "text": " I mean, it's still 72%, which is not too shabby."
+    },
+    {
+      "number": "output007",
+      "start": 553.2199999999999,
+      "end": 555.2199999999999,
+      "text": " But it's still 72%."
+    },
+    {
+      "number": "output007",
+      "start": 555.62,
+      "end": 556.2199999999999,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 558.52,
+      "end": 561.42,
+      "text": " Which, you know, is not not that great."
+    },
+    {
+      "number": "output007",
+      "start": 562.02,
+      "end": 562.2199999999999,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 562.2199999999999,
+      "end": 565.92,
+      "text": " So let's move on to logistic regression here."
+    },
+    {
+      "number": "output007",
+      "start": 565.92,
+      "end": 566.8199999999999,
+      "text": " I've drawn a plot."
+    },
+    {
+      "number": "output007",
+      "start": 566.92,
+      "end": 568.42,
+      "text": " I have why."
+    },
+    {
+      "number": "output007",
+      "start": 568.42,
+      "end": 573.52,
+      "text": " So this is my label on one axis and then this is maybe one of my features."
+    },
+    {
+      "number": "output007",
+      "start": 573.52,
+      "end": 577.3199999999999,
+      "text": " So let's just say I only have one feature in this case, text zero, right?"
+    },
+    {
+      "number": "output007",
+      "start": 578.32,
+      "end": 588.32,
+      "text": " Well, we see that, you know, I have a few of one class type down here and we know it's one class type because it's zero."
+    },
+    {
+      "number": "output007",
+      "start": 588.5200000000001,
+      "end": 591.32,
+      "text": " And then we have our other class type one up here."
+    },
+    {
+      "number": "output007",
+      "start": 591.9200000000001,
+      "end": 592.4200000000001,
+      "text": " Okay."
+    },
+    {
+      "number": "output007",
+      "start": 593.72,
+      "end": 596.72,
+      "text": " So many of you guys are familiar with regression."
+    },
+    {
+      "number": "output007",
+      "start": 596.72,
+      "end": 597.72,
+      "text": " So let's start there."
+    },
+    {
+      "number": "output007",
+      "start": 598.32,
+      "end": 600.12,
+      "text": " If I were to draw a regression."
+    }
+  ],
+  "full_text": " And this here is a rule for naive base. Whoa. Okay. Let's digest that a little bit. Okay. So what is, let me use a different color. What is this side of the equation asking? It's asking, what is the probability that we are in some class K, CK, given that, you know, this is my first input. This is my second input. This is, you know, my third, fourth, this is my end input. So let's say that our classification is, do we play soccer today or not? Okay. And let's say our X's are, okay, is it, how much wind is there? How much rain is there and what day of the week is it? So let's say that it's raining. It's not windy, but it's Wednesday. Do we play soccer or do we not? So let's use Bayes rule on this. So this here is equal to the probability of X1, X2, all these joint probabilities, given class K times the probability of that class, all over the probability of this evidence. Okay. So what is this fancy symbol over here? This means proportional to, so how our equal sign means it's equal to this, like little squiggly sign means that this is proportional to. Okay. And this denominator over here, you might notice that it has no impact on the class. Like this, that number doesn't depend on the class, right? So this is going to be constant for all of our different classes. So what I'm going to do is make things simpler. So I'm just going to say that this probability X1, X2, all the way to XN, this is going to be proportional to the numerator. I don't care about the denominator because it's the same for every single class. So this is proportional to X1, X2, XN, given class K times the probability of that class. Okay. All right. So in naive Bayes, the point of it being naive is that we're actually this joint probability. We're just assuming that all of these different things are all independent. So in my soccer example, you know, the probability that we're playing soccer or the probability that, you know, it's windy and it's rainy and, and it's Wednesday, all of these things are independent. We're assuming that they're independent. So that means that I can actually write this part of the equation here as this. So each term in here, I can just multiply all of them together. So the probability of the first feature given that it's class K times the probability of second feature given that's probably like class K all the way up until, you know, the end feature of given that it's class K. So this expands to all of this. All right. Which means that this here is now proportional to the thing that we just expanded times this. So I'm going to write that out. So the probability of that class. And I'm actually going to use this symbol. So what this means is it's a huge multiplication. It means multiply everything to the right of this. So this probability X given some class K, but do it for all the eyes. So I, what is I? Okay, we're going to go from the first X I all the way to the end. So that means for every single I, we're just multiplying these probabilities together. And that's where this up here comes from. So to wrap this up, oops, this should be a line to wrap this up in plain English. Basically, what this is saying is a probability that, you know, we're in some category, given that we have all these different features is proportional to the probability of that class in general times the probability of each of those features. Given that we're in this one class that we're testing. So the probability of it, you know, of us playing soccer today, given that it's rainy, not windy and, and it's Wednesday is proportional to, okay, well, what is, what is the probability that we play soccer anyways? And then times the probability that it's rainy, given that we're playing soccer times the probability that it's not windy, given that we're playing soccer. So how many times are we playing soccer when it's windy? You know, and then how many times are what's the probability that's Wednesday, given that we're playing soccer? Okay. So how do we use this in order to make a classification? So that's where this comes in. Our Y hat, our predicted Y is going to be equal to something called the arg max. And then this expression over here, because we want to take the arg max. Well, we want it. So, okay, if I write out this again, this means the probability of being in some class CK given all of our evidence. Well, we're going to take the K that maximizes this expression on the right. That's what arg max means. So if K is in zero, oops, one through K, so this is how many categories there are. We're going to go through each K and we're going to solve this expression over here and find the K that makes that the largest. Okay. And remember that instead of writing this, we have now a formula. Thanks to Bayes rule. For helping us approximate that, right? And something that maybe we can, we maybe we have like the evidence for that. We have the answers for that based on our training set. So this principle of going through each of these and finding whatever class, whatever category maximizes this expression on the right. This is something known as MAP for short or maximum a posteriori. Pick the hypothesis. So pick the K that is the most probable so that we minimize the probability of misclassification. All right. So that is MAP. That is naive Bayes. Back to the notebook. So just like how I imported K nearest K neighbors classifier up here for naive Bayes, I can go to SK learn that naive Bayes and I can import Gaussian naive Bayes. All right. And here I'm going to say my naive Bayes model is equal. This is very similar to what we had above. And I'm just going to say with this model, we are going to fit X train and Y train. All right. Just like above. So this I might actually have to so I'm going to set that and exactly just like above. So I'm going to set that and exactly just like above. I'm going to make my prediction. So here I'm going to instead use my naive Bayes model. And of course I'm going to run the classification report again. So I'm actually just going to put these in the same cell. But here we have the white the new y prediction and then why test is still our original test data set. So if I run this, you'll see that. Okay. What's going on here? We get worse scores, right? Our precision for all of them, they look slightly worse and our, you know, for our precision, our recall our F1 score, they look slightly worse for all the different categories and our total accuracy. I mean, it's still 72%, which is not too shabby. But it's still 72%. Okay. Which, you know, is not not that great. Okay. So let's move on to logistic regression here. I've drawn a plot. I have why. So this is my label on one axis and then this is maybe one of my features. So let's just say I only have one feature in this case, text zero, right? Well, we see that, you know, I have a few of one class type down here and we know it's one class type because it's zero. And then we have our other class type one up here. Okay. So many of you guys are familiar with regression. So let's start there. If I were to draw a regression."
+}

@@ -1,0 +1,845 @@
+{
+  "chunks": [
+    {
+      "number": "output017",
+      "start": 0.0,
+      "end": 4.32,
+      "text": " I want to do this one D was to show you, you know, if we plotted this,"
+    },
+    {
+      "number": "output017",
+      "start": 4.32,
+      "end": 5.32,
+      "text": " this is what it would look like."
+    },
+    {
+      "number": "output017",
+      "start": 5.32,
+      "end": 11.16,
+      "text": " So if I create a scatter plot and let's take the training."
+    },
+    {
+      "number": "output017",
+      "start": 18.080000000000002,
+      "end": 21.36,
+      "text": " So this is our data and then let's make it blue."
+    },
+    {
+      "number": "output017",
+      "start": 22.92,
+      "end": 28.8,
+      "text": " And then if I also plotted, so something that I can do is say, you know,"
+    },
+    {
+      "number": "output017",
+      "start": 28.8,
+      "end": 35.84,
+      "text": " the X range I'm going to plot it is when space and this goes from negative 20 to 40,"
+    },
+    {
+      "number": "output017",
+      "start": 35.84,
+      "end": 36.96,
+      "text": " this piece of data."
+    },
+    {
+      "number": "output017",
+      "start": 37.36,
+      "end": 40.6,
+      "text": " So I'm going to say, let's take 100 things from there."
+    },
+    {
+      "number": "output017",
+      "start": 41.88,
+      "end": 49.120000000000005,
+      "text": " So I'm going to plot X and I'm going to take this temper, this like"
+    },
+    {
+      "number": "output017",
+      "start": 49.120000000000005,
+      "end": 53.44,
+      "text": " regressor and predict X with that."
+    },
+    {
+      "number": "output017",
+      "start": 53.88,
+      "end": 54.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 54.2,
+      "end": 56.96,
+      "text": " And this label, I'm going to label that."
+    },
+    {
+      "number": "output017",
+      "start": 57.24,
+      "end": 63.96,
+      "text": " Um, the fit and this color, let's make this red."
+    },
+    {
+      "number": "output017",
+      "start": 65.28,
+      "end": 72.68,
+      "text": " And let's actually set the line with so I can, I can change how thick that value is."
+    },
+    {
+      "number": "output017",
+      "start": 73.96000000000001,
+      "end": 74.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 75.76,
+      "end": 83.24000000000001,
+      "text": " Now at the very end, let's create a legend and let's, all right."
+    },
+    {
+      "number": "output017",
+      "start": 83.24000000000001,
+      "end": 85.2,
+      "text": " Let's also create, you know, title."
+    },
+    {
+      "number": "output017",
+      "start": 86.2,
+      "end": 90.32000000000001,
+      "text": " All these things that matter in some sense."
+    },
+    {
+      "number": "output017",
+      "start": 90.64,
+      "end": 98.16,
+      "text": " So here, let's just say, um, this would be the bikes versus the temperature, right?"
+    },
+    {
+      "number": "output017",
+      "start": 98.52000000000001,
+      "end": 106.32000000000001,
+      "text": " And the Y label would be number of bikes and the X label would be the temperature."
+    },
+    {
+      "number": "output017",
+      "start": 107.76,
+      "end": 110.68,
+      "text": " So I actually think that this might cause an error."
+    },
+    {
+      "number": "output017",
+      "start": 110.68,
+      "end": 111.0,
+      "text": " Yeah."
+    },
+    {
+      "number": "output017",
+      "start": 112.2,
+      "end": 114.24000000000001,
+      "text": " So it's expecting a 2d array."
+    },
+    {
+      "number": "output017",
+      "start": 114.28,
+      "end": 118.44,
+      "text": " So we actually have to reshape this."
+    },
+    {
+      "number": "output017",
+      "start": 119.16,
+      "end": 119.56,
+      "text": " Let's."
+    },
+    {
+      "number": "output017",
+      "start": 123.24,
+      "end": 123.96,
+      "text": " All right."
+    },
+    {
+      "number": "output017",
+      "start": 128.35999999999999,
+      "end": 128.72,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 128.76,
+      "end": 129.32,
+      "text": " There we go."
+    },
+    {
+      "number": "output017",
+      "start": 129.84,
+      "end": 132.35999999999999,
+      "text": " So I just have to make this an array and then reshape it."
+    },
+    {
+      "number": "output017",
+      "start": 132.35999999999999,
+      "end": 133.32,
+      "text": " So it was 2d."
+    },
+    {
+      "number": "output017",
+      "start": 134.04,
+      "end": 138.12,
+      "text": " Now we see that, all right, this increases."
+    },
+    {
+      "number": "output017",
+      "start": 138.12,
+      "end": 141.95999999999998,
+      "text": " But again, remember those assumptions that we had about linear regression like this?"
+    },
+    {
+      "number": "output017",
+      "start": 142.36,
+      "end": 146.04000000000002,
+      "text": " I don't really know if this fits those assumptions."
+    },
+    {
+      "number": "output017",
+      "start": 146.32000000000002,
+      "end": 146.64000000000001,
+      "text": " Right."
+    },
+    {
+      "number": "output017",
+      "start": 146.64000000000001,
+      "end": 150.96,
+      "text": " I just wanted to show you guys though that like, all right, this is what a line of"
+    },
+    {
+      "number": "output017",
+      "start": 150.96,
+      "end": 153.28,
+      "text": " best fit through this data would look like."
+    },
+    {
+      "number": "output017",
+      "start": 155.60000000000002,
+      "end": 156.0,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 157.84,
+      "end": 162.72,
+      "text": " Now we can do multiple linear regression, right?"
+    },
+    {
+      "number": "output017",
+      "start": 165.32,
+      "end": 167.68,
+      "text": " So I'm going to go ahead and do that as well."
+    },
+    {
+      "number": "output017",
+      "start": 168.68,
+      "end": 170.8,
+      "text": " Now, if I take."
+    },
+    {
+      "number": "output017",
+      "start": 172.4,
+      "end": 179.92000000000002,
+      "text": " My data set and instead of the labels, so actually what's my current data set right now?"
+    },
+    {
+      "number": "output017",
+      "start": 186.4,
+      "end": 189.64000000000001,
+      "text": " All right, so let's just use all of these except for the bike count."
+    },
+    {
+      "number": "output017",
+      "start": 190.08,
+      "end": 190.4,
+      "text": " Right."
+    },
+    {
+      "number": "output017",
+      "start": 190.4,
+      "end": 192.96,
+      "text": " So I'm going to just say for the X labels."
+    },
+    {
+      "number": "output017",
+      "start": 193.96,
+      "end": 198.68,
+      "text": " Let's just take the data frames columns and just remove the bike count."
+    },
+    {
+      "number": "output017",
+      "start": 199.12,
+      "end": 200.72,
+      "text": " So does that work?"
+    },
+    {
+      "number": "output017",
+      "start": 203.92000000000002,
+      "end": 207.68,
+      "text": " So if this part should be a fixed labels is none."
+    },
+    {
+      "number": "output017",
+      "start": 209.24,
+      "end": 211.0,
+      "text": " And then this should work now."
+    },
+    {
+      "number": "output017",
+      "start": 212.04000000000002,
+      "end": 212.72,
+      "text": " Oops."
+    },
+    {
+      "number": "output017",
+      "start": 212.76000000000002,
+      "end": 213.24,
+      "text": " Sorry."
+    },
+    {
+      "number": "output017",
+      "start": 213.48000000000002,
+      "end": 213.92000000000002,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 213.96,
+      "end": 221.60000000000002,
+      "text": " So I have, oh, but this here because it's not just the temperature anymore, we should"
+    },
+    {
+      "number": "output017",
+      "start": 222.35999999999999,
+      "end": 223.84,
+      "text": " actually do this."
+    },
+    {
+      "number": "output017",
+      "start": 224.48,
+      "end": 225.44,
+      "text": " Let's say all."
+    },
+    {
+      "number": "output017",
+      "start": 226.12,
+      "end": 226.51999999999998,
+      "text": " Right."
+    },
+    {
+      "number": "output017",
+      "start": 226.6,
+      "end": 232.76,
+      "text": " So I'm just going to quickly rerun this piece here so that we have our temperature only"
+    },
+    {
+      "number": "output017",
+      "start": 232.76,
+      "end": 235.07999999999998,
+      "text": " data set and now we have our all data set."
+    },
+    {
+      "number": "output017",
+      "start": 235.95999999999998,
+      "end": 236.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 236.79999999999998,
+      "end": 239.68,
+      "text": " And this regressor, I can do the same thing."
+    },
+    {
+      "number": "output017",
+      "start": 239.68,
+      "end": 245.84,
+      "text": " So I can do the all regressor and I'm going to make this the linear regression."
+    },
+    {
+      "number": "output017",
+      "start": 246.56,
+      "end": 254.72,
+      "text": " And I'm going to fit this to X train all and Y train all."
+    },
+    {
+      "number": "output017",
+      "start": 256.16,
+      "end": 256.64,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 257.04,
+      "end": 257.32,
+      "text": " All right."
+    },
+    {
+      "number": "output017",
+      "start": 257.32,
+      "end": 261.52,
+      "text": " So let's go ahead and also score this regressor and let's see how the R squared"
+    },
+    {
+      "number": "output017",
+      "start": 261.52,
+      "end": 262.32,
+      "text": " performs now."
+    },
+    {
+      "number": "output017",
+      "start": 262.32,
+      "end": 266.48,
+      "text": " So if I test this on the test data set, what happens?"
+    },
+    {
+      "number": "output017",
+      "start": 269.48,
+      "end": 269.76,
+      "text": " All right."
+    },
+    {
+      "number": "output017",
+      "start": 269.76,
+      "end": 271.48,
+      "text": " So our R squared seems to improve."
+    },
+    {
+      "number": "output017",
+      "start": 271.52,
+      "end": 275.56,
+      "text": " It went from 0.4 to 0.5 to, which is a good sign."
+    },
+    {
+      "number": "output017",
+      "start": 276.84,
+      "end": 277.23999999999995,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 278.23999999999995,
+      "end": 284.88,
+      "text": " And I can't necessarily plot, you know, every single dimension, but this is just to say,"
+    },
+    {
+      "number": "output017",
+      "start": 284.88,
+      "end": 286.59999999999997,
+      "text": " okay, this has improved."
+    },
+    {
+      "number": "output017",
+      "start": 286.84,
+      "end": 287.23999999999995,
+      "text": " Right."
+    },
+    {
+      "number": "output017",
+      "start": 288.03999999999996,
+      "end": 288.28,
+      "text": " All right."
+    },
+    {
+      "number": "output017",
+      "start": 288.28,
+      "end": 293.35999999999996,
+      "text": " So one cool thing that you can do with TensorFlow is you can actually do regression, but with"
+    },
+    {
+      "number": "output017",
+      "start": 293.35999999999996,
+      "end": 293.91999999999996,
+      "text": " the neural net."
+    },
+    {
+      "number": "output017",
+      "start": 294.68,
+      "end": 308.32,
+      "text": " So here I'm going to, we already have our training data for just the temperature and just, you"
+    },
+    {
+      "number": "output017",
+      "start": 308.32,
+      "end": 309.64000000000004,
+      "text": " know, for all the different columns."
+    },
+    {
+      "number": "output017",
+      "start": 309.64000000000004,
+      "end": 312.44,
+      "text": " So I'm not going to bother with splitting up the data again."
+    },
+    {
+      "number": "output017",
+      "start": 313.32,
+      "end": 315.16,
+      "text": " I'm just going to go ahead and start building the model."
+    },
+    {
+      "number": "output017",
+      "start": 316.08000000000004,
+      "end": 323.32,
+      "text": " So in this linear regression model, typically, you know, it does help if we normalize it."
+    },
+    {
+      "number": "output017",
+      "start": 323.64,
+      "end": 326.56,
+      "text": " So that's very easy to do with TensorFlow."
+    },
+    {
+      "number": "output017",
+      "start": 326.68,
+      "end": 329.4,
+      "text": " I can just create some normalizer layer."
+    },
+    {
+      "number": "output017",
+      "start": 330.08,
+      "end": 338.32,
+      "text": " So I'm going to do TensorFlow, Keras layers and get the normalization layer and the input"
+    },
+    {
+      "number": "output017",
+      "start": 338.32,
+      "end": 344.48,
+      "text": " shape for that will just be one, because let's just do it again on just the temperature"
+    },
+    {
+      "number": "output017",
+      "start": 345.03999999999996,
+      "end": 346.28,
+      "text": " and the axis."
+    },
+    {
+      "number": "output017",
+      "start": 346.32,
+      "end": 348.03999999999996,
+      "text": " I will make none."
+    },
+    {
+      "number": "output017",
+      "start": 349.04,
+      "end": 353.92,
+      "text": " Now for this temp normalizer, and I should have had an equal sign there."
+    },
+    {
+      "number": "output017",
+      "start": 355.04,
+      "end": 364.48,
+      "text": " I'm going to adapt this to X train temp and reshape this to just a single vector."
+    },
+    {
+      "number": "output017",
+      "start": 365.96000000000004,
+      "end": 367.0,
+      "text": " So that should work."
+    },
+    {
+      "number": "output017",
+      "start": 367.04,
+      "end": 367.48,
+      "text": " Great."
+    },
+    {
+      "number": "output017",
+      "start": 367.84000000000003,
+      "end": 375.36,
+      "text": " Now with this model, so temp neural net model, what I can do is I can do, you know,"
+    },
+    {
+      "number": "output017",
+      "start": 376.04,
+      "end": 378.52000000000004,
+      "text": " dot Keras, that's sequential."
+    },
+    {
+      "number": "output017",
+      "start": 379.84000000000003,
+      "end": 383.0,
+      "text": " And I'm going to pass in this normalizer layer."
+    },
+    {
+      "number": "output017",
+      "start": 383.52000000000004,
+      "end": 388.72,
+      "text": " And then I'm going to say, Hey, just give me one single dense layer with one single unit."
+    },
+    {
+      "number": "output017",
+      "start": 388.76,
+      "end": 395.8,
+      "text": " And what that's doing is saying, All right, well, one single node just means that it's linear."
+    },
+    {
+      "number": "output017",
+      "start": 395.92,
+      "end": 400.36,
+      "text": " And if you don't add any sort of activation function to it, the output is also linear."
+    },
+    {
+      "number": "output017",
+      "start": 400.92,
+      "end": 406.24,
+      "text": " So here I'm going to have TensorFlow Keras layers dot dense."
+    },
+    {
+      "number": "output017",
+      "start": 406.8,
+      "end": 409.24,
+      "text": " And I'm just going to have one unit."
+    },
+    {
+      "number": "output017",
+      "start": 410.24,
+      "end": 411.92,
+      "text": " And that's going to be my model."
+    },
+    {
+      "number": "output017",
+      "start": 412.68,
+      "end": 413.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output017",
+      "start": 414.44,
+      "end": 421.64,
+      "text": " So with this model, let's compile."
+    },
+    {
+      "number": "output017",
+      "start": 422.92,
+      "end": 427.04,
+      "text": " And for our optimizer, let's use."
+    },
+    {
+      "number": "output017",
+      "start": 428.8,
+      "end": 429.84000000000003,
+      "text": " Let's use Adam again."
+    },
+    {
+      "number": "output017",
+      "start": 431.36,
+      "end": 433.56,
+      "text": " answers dot Adam."
+    },
+    {
+      "number": "output017",
+      "start": 433.8,
+      "end": 435.64,
+      "text": " And we have to pass in the learning rate."
+    },
+    {
+      "number": "output017",
+      "start": 436.84000000000003,
+      "end": 441.2,
+      "text": " So learning rate and our learning rate, let's do 0.01."
+    },
+    {
+      "number": "output017",
+      "start": 442.40000000000003,
+      "end": 448.08000000000004,
+      "text": " And now the loss we actually, let's get this one 0.1."
+    },
+    {
+      "number": "output017",
+      "start": 448.52000000000004,
+      "end": 451.56,
+      "text": " And the loss I'm going to do mean squared error."
+    },
+    {
+      "number": "output017",
+      "start": 452.6,
+      "end": 454.96000000000004,
+      "text": " Okay, so we run that we've compiled it."
+    },
+    {
+      "number": "output017",
+      "start": 455.0,
+      "end": 455.8,
+      "text": " Okay, great."
+    },
+    {
+      "number": "output017",
+      "start": 456.8,
+      "end": 460.04,
+      "text": " And just like before, we can call history."
+    },
+    {
+      "number": "output017",
+      "start": 460.6,
+      "end": 462.56,
+      "text": " And I'm going to fit this model."
+    },
+    {
+      "number": "output017",
+      "start": 462.6,
+      "end": 467.0,
+      "text": " So here, if I call fit, I can just fit it."
+    },
+    {
+      "number": "output017",
+      "start": 467.04,
+      "end": 473.08000000000004,
+      "text": " And I'm going to take the X train with the temperature, but reshape it."
+    },
+    {
+      "number": "output017",
+      "start": 474.92,
+      "end": 477.04,
+      "text": " Y train for the temperature."
+    },
+    {
+      "number": "output017",
+      "start": 477.68,
+      "end": 482.96000000000004,
+      "text": " And I'm going to set verbose equal to zero so that it doesn't, you know, display stuff."
+    },
+    {
+      "number": "output017",
+      "start": 483.52,
+      "end": 487.12,
+      "text": " I'm actually going to set epochs equal to, let's do 1000."
+    },
+    {
+      "number": "output017",
+      "start": 489.79999999999995,
+      "end": 496.12,
+      "text": " And the validation data should be, let's pass in the validation data set here."
+    },
+    {
+      "number": "output017",
+      "start": 498.68,
+      "end": 499.71999999999997,
+      "text": " As a tuple."
+    },
+    {
+      "number": "output017",
+      "start": 500.4,
+      "end": 501.76,
+      "text": " And I know I spelled that wrong."
+    },
+    {
+      "number": "output017",
+      "start": 503.28,
+      "end": 505.0,
+      "text": " So let's just run this."
+    },
+    {
+      "number": "output017",
+      "start": 507.15999999999997,
+      "end": 511.2,
+      "text": " And up here, I've copied and pasted the plot loss from our previous, but changed"
+    },
+    {
+      "number": "output017",
+      "start": 511.24,
+      "end": 515.88,
+      "text": " the Y label to MSE because now we're talking, we're dealing with mean squared error."
+    },
+    {
+      "number": "output017",
+      "start": 516.56,
+      "end": 520.6,
+      "text": " And I'm going to plot the loss of this history after it's done."
+    },
+    {
+      "number": "output017",
+      "start": 520.92,
+      "end": 523.92,
+      "text": " So let's just wait for this to finish training and then to plot."
+    },
+    {
+      "number": "output017",
+      "start": 529.48,
+      "end": 531.68,
+      "text": " Okay, so this actually looks pretty good."
+    },
+    {
+      "number": "output017",
+      "start": 531.68,
+      "end": 533.96,
+      "text": " We see that the values are converging."
+    },
+    {
+      "number": "output017",
+      "start": 534.72,
+      "end": 540.6800000000001,
+      "text": " So now what I can do is I'm going to go back up and take this plot."
+    },
+    {
+      "number": "output017",
+      "start": 542.9200000000001,
+      "end": 545.32,
+      "text": " And we are going to just run that plot again."
+    },
+    {
+      "number": "output017",
+      "start": 545.32,
+      "end": 553.8000000000001,
+      "text": " So here instead of this temperature regressor, I'm going to use the neural net"
+    },
+    {
+      "number": "output017",
+      "start": 553.84,
+      "end": 557.5600000000001,
+      "text": " regressor, this neural net model."
+    },
+    {
+      "number": "output017",
+      "start": 558.4,
+      "end": 563.88,
+      "text": " And if I run that, I can see that, you know, this also gives me a linear regressor."
+    },
+    {
+      "number": "output017",
+      "start": 564.88,
+      "end": 570.28,
+      "text": " You'll notice that this, this fit is not entirely the same as the one up here."
+    },
+    {
+      "number": "output017",
+      "start": 570.56,
+      "end": 576.52,
+      "text": " And that's due to the training process of, you know, of this neural net."
+    },
+    {
+      "number": "output017",
+      "start": 576.76,
+      "end": 580.92,
+      "text": " So just two different ways to try and try to find the best linear regressor."
+    },
+    {
+      "number": "output017",
+      "start": 581.64,
+      "end": 586.1199999999999,
+      "text": " Okay, but here we're using back propagation to train a neural net node."
+    },
+    {
+      "number": "output017",
+      "start": 586.12,
+      "end": 589.24,
+      "text": " Whereas in the other one, they probably are not doing that."
+    },
+    {
+      "number": "output017",
+      "start": 589.28,
+      "end": 594.04,
+      "text": " Okay, they're probably just trying to actually compute the line of S fit."
+    },
+    {
+      "number": "output017",
+      "start": 594.4,
+      "end": 598.6,
+      "text": " So, okay, given this, well,"
+    }
+  ],
+  "full_text": " I want to do this one D was to show you, you know, if we plotted this, this is what it would look like. So if I create a scatter plot and let's take the training. So this is our data and then let's make it blue. And then if I also plotted, so something that I can do is say, you know, the X range I'm going to plot it is when space and this goes from negative 20 to 40, this piece of data. So I'm going to say, let's take 100 things from there. So I'm going to plot X and I'm going to take this temper, this like regressor and predict X with that. Okay. And this label, I'm going to label that. Um, the fit and this color, let's make this red. And let's actually set the line with so I can, I can change how thick that value is. Okay. Now at the very end, let's create a legend and let's, all right. Let's also create, you know, title. All these things that matter in some sense. So here, let's just say, um, this would be the bikes versus the temperature, right? And the Y label would be number of bikes and the X label would be the temperature. So I actually think that this might cause an error. Yeah. So it's expecting a 2d array. So we actually have to reshape this. Let's. All right. Okay. There we go. So I just have to make this an array and then reshape it. So it was 2d. Now we see that, all right, this increases. But again, remember those assumptions that we had about linear regression like this? I don't really know if this fits those assumptions. Right. I just wanted to show you guys though that like, all right, this is what a line of best fit through this data would look like. Okay. Now we can do multiple linear regression, right? So I'm going to go ahead and do that as well. Now, if I take. My data set and instead of the labels, so actually what's my current data set right now? All right, so let's just use all of these except for the bike count. Right. So I'm going to just say for the X labels. Let's just take the data frames columns and just remove the bike count. So does that work? So if this part should be a fixed labels is none. And then this should work now. Oops. Sorry. Okay. So I have, oh, but this here because it's not just the temperature anymore, we should actually do this. Let's say all. Right. So I'm just going to quickly rerun this piece here so that we have our temperature only data set and now we have our all data set. Okay. And this regressor, I can do the same thing. So I can do the all regressor and I'm going to make this the linear regression. And I'm going to fit this to X train all and Y train all. Okay. All right. So let's go ahead and also score this regressor and let's see how the R squared performs now. So if I test this on the test data set, what happens? All right. So our R squared seems to improve. It went from 0.4 to 0.5 to, which is a good sign. Okay. And I can't necessarily plot, you know, every single dimension, but this is just to say, okay, this has improved. Right. All right. So one cool thing that you can do with TensorFlow is you can actually do regression, but with the neural net. So here I'm going to, we already have our training data for just the temperature and just, you know, for all the different columns. So I'm not going to bother with splitting up the data again. I'm just going to go ahead and start building the model. So in this linear regression model, typically, you know, it does help if we normalize it. So that's very easy to do with TensorFlow. I can just create some normalizer layer. So I'm going to do TensorFlow, Keras layers and get the normalization layer and the input shape for that will just be one, because let's just do it again on just the temperature and the axis. I will make none. Now for this temp normalizer, and I should have had an equal sign there. I'm going to adapt this to X train temp and reshape this to just a single vector. So that should work. Great. Now with this model, so temp neural net model, what I can do is I can do, you know, dot Keras, that's sequential. And I'm going to pass in this normalizer layer. And then I'm going to say, Hey, just give me one single dense layer with one single unit. And what that's doing is saying, All right, well, one single node just means that it's linear. And if you don't add any sort of activation function to it, the output is also linear. So here I'm going to have TensorFlow Keras layers dot dense. And I'm just going to have one unit. And that's going to be my model. Okay. So with this model, let's compile. And for our optimizer, let's use. Let's use Adam again. answers dot Adam. And we have to pass in the learning rate. So learning rate and our learning rate, let's do 0.01. And now the loss we actually, let's get this one 0.1. And the loss I'm going to do mean squared error. Okay, so we run that we've compiled it. Okay, great. And just like before, we can call history. And I'm going to fit this model. So here, if I call fit, I can just fit it. And I'm going to take the X train with the temperature, but reshape it. Y train for the temperature. And I'm going to set verbose equal to zero so that it doesn't, you know, display stuff. I'm actually going to set epochs equal to, let's do 1000. And the validation data should be, let's pass in the validation data set here. As a tuple. And I know I spelled that wrong. So let's just run this. And up here, I've copied and pasted the plot loss from our previous, but changed the Y label to MSE because now we're talking, we're dealing with mean squared error. And I'm going to plot the loss of this history after it's done. So let's just wait for this to finish training and then to plot. Okay, so this actually looks pretty good. We see that the values are converging. So now what I can do is I'm going to go back up and take this plot. And we are going to just run that plot again. So here instead of this temperature regressor, I'm going to use the neural net regressor, this neural net model. And if I run that, I can see that, you know, this also gives me a linear regressor. You'll notice that this, this fit is not entirely the same as the one up here. And that's due to the training process of, you know, of this neural net. So just two different ways to try and try to find the best linear regressor. Okay, but here we're using back propagation to train a neural net node. Whereas in the other one, they probably are not doing that. Okay, they're probably just trying to actually compute the line of S fit. So, okay, given this, well,"
+}

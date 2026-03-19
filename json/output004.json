@@ -1,0 +1,431 @@
+{
+  "chunks": [
+    {
+      "number": "output004",
+      "start": 0.0,
+      "end": 9.0,
+      "text": " easier because we're making the computer do the hard work. So if I stack that, I'm going to then return the data x and y."
+    },
+    {
+      "number": "output004",
+      "start": 10.84,
+      "end": 22.400000000000002,
+      "text": " Okay. So one more thing is that if we go into our training data set. Okay, again, this is our training data set. And we get the length of the training data set."
+    },
+    {
+      "number": "output004",
+      "start": 23.4,
+      "end": 48.4,
+      "text": " But where the training data sets class is one. So remember that this is the gammas. And then if we print that, and we do the same thing, but zero, we'll see that, you know, there's around 7000 of the gammas, but only around 4000 of the hadrons."
+    },
+    {
+      "number": "output004",
+      "start": 49.4,
+      "end": 68.4,
+      "text": " So that might actually become an issue. And instead, what we want to do is we want to oversample our our training data set. So that means that we want to increase the number of these values so that these kind of match better."
+    },
+    {
+      "number": "output004",
+      "start": 69.4,
+      "end": 80.4,
+      "text": " And surprise, surprise, there is something that we can import that will help us do that. It's so I'm going to go do it from in the learn dot oversampling."
+    },
+    {
+      "number": "output004",
+      "start": 82.4,
+      "end": 96.4,
+      "text": " And I'm going to import this random oversampler, run that cell and come back down here. So I will actually add in this parameter called oversample and set that to false."
+    },
+    {
+      "number": "output004",
+      "start": 97.4,
+      "end": 116.4,
+      "text": " For default. And if I do want to oversample, then what I'm going to do and by oversample. So if I do want to oversample, then I'm going to create this ROS and set it equal to this random oversampler."
+    },
+    {
+      "number": "output004",
+      "start": 117.4,
+      "end": 138.4,
+      "text": " And then for X and Y, I'm just going to say, okay, just fit and resample X and Y. And what that's doing is saying, okay, take more of the less class. So take take the less class and keep sampling from there to increase the size of our data set of that smaller class so that they now match."
+    },
+    {
+      "number": "output004",
+      "start": 139.4,
+      "end": 156.4,
+      "text": " So if I do this and I scale data set and I pass in the training data set where oversample is true. So this let's say this is train and then X train, why train?"
+    },
+    {
+      "number": "output004",
+      "start": 160.4,
+      "end": 162.4,
+      "text": " Oops, what's going on?"
+    },
+    {
+      "number": "output004",
+      "start": 163.4,
+      "end": 165.4,
+      "text": " These should be columns."
+    },
+    {
+      "number": "output004",
+      "start": 167.4,
+      "end": 172.4,
+      "text": " So basically what I'm doing now is I'm just saying, okay, what is the length of why train?"
+    },
+    {
+      "number": "output004",
+      "start": 173.4,
+      "end": 181.4,
+      "text": " Okay, now it's 14,800, whatever. And now let's take a look at how many of these are type one."
+    },
+    {
+      "number": "output004",
+      "start": 182.4,
+      "end": 200.4,
+      "text": " So actually we can just sum that up. And then we'll also see that if we instead switch the label and ask how many of them are the other type, it's the same value. So now these have been evenly, you know, rebalanced."
+    },
+    {
+      "number": "output004",
+      "start": 201.4,
+      "end": 209.4,
+      "text": " Okay, well, okay. So here I'm just going to make this the validation data set."
+    },
+    {
+      "number": "output004",
+      "start": 211.4,
+      "end": 221.4,
+      "text": " And then the next one, I'm going to make this the test data set. All right, and we're actually going to switch oversample here to false."
+    },
+    {
+      "number": "output004",
+      "start": 222.4,
+      "end": 234.4,
+      "text": " Now the reason why I'm switching that to false is because my validation and my test sets are for the purpose of, you know, if I have data that I haven't seen yet, how does my sample perform on those?"
+    },
+    {
+      "number": "output004",
+      "start": 235.4,
+      "end": 248.4,
+      "text": " And I don't want to over sample for that right now. Like I don't care about balancing those. I'm, I want to know if I have a random set of data that's unlabeled, can I trust my model?"
+    },
+    {
+      "number": "output004",
+      "start": 249.4,
+      "end": 257.4,
+      "text": " Right. So that's why I'm not oversampling. I run that. And again, what is going on?"
+    },
+    {
+      "number": "output004",
+      "start": 257.4,
+      "end": 266.4,
+      "text": " Oh, it's because we already have this train. So I have to go come up here and split that data frame again. And now let's run these. Okay."
+    },
+    {
+      "number": "output004",
+      "start": 268.4,
+      "end": 277.4,
+      "text": " So now we have our data properly formatted. And we're going to move on to different models now. And I'm going to tell you guys a little bit about each of these models."
+    },
+    {
+      "number": "output004",
+      "start": 278.4,
+      "end": 280.4,
+      "text": " And then I'm going to show you how we can do that in our code."
+    },
+    {
+      "number": "output004",
+      "start": 281.4,
+      "end": 296.4,
+      "text": " So the first model that we're going to learn about is KNN or K nearest neighbors. Okay. So here I've already drawn a plot on the y axis. I have the number of kids that a family might have."
+    },
+    {
+      "number": "output004",
+      "start": 297.4,
+      "end": 302.4,
+      "text": " And then on the x axis, I have their income in terms of thousands per year."
+    },
+    {
+      "number": "output004",
+      "start": 303.4,
+      "end": 311.4,
+      "text": " So, you know, if, uh, if someone's making 40,000 a year, that's where this would be. And if somebody making 320, that's where that would be."
+    },
+    {
+      "number": "output004",
+      "start": 312.4,
+      "end": 318.4,
+      "text": " Somebody has zero kids. It'd be somewhere along this axis. Somebody has five. It'd be somewhere over here. Okay."
+    },
+    {
+      "number": "output004",
+      "start": 319.4,
+      "end": 326.4,
+      "text": " And now I have these plus signs and these minus signs on here."
+    },
+    {
+      "number": "output004",
+      "start": 327.4,
+      "end": 336.4,
+      "text": " So what I'm going to represent here is the plus sign means that they own a car."
+    },
+    {
+      "number": "output004",
+      "start": 339.4,
+      "end": 344.4,
+      "text": " And the minus sign is going to represent no car. Okay."
+    },
+    {
+      "number": "output004",
+      "start": 344.4,
+      "end": 356.4,
+      "text": " So your initial thought should be, okay, I think this is binary classification because all of our points, all of our samples have labels."
+    },
+    {
+      "number": "output004",
+      "start": 357.4,
+      "end": 361.4,
+      "text": " So this is a sample with the plus label."
+    },
+    {
+      "number": "output004",
+      "start": 363.4,
+      "end": 370.4,
+      "text": " And this here is another sample with the minus label."
+    },
+    {
+      "number": "output004",
+      "start": 370.4,
+      "end": 373.4,
+      "text": " This is an abbreviation for with that I'll use."
+    },
+    {
+      "number": "output004",
+      "start": 375.4,
+      "end": 384.4,
+      "text": " All right. So we have this entire data set and maybe around half the people own a car and maybe around half the people don't own a car."
+    },
+    {
+      "number": "output004",
+      "start": 385.4,
+      "end": 392.4,
+      "text": " Okay. Well, what if I had some new point? Let me use, choose a different color. I'll use this nice green."
+    },
+    {
+      "number": "output004",
+      "start": 393.4,
+      "end": 400.4,
+      "text": " Well, what if I have a new point over here? So let's say that somebody makes 40,000 a year and has two kids."
+    },
+    {
+      "number": "output004",
+      "start": 401.4,
+      "end": 403.4,
+      "text": " What do we think that would be?"
+    },
+    {
+      "number": "output004",
+      "start": 407.4,
+      "end": 414.4,
+      "text": " Well, just logically looking at this plot, you might think, okay, it seems like they wouldn't have a car, right?"
+    },
+    {
+      "number": "output004",
+      "start": 415.4,
+      "end": 417.4,
+      "text": " Because that kind of matches the pattern of everybody else around them."
+    },
+    {
+      "number": "output004",
+      "start": 418.4,
+      "end": 425.4,
+      "text": " So that's a whole concept of this nearest neighbors is you look at, okay, what's around you?"
+    },
+    {
+      "number": "output004",
+      "start": 426.4,
+      "end": 430.4,
+      "text": " And then you're basically like, okay, I'm going to take the label of the majority that's around me."
+    },
+    {
+      "number": "output004",
+      "start": 432.4,
+      "end": 435.4,
+      "text": " So the first thing that we have to do is we have to define a distance function."
+    },
+    {
+      "number": "output004",
+      "start": 436.4,
+      "end": 444.4,
+      "text": " And a lot of times in, you know, 2d plots like this, our distance function is something known as Euclidean distance."
+    },
+    {
+      "number": "output004",
+      "start": 448.4,
+      "end": 457.4,
+      "text": " And Euclidean distance is basically just the straight line distance like this."
+    },
+    {
+      "number": "output004",
+      "start": 460.4,
+      "end": 461.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output004",
+      "start": 464.4,
+      "end": 466.4,
+      "text": " So this would be the Euclidean distance."
+    },
+    {
+      "number": "output004",
+      "start": 467.4,
+      "end": 475.4,
+      "text": " It seems like there's this point, there's this point, there's that point, etc."
+    },
+    {
+      "number": "output004",
+      "start": 475.4,
+      "end": 481.4,
+      "text": " So the length of this line, this green line that I just drew, that is what's known as Euclidean distance."
+    },
+    {
+      "number": "output004",
+      "start": 482.4,
+      "end": 490.4,
+      "text": " If we want to get technical with that, this exact formula is the distance here, let me zoom in."
+    },
+    {
+      "number": "output004",
+      "start": 491.4,
+      "end": 504.4,
+      "text": " The distance is equal to the square root of 1.x minus the other points, x squared plus extend that square root."
+    },
+    {
+      "number": "output004",
+      "start": 505.4,
+      "end": 506.4,
+      "text": " Same thing for y."
+    },
+    {
+      "number": "output004",
+      "start": 506.4,
+      "end": 510.4,
+      "text": " So y1 of 1 minus y2 of the other squared."
+    },
+    {
+      "number": "output004",
+      "start": 511.4,
+      "end": 512.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output004",
+      "start": 512.4,
+      "end": 522.4,
+      "text": " So we're basically trying to find the length, the distances, the difference between x and y, and then square each of those, sum it up and take the square root."
+    },
+    {
+      "number": "output004",
+      "start": 523.4,
+      "end": 524.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output004",
+      "start": 524.4,
+      "end": 527.4,
+      "text": " So I'm going to erase this so it doesn't clutter my drawing."
+    },
+    {
+      "number": "output004",
+      "start": 530.4,
+      "end": 533.4,
+      "text": " But anyways, now going back to this plot."
+    },
+    {
+      "number": "output004",
+      "start": 533.4,
+      "end": 540.4,
+      "text": " So here in the nearest neighbor algorithm, we see that there is a K, right?"
+    },
+    {
+      "number": "output004",
+      "start": 541.4,
+      "end": 547.4,
+      "text": " And this K is basically telling us, okay, how many neighbors do we use in order to judge what the label is?"
+    },
+    {
+      "number": "output004",
+      "start": 548.4,
+      "end": 555.4,
+      "text": " So usually we use a K of maybe, you know, three or five, depends on how big our data set is."
+    },
+    {
+      "number": "output004",
+      "start": 556.4,
+      "end": 560.4,
+      "text": " But here I would say maybe a logical number would be three or five."
+    },
+    {
+      "number": "output004",
+      "start": 560.4,
+      "end": 565.4,
+      "text": " So let's say that we take K to be equal to three."
+    },
+    {
+      "number": "output004",
+      "start": 566.4,
+      "end": 567.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output004",
+      "start": 567.4,
+      "end": 574.4,
+      "text": " Well, of this data point that I drew over here, let me use green to highlight this."
+    },
+    {
+      "number": "output004",
+      "start": 574.4,
+      "end": 575.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output004",
+      "start": 575.4,
+      "end": 581.4,
+      "text": " So of this data point that I drew over here, it looks like the three closest points are definitely this one, this one."
+    },
+    {
+      "number": "output004",
+      "start": 582.4,
+      "end": 585.4,
+      "text": " And then this one has a length of four."
+    },
+    {
+      "number": "output004",
+      "start": 586.4,
+      "end": 590.4,
+      "text": " And this one seems like it'd be a little bit further than four."
+    },
+    {
+      "number": "output004",
+      "start": 591.4,
+      "end": 595.4,
+      "text": " So actually this would be our, these would be our three points."
+    },
+    {
+      "number": "output004",
+      "start": 596.4,
+      "end": 598.4,
+      "text": " Well, all those points are blue."
+    },
+    {
+      "number": "output004",
+      "start": 599.4,
+      "end": 600.4,
+      "text": " So chance."
+    }
+  ],
+  "full_text": " easier because we're making the computer do the hard work. So if I stack that, I'm going to then return the data x and y. Okay. So one more thing is that if we go into our training data set. Okay, again, this is our training data set. And we get the length of the training data set. But where the training data sets class is one. So remember that this is the gammas. And then if we print that, and we do the same thing, but zero, we'll see that, you know, there's around 7000 of the gammas, but only around 4000 of the hadrons. So that might actually become an issue. And instead, what we want to do is we want to oversample our our training data set. So that means that we want to increase the number of these values so that these kind of match better. And surprise, surprise, there is something that we can import that will help us do that. It's so I'm going to go do it from in the learn dot oversampling. And I'm going to import this random oversampler, run that cell and come back down here. So I will actually add in this parameter called oversample and set that to false. For default. And if I do want to oversample, then what I'm going to do and by oversample. So if I do want to oversample, then I'm going to create this ROS and set it equal to this random oversampler. And then for X and Y, I'm just going to say, okay, just fit and resample X and Y. And what that's doing is saying, okay, take more of the less class. So take take the less class and keep sampling from there to increase the size of our data set of that smaller class so that they now match. So if I do this and I scale data set and I pass in the training data set where oversample is true. So this let's say this is train and then X train, why train? Oops, what's going on? These should be columns. So basically what I'm doing now is I'm just saying, okay, what is the length of why train? Okay, now it's 14,800, whatever. And now let's take a look at how many of these are type one. So actually we can just sum that up. And then we'll also see that if we instead switch the label and ask how many of them are the other type, it's the same value. So now these have been evenly, you know, rebalanced. Okay, well, okay. So here I'm just going to make this the validation data set. And then the next one, I'm going to make this the test data set. All right, and we're actually going to switch oversample here to false. Now the reason why I'm switching that to false is because my validation and my test sets are for the purpose of, you know, if I have data that I haven't seen yet, how does my sample perform on those? And I don't want to over sample for that right now. Like I don't care about balancing those. I'm, I want to know if I have a random set of data that's unlabeled, can I trust my model? Right. So that's why I'm not oversampling. I run that. And again, what is going on? Oh, it's because we already have this train. So I have to go come up here and split that data frame again. And now let's run these. Okay. So now we have our data properly formatted. And we're going to move on to different models now. And I'm going to tell you guys a little bit about each of these models. And then I'm going to show you how we can do that in our code. So the first model that we're going to learn about is KNN or K nearest neighbors. Okay. So here I've already drawn a plot on the y axis. I have the number of kids that a family might have. And then on the x axis, I have their income in terms of thousands per year. So, you know, if, uh, if someone's making 40,000 a year, that's where this would be. And if somebody making 320, that's where that would be. Somebody has zero kids. It'd be somewhere along this axis. Somebody has five. It'd be somewhere over here. Okay. And now I have these plus signs and these minus signs on here. So what I'm going to represent here is the plus sign means that they own a car. And the minus sign is going to represent no car. Okay. So your initial thought should be, okay, I think this is binary classification because all of our points, all of our samples have labels. So this is a sample with the plus label. And this here is another sample with the minus label. This is an abbreviation for with that I'll use. All right. So we have this entire data set and maybe around half the people own a car and maybe around half the people don't own a car. Okay. Well, what if I had some new point? Let me use, choose a different color. I'll use this nice green. Well, what if I have a new point over here? So let's say that somebody makes 40,000 a year and has two kids. What do we think that would be? Well, just logically looking at this plot, you might think, okay, it seems like they wouldn't have a car, right? Because that kind of matches the pattern of everybody else around them. So that's a whole concept of this nearest neighbors is you look at, okay, what's around you? And then you're basically like, okay, I'm going to take the label of the majority that's around me. So the first thing that we have to do is we have to define a distance function. And a lot of times in, you know, 2d plots like this, our distance function is something known as Euclidean distance. And Euclidean distance is basically just the straight line distance like this. Okay. So this would be the Euclidean distance. It seems like there's this point, there's this point, there's that point, etc. So the length of this line, this green line that I just drew, that is what's known as Euclidean distance. If we want to get technical with that, this exact formula is the distance here, let me zoom in. The distance is equal to the square root of 1.x minus the other points, x squared plus extend that square root. Same thing for y. So y1 of 1 minus y2 of the other squared. Okay. So we're basically trying to find the length, the distances, the difference between x and y, and then square each of those, sum it up and take the square root. Okay. So I'm going to erase this so it doesn't clutter my drawing. But anyways, now going back to this plot. So here in the nearest neighbor algorithm, we see that there is a K, right? And this K is basically telling us, okay, how many neighbors do we use in order to judge what the label is? So usually we use a K of maybe, you know, three or five, depends on how big our data set is. But here I would say maybe a logical number would be three or five. So let's say that we take K to be equal to three. Okay. Well, of this data point that I drew over here, let me use green to highlight this. Okay. So of this data point that I drew over here, it looks like the three closest points are definitely this one, this one. And then this one has a length of four. And this one seems like it'd be a little bit further than four. So actually this would be our, these would be our three points. Well, all those points are blue. So chance."
+}

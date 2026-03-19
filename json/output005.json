@@ -1,0 +1,1199 @@
+{
+  "chunks": [
+    {
+      "number": "output005",
+      "start": 0.0,
+      "end": 5.44,
+      "text": " Because R, my prediction for this point is going to be blue."
+    },
+    {
+      "number": "output005",
+      "start": 5.44,
+      "end": 8.6,
+      "text": " It's going to be, probably don't have a car."
+    },
+    {
+      "number": "output005",
+      "start": 8.6,
+      "end": 13.84,
+      "text": " All right, now what if my point is somewhere,"
+    },
+    {
+      "number": "output005",
+      "start": 13.84,
+      "end": 16.88,
+      "text": " what if my point is somewhere over here?"
+    },
+    {
+      "number": "output005",
+      "start": 16.88,
+      "end": 22.48,
+      "text": " Let's say that a couple has four kids"
+    },
+    {
+      "number": "output005",
+      "start": 22.48,
+      "end": 25.8,
+      "text": " and they make 240,000 a year."
+    },
+    {
+      "number": "output005",
+      "start": 25.8,
+      "end": 28.52,
+      "text": " All right, well now my closest points are this one."
+    },
+    {
+      "number": "output005",
+      "start": 30.44,
+      "end": 34.68,
+      "text": " Probably a little bit over that one and then this one."
+    },
+    {
+      "number": "output005",
+      "start": 34.68,
+      "end": 37.52,
+      "text": " Right, okay, still all pluses."
+    },
+    {
+      "number": "output005",
+      "start": 37.52,
+      "end": 42.519999999999996,
+      "text": " Well, this one is more than likely to be a plus."
+    },
+    {
+      "number": "output005",
+      "start": 44.76,
+      "end": 47.08,
+      "text": " All right, now let me get rid of some of these"
+    },
+    {
+      "number": "output005",
+      "start": 47.08,
+      "end": 50.84,
+      "text": " just so that it looks a little bit more clear."
+    },
+    {
+      "number": "output005",
+      "start": 54.96,
+      "end": 58.56,
+      "text": " All right, let's go through one more."
+    },
+    {
+      "number": "output005",
+      "start": 58.64,
+      "end": 63.56,
+      "text": " What about a point that might be right here?"
+    },
+    {
+      "number": "output005",
+      "start": 65.76,
+      "end": 66.8,
+      "text": " Okay, let's see."
+    },
+    {
+      "number": "output005",
+      "start": 66.8,
+      "end": 69.68,
+      "text": " Well, definitely this is the closest."
+    },
+    {
+      "number": "output005",
+      "start": 69.68,
+      "end": 72.16,
+      "text": " Right, this one's also closest."
+    },
+    {
+      "number": "output005",
+      "start": 72.16,
+      "end": 77.16,
+      "text": " And then it's really close between the two of these."
+    },
+    {
+      "number": "output005",
+      "start": 78.68,
+      "end": 80.56,
+      "text": " But if we actually do the mathematics,"
+    },
+    {
+      "number": "output005",
+      "start": 80.56,
+      "end": 83.84,
+      "text": " it seems like if we zoom in,"
+    },
+    {
+      "number": "output005",
+      "start": 83.84,
+      "end": 87.96000000000001,
+      "text": " this one is right here and this one is in between these two."
+    },
+    {
+      "number": "output005",
+      "start": 87.96,
+      "end": 92.0,
+      "text": " So this one here is actually shorter than this one."
+    },
+    {
+      "number": "output005",
+      "start": 93.08,
+      "end": 95.47999999999999,
+      "text": " And that means that that top one"
+    },
+    {
+      "number": "output005",
+      "start": 95.47999999999999,
+      "end": 97.75999999999999,
+      "text": " is the one that we're going to take."
+    },
+    {
+      "number": "output005",
+      "start": 97.75999999999999,
+      "end": 101.72,
+      "text": " Now, what is the majority of the points that are close by?"
+    },
+    {
+      "number": "output005",
+      "start": 101.72,
+      "end": 105.56,
+      "text": " Well, we have one plus here, we have one plus here,"
+    },
+    {
+      "number": "output005",
+      "start": 105.56,
+      "end": 107.44,
+      "text": " and we have one minus here,"
+    },
+    {
+      "number": "output005",
+      "start": 107.44,
+      "end": 111.19999999999999,
+      "text": " which means that the pluses are the majority."
+    },
+    {
+      "number": "output005",
+      "start": 111.19999999999999,
+      "end": 114.88,
+      "text": " And that means that this label"
+    },
+    {
+      "number": "output005",
+      "start": 115.88,
+      "end": 118.67999999999999,
+      "text": " is probably somebody with a car."
+    },
+    {
+      "number": "output005",
+      "start": 119.72,
+      "end": 124.72,
+      "text": " Okay, so this is how K nearest neighbors would work."
+    },
+    {
+      "number": "output005",
+      "start": 126.39999999999999,
+      "end": 128.35999999999999,
+      "text": " It's that simple."
+    },
+    {
+      "number": "output005",
+      "start": 128.35999999999999,
+      "end": 131.84,
+      "text": " And this can be extrapolated to further dimensions,"
+    },
+    {
+      "number": "output005",
+      "start": 131.84,
+      "end": 133.48,
+      "text": " to higher dimensions."
+    },
+    {
+      "number": "output005",
+      "start": 133.48,
+      "end": 136.84,
+      "text": " You know, if you have, here we have two different features."
+    },
+    {
+      "number": "output005",
+      "start": 136.84,
+      "end": 141.07999999999998,
+      "text": " We have the income and then we have the number of kids,"
+    },
+    {
+      "number": "output005",
+      "start": 141.07999999999998,
+      "end": 144.07999999999998,
+      "text": " but let's say we have 10 different features,"
+    },
+    {
+      "number": "output005",
+      "start": 144.08,
+      "end": 147.04000000000002,
+      "text": " we can expand our distance function"
+    },
+    {
+      "number": "output005",
+      "start": 147.04000000000002,
+      "end": 150.36,
+      "text": " so that it includes all 10 of those dimensions."
+    },
+    {
+      "number": "output005",
+      "start": 150.36,
+      "end": 152.0,
+      "text": " We take the square root of everything"
+    },
+    {
+      "number": "output005",
+      "start": 152.0,
+      "end": 153.76000000000002,
+      "text": " and then we figure out which one is the closest"
+    },
+    {
+      "number": "output005",
+      "start": 153.76000000000002,
+      "end": 158.36,
+      "text": " to the point that we desire to classify, okay?"
+    },
+    {
+      "number": "output005",
+      "start": 159.36,
+      "end": 161.28,
+      "text": " So that's K nearest neighbors."
+    },
+    {
+      "number": "output005",
+      "start": 161.28,
+      "end": 163.96,
+      "text": " So now we've learned about K nearest neighbors."
+    },
+    {
+      "number": "output005",
+      "start": 163.96,
+      "end": 167.68,
+      "text": " Let's see how we would be able to do that within our code."
+    },
+    {
+      "number": "output005",
+      "start": 167.68,
+      "end": 171.60000000000002,
+      "text": " So here I'm going to label the section K nearest neighbors."
+    },
+    {
+      "number": "output005",
+      "start": 172.6,
+      "end": 176.68,
+      "text": " And we're actually going to use a package from SK learn."
+    },
+    {
+      "number": "output005",
+      "start": 176.68,
+      "end": 180.07999999999998,
+      "text": " So the reason why we, you know, use these packages"
+    },
+    {
+      "number": "output005",
+      "start": 180.07999999999998,
+      "end": 183.2,
+      "text": " so that we don't have to manually code all of these things"
+    },
+    {
+      "number": "output005",
+      "start": 183.2,
+      "end": 185.32,
+      "text": " ourselves because it would be really difficult"
+    },
+    {
+      "number": "output005",
+      "start": 185.32,
+      "end": 187.44,
+      "text": " and chances are the way that we would code it"
+    },
+    {
+      "number": "output005",
+      "start": 187.44,
+      "end": 189.6,
+      "text": " either would have bugs or it'd be really slow"
+    },
+    {
+      "number": "output005",
+      "start": 189.6,
+      "end": 192.04,
+      "text": " or I don't know a whole bunch of issues."
+    },
+    {
+      "number": "output005",
+      "start": 192.04,
+      "end": 195.2,
+      "text": " So what we're going to do is hand it off to the pros."
+    },
+    {
+      "number": "output005",
+      "start": 195.2,
+      "end": 198.64,
+      "text": " From here, I can say, okay, from SK learn,"
+    },
+    {
+      "number": "output005",
+      "start": 198.64,
+      "end": 201.32,
+      "text": " which is this package dot neighbors."
+    },
+    {
+      "number": "output005",
+      "start": 202.27999999999997,
+      "end": 205.83999999999997,
+      "text": " I'm going to import K neighbors classifier"
+    },
+    {
+      "number": "output005",
+      "start": 205.83999999999997,
+      "end": 208.95999999999998,
+      "text": " because we're classifying, okay?"
+    },
+    {
+      "number": "output005",
+      "start": 208.95999999999998,
+      "end": 213.27999999999997,
+      "text": " So I run that and our K and N model is going to be"
+    },
+    {
+      "number": "output005",
+      "start": 213.27999999999997,
+      "end": 218.04,
+      "text": " this K neighbors classifier and we can pass"
+    },
+    {
+      "number": "output005",
+      "start": 218.04,
+      "end": 220.48,
+      "text": " in a parameter of how many neighbors, you know,"
+    },
+    {
+      "number": "output005",
+      "start": 220.48,
+      "end": 222.16,
+      "text": " we want to use."
+    },
+    {
+      "number": "output005",
+      "start": 222.16,
+      "end": 224.79999999999998,
+      "text": " So first let's see what happens if we just use one."
+    },
+    {
+      "number": "output005",
+      "start": 225.8,
+      "end": 230.08,
+      "text": " So now if I do K and N model dot fit,"
+    },
+    {
+      "number": "output005",
+      "start": 230.08,
+      "end": 233.20000000000002,
+      "text": " I can pass in my X training set and my weight,"
+    },
+    {
+      "number": "output005",
+      "start": 233.20000000000002,
+      "end": 235.04000000000002,
+      "text": " Y train data."
+    },
+    {
+      "number": "output005",
+      "start": 235.04000000000002,
+      "end": 236.36,
+      "text": " Okay."
+    },
+    {
+      "number": "output005",
+      "start": 236.36,
+      "end": 239.22,
+      "text": " So that effectively fits this model."
+    },
+    {
+      "number": "output005",
+      "start": 240.52,
+      "end": 243.32000000000002,
+      "text": " And let's get all the predictions."
+    },
+    {
+      "number": "output005",
+      "start": 243.32000000000002,
+      "end": 248.32000000000002,
+      "text": " So why K and N, I guess, yeah, let's do Y predictions."
+    },
+    {
+      "number": "output005",
+      "start": 248.48000000000002,
+      "end": 252.98000000000002,
+      "text": " And my Y predictions are going to be K and N model dot predict."
+    },
+    {
+      "number": "output005",
+      "start": 255.8,
+      "end": 258.32,
+      "text": " So let's use the test set X test."
+    },
+    {
+      "number": "output005",
+      "start": 259.44,
+      "end": 260.28000000000003,
+      "text": " Okay."
+    },
+    {
+      "number": "output005",
+      "start": 261.28000000000003,
+      "end": 262.12,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 262.12,
+      "end": 265.92,
+      "text": " So if I call Y predict, you'll see that we have those."
+    },
+    {
+      "number": "output005",
+      "start": 265.92,
+      "end": 268.96000000000004,
+      "text": " But if I get my truth values for that test set,"
+    },
+    {
+      "number": "output005",
+      "start": 268.96000000000004,
+      "end": 270.36,
+      "text": " you'll see that this is what we actually do."
+    },
+    {
+      "number": "output005",
+      "start": 270.36,
+      "end": 272.56,
+      "text": " So just looking at this, we got five out of six of them."
+    },
+    {
+      "number": "output005",
+      "start": 272.56,
+      "end": 273.5,
+      "text": " Okay. Great."
+    },
+    {
+      "number": "output005",
+      "start": 273.5,
+      "end": 277.08000000000004,
+      "text": " So let's actually take a look at something called"
+    },
+    {
+      "number": "output005",
+      "start": 277.08000000000004,
+      "end": 279.56,
+      "text": " the classification report that's offered by SK learn."
+    },
+    {
+      "number": "output005",
+      "start": 279.56,
+      "end": 283.36,
+      "text": " So if I go to from SK learn dot metrics,"
+    },
+    {
+      "number": "output005",
+      "start": 283.40000000000003,
+      "end": 286.52000000000004,
+      "text": " import classification report,"
+    },
+    {
+      "number": "output005",
+      "start": 288.0,
+      "end": 290.64,
+      "text": " what I can actually do is say,"
+    },
+    {
+      "number": "output005",
+      "start": 290.64,
+      "end": 294.84000000000003,
+      "text": " Hey, print out this classification report for me."
+    },
+    {
+      "number": "output005",
+      "start": 294.84000000000003,
+      "end": 297.16,
+      "text": " And let's check, you know,"
+    },
+    {
+      "number": "output005",
+      "start": 297.16,
+      "end": 300.02000000000004,
+      "text": " I'm giving you the Y test and the Y prediction."
+    },
+    {
+      "number": "output005",
+      "start": 301.28000000000003,
+      "end": 303.78000000000003,
+      "text": " We run this and we see we get this whole entire chart."
+    },
+    {
+      "number": "output005",
+      "start": 303.78000000000003,
+      "end": 306.48,
+      "text": " So I'm going to tell you guys a few things on this chart."
+    },
+    {
+      "number": "output005",
+      "start": 307.64,
+      "end": 310.24,
+      "text": " All right. This accuracy is 82%,"
+    },
+    {
+      "number": "output005",
+      "start": 310.24,
+      "end": 311.28000000000003,
+      "text": " which is actually pretty good."
+    },
+    {
+      "number": "output005",
+      "start": 311.28,
+      "end": 313.88,
+      "text": " That's just saying, Hey, if we just look at, you know,"
+    },
+    {
+      "number": "output005",
+      "start": 313.88,
+      "end": 317.52,
+      "text": " what each of these new points, what it's closest to,"
+    },
+    {
+      "number": "output005",
+      "start": 317.52,
+      "end": 321.28,
+      "text": " then we actually get an 82% accuracy,"
+    },
+    {
+      "number": "output005",
+      "start": 321.28,
+      "end": 323.64,
+      "text": " which means how many do we get right"
+    },
+    {
+      "number": "output005",
+      "start": 323.64,
+      "end": 325.5,
+      "text": " versus how many total are there?"
+    },
+    {
+      "number": "output005",
+      "start": 326.96,
+      "end": 328.96,
+      "text": " Now precision is saying, okay,"
+    },
+    {
+      "number": "output005",
+      "start": 328.96,
+      "end": 331.35999999999996,
+      "text": " you might see that we have it for class one"
+    },
+    {
+      "number": "output005",
+      "start": 331.35999999999996,
+      "end": 333.64,
+      "text": " or class zero and class one."
+    },
+    {
+      "number": "output005",
+      "start": 333.64,
+      "end": 334.91999999999996,
+      "text": " What precision is saying was,"
+    },
+    {
+      "number": "output005",
+      "start": 334.91999999999996,
+      "end": 337.03999999999996,
+      "text": " let's go to this Wikipedia diagram over here"
+    },
+    {
+      "number": "output005",
+      "start": 337.03999999999996,
+      "end": 340.03999999999996,
+      "text": " because I actually kind of like this diagram."
+    },
+    {
+      "number": "output005",
+      "start": 340.04,
+      "end": 343.40000000000003,
+      "text": " So here this is our entire data set."
+    },
+    {
+      "number": "output005",
+      "start": 343.40000000000003,
+      "end": 344.76000000000005,
+      "text": " And on the left over here,"
+    },
+    {
+      "number": "output005",
+      "start": 344.76000000000005,
+      "end": 347.32,
+      "text": " we have everything that we know is positive."
+    },
+    {
+      "number": "output005",
+      "start": 347.32,
+      "end": 350.40000000000003,
+      "text": " So everything that is actually truly positive,"
+    },
+    {
+      "number": "output005",
+      "start": 350.40000000000003,
+      "end": 353.52000000000004,
+      "text": " that we've labeled positive in our original data set."
+    },
+    {
+      "number": "output005",
+      "start": 353.52000000000004,
+      "end": 356.76,
+      "text": " And over here, this is everything that's truly negative."
+    },
+    {
+      "number": "output005",
+      "start": 356.76,
+      "end": 358.32000000000005,
+      "text": " Now in this circle,"
+    },
+    {
+      "number": "output005",
+      "start": 358.32000000000005,
+      "end": 360.92,
+      "text": " we have things that are positive,"
+    },
+    {
+      "number": "output005",
+      "start": 360.92,
+      "end": 364.24,
+      "text": " that were labeled positive by our model."
+    },
+    {
+      "number": "output005",
+      "start": 365.40000000000003,
+      "end": 368.52000000000004,
+      "text": " On the left here, we have things that are truly positive"
+    },
+    {
+      "number": "output005",
+      "start": 368.52,
+      "end": 371.59999999999997,
+      "text": " because, you know, this side is the positive side"
+    },
+    {
+      "number": "output005",
+      "start": 371.59999999999997,
+      "end": 372.76,
+      "text": " and the side is the negative side."
+    },
+    {
+      "number": "output005",
+      "start": 372.76,
+      "end": 374.71999999999997,
+      "text": " So these are truly positive."
+    },
+    {
+      "number": "output005",
+      "start": 374.71999999999997,
+      "end": 377.02,
+      "text": " Whereas all these ones out here,"
+    },
+    {
+      "number": "output005",
+      "start": 377.02,
+      "end": 378.52,
+      "text": " well, they should have been positive,"
+    },
+    {
+      "number": "output005",
+      "start": 378.52,
+      "end": 380.91999999999996,
+      "text": " but they were labeled as negative."
+    },
+    {
+      "number": "output005",
+      "start": 380.91999999999996,
+      "end": 384.32,
+      "text": " And in here, these are the ones that we've labeled positive,"
+    },
+    {
+      "number": "output005",
+      "start": 384.32,
+      "end": 385.85999999999996,
+      "text": " but they're actually negative."
+    },
+    {
+      "number": "output005",
+      "start": 385.85999999999996,
+      "end": 389.14,
+      "text": " And out here, these are truly negative."
+    },
+    {
+      "number": "output005",
+      "start": 389.14,
+      "end": 392.5,
+      "text": " So precision is saying, okay,"
+    },
+    {
+      "number": "output005",
+      "start": 392.5,
+      "end": 395.46,
+      "text": " out of all the ones we've labeled as positive,"
+    },
+    {
+      "number": "output005",
+      "start": 395.46,
+      "end": 399.02,
+      "text": " how many of them are true positives?"
+    },
+    {
+      "number": "output005",
+      "start": 399.02,
+      "end": 401.06,
+      "text": " And recall is saying, okay,"
+    },
+    {
+      "number": "output005",
+      "start": 401.06,
+      "end": 403.85999999999996,
+      "text": " out of all the ones that we know are truly positive,"
+    },
+    {
+      "number": "output005",
+      "start": 403.85999999999996,
+      "end": 406.9,
+      "text": " how many did we actually get right?"
+    },
+    {
+      "number": "output005",
+      "start": 406.9,
+      "end": 408.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output005",
+      "start": 408.5,
+      "end": 411.94,
+      "text": " So going back to this over here, our precision score."
+    },
+    {
+      "number": "output005",
+      "start": 411.94,
+      "end": 415.53999999999996,
+      "text": " So again, precision out of all the ones"
+    },
+    {
+      "number": "output005",
+      "start": 415.53999999999996,
+      "end": 418.82,
+      "text": " that we've labeled as the specific class,"
+    },
+    {
+      "number": "output005",
+      "start": 418.82,
+      "end": 420.84,
+      "text": " how many of them are actually that class?"
+    },
+    {
+      "number": "output005",
+      "start": 420.84,
+      "end": 423.74,
+      "text": " It's 77 and 84%."
+    },
+    {
+      "number": "output005",
+      "start": 423.74,
+      "end": 425.94,
+      "text": " Now recall, how out of all the ones"
+    },
+    {
+      "number": "output005",
+      "start": 425.94,
+      "end": 427.74,
+      "text": " that are actually this class,"
+    },
+    {
+      "number": "output005",
+      "start": 427.74,
+      "end": 429.3,
+      "text": " how many of those did we get?"
+    },
+    {
+      "number": "output005",
+      "start": 429.3,
+      "end": 433.02,
+      "text": " This is 68% and 89%."
+    },
+    {
+      "number": "output005",
+      "start": 433.02,
+      "end": 434.02,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 434.02,
+      "end": 435.34000000000003,
+      "text": " So not too shabby."
+    },
+    {
+      "number": "output005",
+      "start": 435.34000000000003,
+      "end": 437.98,
+      "text": " We can clearly see that this recall and precision"
+    },
+    {
+      "number": "output005",
+      "start": 437.98,
+      "end": 442.3,
+      "text": " for like the class zero is worse than class one."
+    },
+    {
+      "number": "output005",
+      "start": 442.3,
+      "end": 443.14,
+      "text": " Right."
+    },
+    {
+      "number": "output005",
+      "start": 443.14,
+      "end": 443.98,
+      "text": " So that means for Hadron,"
+    },
+    {
+      "number": "output005",
+      "start": 443.98,
+      "end": 446.58,
+      "text": " it's worked for Hadrons and for our gammas."
+    },
+    {
+      "number": "output005",
+      "start": 446.58,
+      "end": 449.18,
+      "text": " This F1 score over here is kind of a combination"
+    },
+    {
+      "number": "output005",
+      "start": 449.18,
+      "end": 451.28000000000003,
+      "text": " of the precision and recall score."
+    },
+    {
+      "number": "output005",
+      "start": 451.28,
+      "end": 453.88,
+      "text": " So we're actually gonna mostly look at this one"
+    },
+    {
+      "number": "output005",
+      "start": 453.88,
+      "end": 457.55999999999995,
+      "text": " because we have an unbalanced test data set."
+    },
+    {
+      "number": "output005",
+      "start": 457.55999999999995,
+      "end": 461.0,
+      "text": " So here we have a measure of 72 and 87,"
+    },
+    {
+      "number": "output005",
+      "start": 461.0,
+      "end": 464.96,
+      "text": " or 0.72 and 0.87, which is not too shabby."
+    },
+    {
+      "number": "output005",
+      "start": 466.59999999999997,
+      "end": 467.44,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 468.64,
+      "end": 471.78,
+      "text": " Well, what if we made this three?"
+    },
+    {
+      "number": "output005",
+      "start": 474.71999999999997,
+      "end": 476.67999999999995,
+      "text": " So we actually see that,"
+    },
+    {
+      "number": "output005",
+      "start": 476.67999999999995,
+      "end": 478.71999999999997,
+      "text": " okay, so what was it originally with one?"
+    },
+    {
+      "number": "output005",
+      "start": 479.72,
+      "end": 483.44000000000005,
+      "text": " We see that our F1 score,"
+    },
+    {
+      "number": "output005",
+      "start": 483.44000000000005,
+      "end": 487.48,
+      "text": " you know, is now it was 0.72 and then 0.87."
+    },
+    {
+      "number": "output005",
+      "start": 487.48,
+      "end": 489.58000000000004,
+      "text": " And then our accuracy was 82%."
+    },
+    {
+      "number": "output005",
+      "start": 489.58000000000004,
+      "end": 491.16,
+      "text": " So if I change that to three."
+    },
+    {
+      "number": "output005",
+      "start": 492.84000000000003,
+      "end": 493.68,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 493.68,
+      "end": 497.94000000000005,
+      "text": " So we've kind of increased zero at the cost of one."
+    },
+    {
+      "number": "output005",
+      "start": 497.94000000000005,
+      "end": 502.22,
+      "text": " And then our overall accuracy is 81."
+    },
+    {
+      "number": "output005",
+      "start": 502.22,
+      "end": 504.04,
+      "text": " So let's actually just make this five."
+    },
+    {
+      "number": "output005",
+      "start": 505.24,
+      "end": 506.08000000000004,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 506.08000000000004,
+      "end": 508.40000000000003,
+      "text": " So, you know, again, very similar numbers."
+    },
+    {
+      "number": "output005",
+      "start": 508.4,
+      "end": 509.96,
+      "text": " We have 82% accuracy,"
+    },
+    {
+      "number": "output005",
+      "start": 509.96,
+      "end": 514.9599999999999,
+      "text": " which is pretty decent for a model that's relatively simple."
+    },
+    {
+      "number": "output005",
+      "start": 515.16,
+      "end": 516.0,
+      "text": " All right."
+    },
+    {
+      "number": "output005",
+      "start": 516.0,
+      "end": 518.72,
+      "text": " The next type of model that we're going to talk about"
+    },
+    {
+      "number": "output005",
+      "start": 518.72,
+      "end": 521.8199999999999,
+      "text": " is something known as naive Bayes."
+    },
+    {
+      "number": "output005",
+      "start": 522.74,
+      "end": 525.22,
+      "text": " Now, in order to understand the concepts"
+    },
+    {
+      "number": "output005",
+      "start": 525.22,
+      "end": 526.36,
+      "text": " behind naive Bayes,"
+    },
+    {
+      "number": "output005",
+      "start": 526.36,
+      "end": 530.02,
+      "text": " we have to be able to understand conditional probability"
+    },
+    {
+      "number": "output005",
+      "start": 530.02,
+      "end": 531.64,
+      "text": " and Bayes rule."
+    },
+    {
+      "number": "output005",
+      "start": 531.64,
+      "end": 534.96,
+      "text": " So let's say I have some sort of data set"
+    },
+    {
+      "number": "output005",
+      "start": 534.96,
+      "end": 537.4399999999999,
+      "text": " that's shown in this table right here."
+    },
+    {
+      "number": "output005",
+      "start": 537.48,
+      "end": 542.32,
+      "text": " People who have COVID are over here in this red row,"
+    },
+    {
+      "number": "output005",
+      "start": 542.32,
+      "end": 544.44,
+      "text": " and people who do not have COVID"
+    },
+    {
+      "number": "output005",
+      "start": 544.44,
+      "end": 547.08,
+      "text": " are down here in this green row."
+    },
+    {
+      "number": "output005",
+      "start": 547.08,
+      "end": 548.48,
+      "text": " Now, what about the COVID test?"
+    },
+    {
+      "number": "output005",
+      "start": 548.48,
+      "end": 551.32,
+      "text": " Well, people who have tested positive"
+    },
+    {
+      "number": "output005",
+      "start": 551.32,
+      "end": 554.0,
+      "text": " are over here in this column,"
+    },
+    {
+      "number": "output005",
+      "start": 555.2600000000001,
+      "end": 557.2,
+      "text": " and people who have tested negative"
+    },
+    {
+      "number": "output005",
+      "start": 557.2,
+      "end": 560.72,
+      "text": " are over here in this column."
+    },
+    {
+      "number": "output005",
+      "start": 560.72,
+      "end": 562.32,
+      "text": " Okay."
+    },
+    {
+      "number": "output005",
+      "start": 562.32,
+      "end": 563.1600000000001,
+      "text": " Yeah."
+    },
+    {
+      "number": "output005",
+      "start": 563.1600000000001,
+      "end": 564.2800000000001,
+      "text": " So basically our categories are people"
+    },
+    {
+      "number": "output005",
+      "start": 564.2800000000001,
+      "end": 566.6400000000001,
+      "text": " who have COVID and test positive,"
+    },
+    {
+      "number": "output005",
+      "start": 566.68,
+      "end": 569.72,
+      "text": " people who don't have COVID, but test positive,"
+    },
+    {
+      "number": "output005",
+      "start": 569.72,
+      "end": 571.92,
+      "text": " so a false positive,"
+    },
+    {
+      "number": "output005",
+      "start": 571.92,
+      "end": 573.76,
+      "text": " people who have COVID and test negative,"
+    },
+    {
+      "number": "output005",
+      "start": 573.76,
+      "end": 575.64,
+      "text": " which is a false negative,"
+    },
+    {
+      "number": "output005",
+      "start": 575.64,
+      "end": 578.68,
+      "text": " and people who don't have COVID and test negative,"
+    },
+    {
+      "number": "output005",
+      "start": 578.68,
+      "end": 581.6,
+      "text": " which good, means you don't have COVID."
+    },
+    {
+      "number": "output005",
+      "start": 581.6,
+      "end": 582.4399999999999,
+      "text": " Okay."
+    },
+    {
+      "number": "output005",
+      "start": 582.4399999999999,
+      "end": 584.68,
+      "text": " So let's make this slightly more legible."
+    },
+    {
+      "number": "output005",
+      "start": 587.22,
+      "end": 589.48,
+      "text": " And here in the margins,"
+    },
+    {
+      "number": "output005",
+      "start": 589.48,
+      "end": 594.12,
+      "text": " I've written down the sums of whatever it's referring to."
+    },
+    {
+      "number": "output005",
+      "start": 594.12,
+      "end": 598.28,
+      "text": " So this here is the sum of this entire row,"
+    },
+    {
+      "number": "output005",
+      "start": 598.28,
+      "end": 601.28,
+      "text": " and this here might be the sum of the sum of the sum."
+    }
+  ],
+  "full_text": " Because R, my prediction for this point is going to be blue. It's going to be, probably don't have a car. All right, now what if my point is somewhere, what if my point is somewhere over here? Let's say that a couple has four kids and they make 240,000 a year. All right, well now my closest points are this one. Probably a little bit over that one and then this one. Right, okay, still all pluses. Well, this one is more than likely to be a plus. All right, now let me get rid of some of these just so that it looks a little bit more clear. All right, let's go through one more. What about a point that might be right here? Okay, let's see. Well, definitely this is the closest. Right, this one's also closest. And then it's really close between the two of these. But if we actually do the mathematics, it seems like if we zoom in, this one is right here and this one is in between these two. So this one here is actually shorter than this one. And that means that that top one is the one that we're going to take. Now, what is the majority of the points that are close by? Well, we have one plus here, we have one plus here, and we have one minus here, which means that the pluses are the majority. And that means that this label is probably somebody with a car. Okay, so this is how K nearest neighbors would work. It's that simple. And this can be extrapolated to further dimensions, to higher dimensions. You know, if you have, here we have two different features. We have the income and then we have the number of kids, but let's say we have 10 different features, we can expand our distance function so that it includes all 10 of those dimensions. We take the square root of everything and then we figure out which one is the closest to the point that we desire to classify, okay? So that's K nearest neighbors. So now we've learned about K nearest neighbors. Let's see how we would be able to do that within our code. So here I'm going to label the section K nearest neighbors. And we're actually going to use a package from SK learn. So the reason why we, you know, use these packages so that we don't have to manually code all of these things ourselves because it would be really difficult and chances are the way that we would code it either would have bugs or it'd be really slow or I don't know a whole bunch of issues. So what we're going to do is hand it off to the pros. From here, I can say, okay, from SK learn, which is this package dot neighbors. I'm going to import K neighbors classifier because we're classifying, okay? So I run that and our K and N model is going to be this K neighbors classifier and we can pass in a parameter of how many neighbors, you know, we want to use. So first let's see what happens if we just use one. So now if I do K and N model dot fit, I can pass in my X training set and my weight, Y train data. Okay. So that effectively fits this model. And let's get all the predictions. So why K and N, I guess, yeah, let's do Y predictions. And my Y predictions are going to be K and N model dot predict. So let's use the test set X test. Okay. All right. So if I call Y predict, you'll see that we have those. But if I get my truth values for that test set, you'll see that this is what we actually do. So just looking at this, we got five out of six of them. Okay. Great. So let's actually take a look at something called the classification report that's offered by SK learn. So if I go to from SK learn dot metrics, import classification report, what I can actually do is say, Hey, print out this classification report for me. And let's check, you know, I'm giving you the Y test and the Y prediction. We run this and we see we get this whole entire chart. So I'm going to tell you guys a few things on this chart. All right. This accuracy is 82%, which is actually pretty good. That's just saying, Hey, if we just look at, you know, what each of these new points, what it's closest to, then we actually get an 82% accuracy, which means how many do we get right versus how many total are there? Now precision is saying, okay, you might see that we have it for class one or class zero and class one. What precision is saying was, let's go to this Wikipedia diagram over here because I actually kind of like this diagram. So here this is our entire data set. And on the left over here, we have everything that we know is positive. So everything that is actually truly positive, that we've labeled positive in our original data set. And over here, this is everything that's truly negative. Now in this circle, we have things that are positive, that were labeled positive by our model. On the left here, we have things that are truly positive because, you know, this side is the positive side and the side is the negative side. So these are truly positive. Whereas all these ones out here, well, they should have been positive, but they were labeled as negative. And in here, these are the ones that we've labeled positive, but they're actually negative. And out here, these are truly negative. So precision is saying, okay, out of all the ones we've labeled as positive, how many of them are true positives? And recall is saying, okay, out of all the ones that we know are truly positive, how many did we actually get right? Okay. So going back to this over here, our precision score. So again, precision out of all the ones that we've labeled as the specific class, how many of them are actually that class? It's 77 and 84%. Now recall, how out of all the ones that are actually this class, how many of those did we get? This is 68% and 89%. All right. So not too shabby. We can clearly see that this recall and precision for like the class zero is worse than class one. Right. So that means for Hadron, it's worked for Hadrons and for our gammas. This F1 score over here is kind of a combination of the precision and recall score. So we're actually gonna mostly look at this one because we have an unbalanced test data set. So here we have a measure of 72 and 87, or 0.72 and 0.87, which is not too shabby. All right. Well, what if we made this three? So we actually see that, okay, so what was it originally with one? We see that our F1 score, you know, is now it was 0.72 and then 0.87. And then our accuracy was 82%. So if I change that to three. All right. So we've kind of increased zero at the cost of one. And then our overall accuracy is 81. So let's actually just make this five. All right. So, you know, again, very similar numbers. We have 82% accuracy, which is pretty decent for a model that's relatively simple. All right. The next type of model that we're going to talk about is something known as naive Bayes. Now, in order to understand the concepts behind naive Bayes, we have to be able to understand conditional probability and Bayes rule. So let's say I have some sort of data set that's shown in this table right here. People who have COVID are over here in this red row, and people who do not have COVID are down here in this green row. Now, what about the COVID test? Well, people who have tested positive are over here in this column, and people who have tested negative are over here in this column. Okay. Yeah. So basically our categories are people who have COVID and test positive, people who don't have COVID, but test positive, so a false positive, people who have COVID and test negative, which is a false negative, and people who don't have COVID and test negative, which good, means you don't have COVID. Okay. So let's make this slightly more legible. And here in the margins, I've written down the sums of whatever it's referring to. So this here is the sum of this entire row, and this here might be the sum of the sum of the sum."
+}

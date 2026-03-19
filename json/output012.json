@@ -1,0 +1,923 @@
+{
+  "chunks": [
+    {
+      "number": "output012",
+      "start": 0.0,
+      "end": 1.0,
+      "text": " 0 be nothing."
+    },
+    {
+      "number": "output012",
+      "start": 1.0,
+      "end": 4.9,
+      "text": " Let's use 0.2 also to see what happens."
+    },
+    {
+      "number": "output012",
+      "start": 8.1,
+      "end": 17.2,
+      "text": " You know, for the learning rate in 0.005, 0.001, and you know,"
+    },
+    {
+      "number": "output012",
+      "start": 17.2,
+      "end": 20.400000000000002,
+      "text": " maybe we want to throw on 0.1 in there as well."
+    },
+    {
+      "number": "output012",
+      "start": 22.400000000000002,
+      "end": 28.5,
+      "text": " And then for the batch size, let's do 16, 32, 64 as well."
+    },
+    {
+      "number": "output012",
+      "start": 28.8,
+      "end": 31.0,
+      "text": " Actually, and let's also throw in 128."
+    },
+    {
+      "number": "output012",
+      "start": 31.2,
+      "end": 32.6,
+      "text": " Actually, let's get rid of 16."
+    },
+    {
+      "number": "output012",
+      "start": 32.9,
+      "end": 35.2,
+      "text": " Sorry, throw in 128 in there."
+    },
+    {
+      "number": "output012",
+      "start": 37.4,
+      "end": 38.6,
+      "text": " That should be 0.1."
+    },
+    {
+      "number": "output012",
+      "start": 39.5,
+      "end": 45.7,
+      "text": " I'm going to record the model in history using this train model"
+    },
+    {
+      "number": "output012",
+      "start": 45.7,
+      "end": 46.2,
+      "text": " here."
+    },
+    {
+      "number": "output012",
+      "start": 47.7,
+      "end": 52.8,
+      "text": " So we're going to do x train, y train."
+    },
+    {
+      "number": "output012",
+      "start": 52.8,
+      "end": 55.7,
+      "text": " The number of nodes is going to be, you know, the number of nodes"
+    },
+    {
+      "number": "output012",
+      "start": 55.7,
+      "end": 64.10000000000001,
+      "text": " that we've defined here, drop out, prob, lr, batch size, and epochs."
+    },
+    {
+      "number": "output012",
+      "start": 64.3,
+      "end": 64.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 65.3,
+      "end": 68.0,
+      "text": " And then now we have both the model and the history."
+    },
+    {
+      "number": "output012",
+      "start": 68.5,
+      "end": 75.2,
+      "text": " And what I'm going to do is again, I want to plot the loss for"
+    },
+    {
+      "number": "output012",
+      "start": 75.2,
+      "end": 76.0,
+      "text": " the history."
+    },
+    {
+      "number": "output012",
+      "start": 76.30000000000001,
+      "end": 78.30000000000001,
+      "text": " I'm also going to plot the accuracy."
+    },
+    {
+      "number": "output012",
+      "start": 80.0,
+      "end": 81.4,
+      "text": " Probably should have done them side by side."
+    },
+    {
+      "number": "output012",
+      "start": 81.4,
+      "end": 82.9,
+      "text": " That probably would have been easier."
+    },
+    {
+      "number": "output012",
+      "start": 86.4,
+      "end": 86.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 86.9,
+      "end": 96.60000000000001,
+      "text": " So what I'm going to do is split up, split this up and that will be subplots."
+    },
+    {
+      "number": "output012",
+      "start": 96.8,
+      "end": 100.4,
+      "text": " So now this is just saying, okay, I want one row and two columns in"
+    },
+    {
+      "number": "output012",
+      "start": 100.4,
+      "end": 101.7,
+      "text": " that row for my plots."
+    },
+    {
+      "number": "output012",
+      "start": 103.2,
+      "end": 103.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 104.0,
+      "end": 110.9,
+      "text": " So I'm going to plot on my axis one, the loss."
+    },
+    {
+      "number": "output012",
+      "start": 111.4,
+      "end": 111.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 113.7,
+      "end": 116.4,
+      "text": " I don't actually know this is going to work."
+    },
+    {
+      "number": "output012",
+      "start": 117.60000000000001,
+      "end": 117.80000000000001,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 117.80000000000001,
+      "end": 118.7,
+      "text": " We don't care about the grid."
+    },
+    {
+      "number": "output012",
+      "start": 118.7,
+      "end": 119.5,
+      "text": " Yeah."
+    },
+    {
+      "number": "output012",
+      "start": 119.5,
+      "end": 120.80000000000001,
+      "text": " Let's let's keep the grid."
+    },
+    {
+      "number": "output012",
+      "start": 121.30000000000001,
+      "end": 123.2,
+      "text": " And then now my other."
+    },
+    {
+      "number": "output012",
+      "start": 129.20000000000002,
+      "end": 135.0,
+      "text": " So now on here, I'm going to plot all the accuracies on the second plot."
+    },
+    {
+      "number": "output012",
+      "start": 135.0,
+      "end": 142.1,
+      "text": " I might have to debug this a bit."
+    },
+    {
+      "number": "output012",
+      "start": 144.6,
+      "end": 146.1,
+      "text": " We should be able to get rid of that."
+    },
+    {
+      "number": "output012",
+      "start": 146.9,
+      "end": 151.1,
+      "text": " If we run this, we already have history saved as a variable in here."
+    },
+    {
+      "number": "output012",
+      "start": 151.1,
+      "end": 158.0,
+      "text": " So if I just run it on this, okay, it has no attribute X label."
+    },
+    {
+      "number": "output012",
+      "start": 159.2,
+      "end": 162.5,
+      "text": " I think it's because it's like set X label or something."
+    },
+    {
+      "number": "output012",
+      "start": 165.9,
+      "end": 166.1,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 166.1,
+      "end": 166.3,
+      "text": " Yeah."
+    },
+    {
+      "number": "output012",
+      "start": 166.3,
+      "end": 170.7,
+      "text": " So it's it's set instead of just X label Y label."
+    },
+    {
+      "number": "output012",
+      "start": 171.2,
+      "end": 172.4,
+      "text": " So let's see if that works."
+    },
+    {
+      "number": "output012",
+      "start": 173.1,
+      "end": 173.5,
+      "text": " All right."
+    },
+    {
+      "number": "output012",
+      "start": 173.5,
+      "end": 174.1,
+      "text": " Cool."
+    },
+    {
+      "number": "output012",
+      "start": 175.9,
+      "end": 178.2,
+      "text": " And let's actually make this a bit larger."
+    },
+    {
+      "number": "output012",
+      "start": 179.1,
+      "end": 179.3,
+      "text": " All right."
+    },
+    {
+      "number": "output012",
+      "start": 179.3,
+      "end": 182.1,
+      "text": " So we can actually change the figure size and I'm going to set."
+    },
+    {
+      "number": "output012",
+      "start": 182.7,
+      "end": 184.6,
+      "text": " Let's see what happens if I set that to."
+    },
+    {
+      "number": "output012",
+      "start": 185.2,
+      "end": 187.1,
+      "text": " Oh, that's not the way I wanted it."
+    },
+    {
+      "number": "output012",
+      "start": 190.1,
+      "end": 190.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 190.6,
+      "end": 192.1,
+      "text": " So that looks reasonable."
+    },
+    {
+      "number": "output012",
+      "start": 195.6,
+      "end": 198.0,
+      "text": " And that's just going to be my plot history function."
+    },
+    {
+      "number": "output012",
+      "start": 198.0,
+      "end": 199.6,
+      "text": " So now I can plot them side by side."
+    },
+    {
+      "number": "output012",
+      "start": 201.1,
+      "end": 207.3,
+      "text": " Here I'm going to plot the history and what I'm actually going to do is I."
+    },
+    {
+      "number": "output012",
+      "start": 208.0,
+      "end": 210.7,
+      "text": " So here first, I'm going to print out all these parameters."
+    },
+    {
+      "number": "output012",
+      "start": 210.7,
+      "end": 211.7,
+      "text": " So I'm going to print out."
+    },
+    {
+      "number": "output012",
+      "start": 213.4,
+      "end": 216.5,
+      "text": " He's the F string to print out all of this stuff."
+    },
+    {
+      "number": "output012",
+      "start": 217.5,
+      "end": 223.0,
+      "text": " So here I'm printing out how many nodes the dropout probability."
+    },
+    {
+      "number": "output012",
+      "start": 226.0,
+      "end": 227.1,
+      "text": " The learning rate."
+    },
+    {
+      "number": "output012",
+      "start": 235.3,
+      "end": 236.4,
+      "text": " And we already know how many you found."
+    },
+    {
+      "number": "output012",
+      "start": 236.4,
+      "end": 237.8,
+      "text": " So I'm not going to bother with that."
+    },
+    {
+      "number": "output012",
+      "start": 239.9,
+      "end": 247.8,
+      "text": " So once we plot this, let's actually also figure out what the"
+    },
+    {
+      "number": "output012",
+      "start": 249.4,
+      "end": 253.8,
+      "text": " what the validation losses on our validation set that we have"
+    },
+    {
+      "number": "output012",
+      "start": 254.10000000000002,
+      "end": 255.9,
+      "text": " that we created all the way back up here."
+    },
+    {
+      "number": "output012",
+      "start": 256.90000000000003,
+      "end": 257.2,
+      "text": " All right."
+    },
+    {
+      "number": "output012",
+      "start": 257.2,
+      "end": 259.0,
+      "text": " So remember, we created three data sets."
+    },
+    {
+      "number": "output012",
+      "start": 259.8,
+      "end": 267.6,
+      "text": " Let's call our model and evaluate what the validation data"
+    },
+    {
+      "number": "output012",
+      "start": 267.8,
+      "end": 270.1,
+      "text": " with the validation data sets loss would be."
+    },
+    {
+      "number": "output012",
+      "start": 270.90000000000003,
+      "end": 273.0,
+      "text": " And I actually want to record."
+    },
+    {
+      "number": "output012",
+      "start": 273.7,
+      "end": 277.90000000000003,
+      "text": " Let's say I want to record whatever model has the least validation loss."
+    },
+    {
+      "number": "output012",
+      "start": 278.0,
+      "end": 283.6,
+      "text": " So first, I'm going to initialize that to infinity so that,"
+    },
+    {
+      "number": "output012",
+      "start": 283.6,
+      "end": 285.6,
+      "text": " you know, any model will beat that score."
+    },
+    {
+      "number": "output012",
+      "start": 286.40000000000003,
+      "end": 290.3,
+      "text": " So if I do float infinity, that will set that to infinity."
+    },
+    {
+      "number": "output012",
+      "start": 290.70000000000005,
+      "end": 295.6,
+      "text": " And maybe I'll keep track of the parameters."
+    },
+    {
+      "number": "output012",
+      "start": 295.8,
+      "end": 297.1,
+      "text": " Actually, it doesn't really matter."
+    },
+    {
+      "number": "output012",
+      "start": 297.90000000000003,
+      "end": 301.6,
+      "text": " I'm just going to keep track of the model and I'm going to set that to none."
+    },
+    {
+      "number": "output012",
+      "start": 302.5,
+      "end": 307.8,
+      "text": " So now down here, if the validation loss is ever less than the least"
+    },
+    {
+      "number": "output012",
+      "start": 307.8,
+      "end": 313.8,
+      "text": " validation loss, then I am going to simply come down here and say,"
+    },
+    {
+      "number": "output012",
+      "start": 313.8,
+      "end": 319.40000000000003,
+      "text": " hey, this validation or this least validation loss is now equal"
+    },
+    {
+      "number": "output012",
+      "start": 319.40000000000003,
+      "end": 320.7,
+      "text": " to the validation loss."
+    },
+    {
+      "number": "output012",
+      "start": 321.6,
+      "end": 328.7,
+      "text": " And the least loss model is whatever this model is that just earned"
+    },
+    {
+      "number": "output012",
+      "start": 328.7,
+      "end": 330.1,
+      "text": " that validation loss."
+    },
+    {
+      "number": "output012",
+      "start": 330.3,
+      "end": 330.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 331.90000000000003,
+      "end": 336.3,
+      "text": " So we are actually just going to let this run."
+    },
+    {
+      "number": "output012",
+      "start": 337.8,
+      "end": 343.1,
+      "text": " For a while and then we're going to get our least loss model after that."
+    },
+    {
+      "number": "output012",
+      "start": 344.5,
+      "end": 348.1,
+      "text": " So let's just run."
+    },
+    {
+      "number": "output012",
+      "start": 350.2,
+      "end": 350.6,
+      "text": " All right."
+    },
+    {
+      "number": "output012",
+      "start": 350.7,
+      "end": 352.2,
+      "text": " And now we wait."
+    },
+    {
+      "number": "output012",
+      "start": 352.2,
+      "end": 352.7,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 366.2,
+      "end": 366.59999999999997,
+      "text": " All right."
+    },
+    {
+      "number": "output012",
+      "start": 366.59999999999997,
+      "end": 371.7,
+      "text": " So we've finally finished training and you'll notice that, okay, down here,"
+    },
+    {
+      "number": "output012",
+      "start": 371.7,
+      "end": 374.2,
+      "text": " the loss actually gets to like 0.29."
+    },
+    {
+      "number": "output012",
+      "start": 374.7,
+      "end": 377.59999999999997,
+      "text": " The accuracy is around 88%, which is pretty good."
+    },
+    {
+      "number": "output012",
+      "start": 378.20000000000005,
+      "end": 381.6,
+      "text": " So you might be wondering, okay, why is this accuracy in this?"
+    },
+    {
+      "number": "output012",
+      "start": 382.40000000000003,
+      "end": 384.20000000000005,
+      "text": " Like these are both the validation."
+    },
+    {
+      "number": "output012",
+      "start": 384.70000000000005,
+      "end": 388.20000000000005,
+      "text": " So this accuracy here is on the validation data set that we've defined"
+    },
+    {
+      "number": "output012",
+      "start": 388.20000000000005,
+      "end": 389.1,
+      "text": " at the beginning, right?"
+    },
+    {
+      "number": "output012",
+      "start": 389.1,
+      "end": 393.8,
+      "text": " And this one here, this is actually taking 20% of our tests, our training set"
+    },
+    {
+      "number": "output012",
+      "start": 393.8,
+      "end": 398.70000000000005,
+      "text": " every time during the training and saying, okay, how much of it do I get right now?"
+    },
+    {
+      "number": "output012",
+      "start": 399.40000000000003,
+      "end": 402.40000000000003,
+      "text": " You know, after this one step where I didn't train with any of that."
+    },
+    {
+      "number": "output012",
+      "start": 403.1,
+      "end": 405.40000000000003,
+      "text": " So they're slightly different."
+    },
+    {
+      "number": "output012",
+      "start": 405.4,
+      "end": 408.5,
+      "text": " And actually I realized later on that I probably, you know, probably what I"
+    },
+    {
+      "number": "output012",
+      "start": 408.5,
+      "end": 416.4,
+      "text": " should have done is over here when we were defining the model fit instead"
+    },
+    {
+      "number": "output012",
+      "start": 416.4,
+      "end": 421.5,
+      "text": " of the validation split, you can define the validation data and you can pass"
+    },
+    {
+      "number": "output012",
+      "start": 421.5,
+      "end": 422.9,
+      "text": " in the validation data."
+    },
+    {
+      "number": "output012",
+      "start": 422.9,
+      "end": 426.5,
+      "text": " I don't know if this is the proper syntax, but that's probably what I should"
+    },
+    {
+      "number": "output012",
+      "start": 426.5,
+      "end": 430.29999999999995,
+      "text": " have done, but instead, you know, we'll just stick with what we have here."
+    },
+    {
+      "number": "output012",
+      "start": 431.3,
+      "end": 436.2,
+      "text": " So you'll see at the end, you know, with the 64 nodes, it seems like this"
+    },
+    {
+      "number": "output012",
+      "start": 436.2,
+      "end": 441.0,
+      "text": " is our best performance, 64 nodes with a dropout of 0.2, a learning rate"
+    },
+    {
+      "number": "output012",
+      "start": 441.0,
+      "end": 445.2,
+      "text": " of 0.001 and a back size of 64."
+    },
+    {
+      "number": "output012",
+      "start": 445.6,
+      "end": 450.1,
+      "text": " And it does seem like yes, the validation, you know, the fake validation,"
+    },
+    {
+      "number": "output012",
+      "start": 450.1,
+      "end": 457.6,
+      "text": " but the validation loss is decreasing and then the accuracy is increasing,"
+    },
+    {
+      "number": "output012",
+      "start": 457.6,
+      "end": 459.2,
+      "text": " which is a good sign."
+    },
+    {
+      "number": "output012",
+      "start": 460.09999999999997,
+      "end": 464.3,
+      "text": " Okay, so finally, what I'm going to do is I'm actually just going to predict."
+    },
+    {
+      "number": "output012",
+      "start": 464.3,
+      "end": 469.4,
+      "text": " So I'm going to take this model, which we've called our least loss model."
+    },
+    {
+      "number": "output012",
+      "start": 470.3,
+      "end": 475.3,
+      "text": " I'm going to take this model and I'm going to predict X test on that."
+    },
+    {
+      "number": "output012",
+      "start": 476.3,
+      "end": 479.5,
+      "text": " And you'll see that it gives me some values that are really close to zero"
+    },
+    {
+      "number": "output012",
+      "start": 479.5,
+      "end": 481.0,
+      "text": " and some that are really close to one."
+    },
+    {
+      "number": "output012",
+      "start": 481.0,
+      "end": 483.2,
+      "text": " And that's because we have a sigmoid output."
+    },
+    {
+      "number": "output012",
+      "start": 483.2,
+      "end": 490.0,
+      "text": " So if I do this and what I can do is I can cast them."
+    },
+    {
+      "number": "output012",
+      "start": 490.7,
+      "end": 496.9,
+      "text": " So I'm going to say anything that's greater than 0.5 set that to one."
+    },
+    {
+      "number": "output012",
+      "start": 497.09999999999997,
+      "end": 500.7,
+      "text": " So if I actually, I think what happens if I do this?"
+    },
+    {
+      "number": "output012",
+      "start": 502.9,
+      "end": 503.5,
+      "text": " Oh, okay."
+    },
+    {
+      "number": "output012",
+      "start": 503.5,
+      "end": 506.59999999999997,
+      "text": " So I have to cast that as type int."
+    },
+    {
+      "number": "output012",
+      "start": 506.8,
+      "end": 511.9,
+      "text": " So now you'll see that it's ones and zeros and I'm actually going to transform"
+    },
+    {
+      "number": "output012",
+      "start": 511.9,
+      "end": 514.1999999999999,
+      "text": " this into a column as well."
+    },
+    {
+      "number": "output012",
+      "start": 514.5,
+      "end": 516.8,
+      "text": " So here I'm going to..."
+    },
+    {
+      "number": "output012",
+      "start": 519.0,
+      "end": 520.0,
+      "text": " Oh, oops."
+    },
+    {
+      "number": "output012",
+      "start": 520.6,
+      "end": 521.5,
+      "text": " I didn't mean to do that."
+    },
+    {
+      "number": "output012",
+      "start": 521.5,
+      "end": 521.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 521.8,
+      "end": 525.9,
+      "text": " No, I wanted to just reshape it to that."
+    },
+    {
+      "number": "output012",
+      "start": 525.9,
+      "end": 529.1,
+      "text": " So now it's one dimensional."
+    },
+    {
+      "number": "output012",
+      "start": 529.4,
+      "end": 529.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output012",
+      "start": 530.6999999999999,
+      "end": 537.1,
+      "text": " And using that, we can actually just rerun the classification report based"
+    },
+    {
+      "number": "output012",
+      "start": 537.1,
+      "end": 538.8,
+      "text": " on this neural net output."
+    },
+    {
+      "number": "output012",
+      "start": 539.8,
+      "end": 544.5999999999999,
+      "text": " And you'll see that, okay, the accuracy gives us 87%."
+    },
+    {
+      "number": "output012",
+      "start": 544.6999999999999,
+      "end": 550.3,
+      "text": " So it seems like what happened here is the precision on class zero."
+    },
+    {
+      "number": "output012",
+      "start": 550.3,
+      "end": 554.0999999999999,
+      "text": " So the Hadrons has increased a bit, but the recall decreased."
+    },
+    {
+      "number": "output012",
+      "start": 554.4,
+      "end": 557.3,
+      "text": " But the F1 score is still at a good 0.81."
+    },
+    {
+      "number": "output012",
+      "start": 557.3,
+      "end": 562.0999999999999,
+      "text": " And for the other class, it looked like the precision decreased a bit."
+    },
+    {
+      "number": "output012",
+      "start": 562.0999999999999,
+      "end": 564.8,
+      "text": " The recall increased for an overall F1 score."
+    },
+    {
+      "number": "output012",
+      "start": 565.0999999999999,
+      "end": 567.0,
+      "text": " That's also been increased."
+    },
+    {
+      "number": "output012",
+      "start": 568.0,
+      "end": 570.0,
+      "text": " I think I interpreted that properly."
+    },
+    {
+      "number": "output012",
+      "start": 570.3,
+      "end": 574.3,
+      "text": " I mean, we went through all this work and we got a model that performs actually"
+    },
+    {
+      "number": "output012",
+      "start": 574.3,
+      "end": 578.7,
+      "text": " very, very similarly to the SVM model that we had earlier."
+    },
+    {
+      "number": "output012",
+      "start": 579.7,
+      "end": 582.8,
+      "text": " And the whole point of this exercise was to demonstrate, okay, these are how"
+    },
+    {
+      "number": "output012",
+      "start": 582.8,
+      "end": 587.5,
+      "text": " you can define your models, but it's also to say, hey, maybe, you know,"
+    },
+    {
+      "number": "output012",
+      "start": 587.5,
+      "end": 590.1,
+      "text": " neural nets are very, very powerful, as you can tell."
+    },
+    {
+      "number": "output012",
+      "start": 591.0,
+      "end": 595.9,
+      "text": " But sometimes, you know, an SVM or some other model might actually be more"
+    },
+    {
+      "number": "output012",
+      "start": 595.9,
+      "end": 596.6,
+      "text": " appropriate."
+    },
+    {
+      "number": "output012",
+      "start": 597.0,
+      "end": 600.0,
+      "text": " But in this case, I guess it didn't really matter."
+    }
+  ],
+  "full_text": " 0 be nothing. Let's use 0.2 also to see what happens. You know, for the learning rate in 0.005, 0.001, and you know, maybe we want to throw on 0.1 in there as well. And then for the batch size, let's do 16, 32, 64 as well. Actually, and let's also throw in 128. Actually, let's get rid of 16. Sorry, throw in 128 in there. That should be 0.1. I'm going to record the model in history using this train model here. So we're going to do x train, y train. The number of nodes is going to be, you know, the number of nodes that we've defined here, drop out, prob, lr, batch size, and epochs. Okay. And then now we have both the model and the history. And what I'm going to do is again, I want to plot the loss for the history. I'm also going to plot the accuracy. Probably should have done them side by side. That probably would have been easier. Okay. So what I'm going to do is split up, split this up and that will be subplots. So now this is just saying, okay, I want one row and two columns in that row for my plots. Okay. So I'm going to plot on my axis one, the loss. Okay. I don't actually know this is going to work. Okay. We don't care about the grid. Yeah. Let's let's keep the grid. And then now my other. So now on here, I'm going to plot all the accuracies on the second plot. I might have to debug this a bit. We should be able to get rid of that. If we run this, we already have history saved as a variable in here. So if I just run it on this, okay, it has no attribute X label. I think it's because it's like set X label or something. Okay. Yeah. So it's it's set instead of just X label Y label. So let's see if that works. All right. Cool. And let's actually make this a bit larger. All right. So we can actually change the figure size and I'm going to set. Let's see what happens if I set that to. Oh, that's not the way I wanted it. Okay. So that looks reasonable. And that's just going to be my plot history function. So now I can plot them side by side. Here I'm going to plot the history and what I'm actually going to do is I. So here first, I'm going to print out all these parameters. So I'm going to print out. He's the F string to print out all of this stuff. So here I'm printing out how many nodes the dropout probability. The learning rate. And we already know how many you found. So I'm not going to bother with that. So once we plot this, let's actually also figure out what the what the validation losses on our validation set that we have that we created all the way back up here. All right. So remember, we created three data sets. Let's call our model and evaluate what the validation data with the validation data sets loss would be. And I actually want to record. Let's say I want to record whatever model has the least validation loss. So first, I'm going to initialize that to infinity so that, you know, any model will beat that score. So if I do float infinity, that will set that to infinity. And maybe I'll keep track of the parameters. Actually, it doesn't really matter. I'm just going to keep track of the model and I'm going to set that to none. So now down here, if the validation loss is ever less than the least validation loss, then I am going to simply come down here and say, hey, this validation or this least validation loss is now equal to the validation loss. And the least loss model is whatever this model is that just earned that validation loss. Okay. So we are actually just going to let this run. For a while and then we're going to get our least loss model after that. So let's just run. All right. And now we wait. Okay. All right. So we've finally finished training and you'll notice that, okay, down here, the loss actually gets to like 0.29. The accuracy is around 88%, which is pretty good. So you might be wondering, okay, why is this accuracy in this? Like these are both the validation. So this accuracy here is on the validation data set that we've defined at the beginning, right? And this one here, this is actually taking 20% of our tests, our training set every time during the training and saying, okay, how much of it do I get right now? You know, after this one step where I didn't train with any of that. So they're slightly different. And actually I realized later on that I probably, you know, probably what I should have done is over here when we were defining the model fit instead of the validation split, you can define the validation data and you can pass in the validation data. I don't know if this is the proper syntax, but that's probably what I should have done, but instead, you know, we'll just stick with what we have here. So you'll see at the end, you know, with the 64 nodes, it seems like this is our best performance, 64 nodes with a dropout of 0.2, a learning rate of 0.001 and a back size of 64. And it does seem like yes, the validation, you know, the fake validation, but the validation loss is decreasing and then the accuracy is increasing, which is a good sign. Okay, so finally, what I'm going to do is I'm actually just going to predict. So I'm going to take this model, which we've called our least loss model. I'm going to take this model and I'm going to predict X test on that. And you'll see that it gives me some values that are really close to zero and some that are really close to one. And that's because we have a sigmoid output. So if I do this and what I can do is I can cast them. So I'm going to say anything that's greater than 0.5 set that to one. So if I actually, I think what happens if I do this? Oh, okay. So I have to cast that as type int. So now you'll see that it's ones and zeros and I'm actually going to transform this into a column as well. So here I'm going to... Oh, oops. I didn't mean to do that. Okay. No, I wanted to just reshape it to that. So now it's one dimensional. Okay. And using that, we can actually just rerun the classification report based on this neural net output. And you'll see that, okay, the accuracy gives us 87%. So it seems like what happened here is the precision on class zero. So the Hadrons has increased a bit, but the recall decreased. But the F1 score is still at a good 0.81. And for the other class, it looked like the precision decreased a bit. The recall increased for an overall F1 score. That's also been increased. I think I interpreted that properly. I mean, we went through all this work and we got a model that performs actually very, very similarly to the SVM model that we had earlier. And the whole point of this exercise was to demonstrate, okay, these are how you can define your models, but it's also to say, hey, maybe, you know, neural nets are very, very powerful, as you can tell. But sometimes, you know, an SVM or some other model might actually be more appropriate. But in this case, I guess it didn't really matter."
+}

@@ -1,0 +1,641 @@
+{
+  "chunks": [
+    {
+      "number": "output001",
+      "start": 0.0,
+      "end": 10.52,
+      "text": " Whatever input we get, we have a corresponding output label in order to train models and to learn outputs of different new inputs that we might feed our model."
+    },
+    {
+      "number": "output001",
+      "start": 11.96,
+      "end": 20.400000000000002,
+      "text": " So for example, I might have these pictures. Okay, to a computer, all these pictures are our pixels. They're pixels with a certain color."
+    },
+    {
+      "number": "output001",
+      "start": 21.4,
+      "end": 31.4,
+      "text": " Now in supervised learning, all of these inputs have a label associated with them. This is the output that we might want the computer to be able to predict."
+    },
+    {
+      "number": "output001",
+      "start": 31.4,
+      "end": 39.4,
+      "text": " So for example, over here, this picture is a cat. This picture is a dog. And this picture is a lizard."
+    },
+    {
+      "number": "output001",
+      "start": 40.4,
+      "end": 50.4,
+      "text": " Now there's also unsupervised learning. And in unsupervised learning, we use unlabeled data to learn about patterns in the data."
+    },
+    {
+      "number": "output001",
+      "start": 51.4,
+      "end": 59.4,
+      "text": " So here are my input data points. Again, they're just images. They're just pixels."
+    },
+    {
+      "number": "output001",
+      "start": 60.4,
+      "end": 75.4,
+      "text": " Well, okay, let's say I have a bunch of these different pictures. And what I can do is I can feed all these to my computer and I might not, you know, my computer's not going to be able to say, oh, this is a cat, dog and lizard in terms of, you know, the output."
+    },
+    {
+      "number": "output001",
+      "start": 75.4,
+      "end": 84.4,
+      "text": " But it might be able to cluster all these pictures. It might say, hey, all of these have something in common. All of these have something in common."
+    },
+    {
+      "number": "output001",
+      "start": 84.4,
+      "end": 91.4,
+      "text": " And then these down here have something in common. That's finding some sort of structure in our unlabeled data."
+    },
+    {
+      "number": "output001",
+      "start": 93.4,
+      "end": 106.4,
+      "text": " And finally, we have reinforcement learning and reinforcement learning. Well, they usually there's an agent that is learning in some sort of interactive environment based on rewards and penalties."
+    },
+    {
+      "number": "output001",
+      "start": 107.4,
+      "end": 118.4,
+      "text": " So let's think of a dog. We can train our dog, but there's not necessarily, you know, any wrong or right output at any given moment, right?"
+    },
+    {
+      "number": "output001",
+      "start": 119.4,
+      "end": 131.4,
+      "text": " Well, let's pretend that dog is a computer. Essentially, what we're doing is we're giving rewards to our computer and telling our computer, hey, this is probably something good that you want to keep doing."
+    },
+    {
+      "number": "output001",
+      "start": 131.4,
+      "end": 143.4,
+      "text": " Well, computer agent terminology. But in this class today, we'll be focusing on supervised learning and unsupervised learning and learning different models for each of those."
+    },
+    {
+      "number": "output001",
+      "start": 145.4,
+      "end": 149.4,
+      "text": " All right, so let's talk about supervised learning first."
+    },
+    {
+      "number": "output001",
+      "start": 150.4,
+      "end": 153.4,
+      "text": " So this is kind of what a machine learning model looks like."
+    },
+    {
+      "number": "output001",
+      "start": 153.4,
+      "end": 161.4,
+      "text": " You have a bunch of inputs that are going into some model, and then the model is spitting out an output, which is our prediction."
+    },
+    {
+      "number": "output001",
+      "start": 162.4,
+      "end": 166.4,
+      "text": " So all these inputs, this is what we call the feature vector."
+    },
+    {
+      "number": "output001",
+      "start": 167.4,
+      "end": 175.4,
+      "text": " Now there are different types of features that we can have. We might have qualitative features and qualitative means categorical data."
+    },
+    {
+      "number": "output001",
+      "start": 176.4,
+      "end": 179.4,
+      "text": " There's either a finite number of categories or groups."
+    },
+    {
+      "number": "output001",
+      "start": 179.4,
+      "end": 183.4,
+      "text": " So one example of a qualitative feature might be gender."
+    },
+    {
+      "number": "output001",
+      "start": 184.4,
+      "end": 190.4,
+      "text": " And in this case, there's only two here. It's for the sake of the example. I know this might be a little bit outdated."
+    },
+    {
+      "number": "output001",
+      "start": 191.4,
+      "end": 198.4,
+      "text": " Here we have a girl and a boy. There are two genders. There are two different categories. That's a piece of qualitative data."
+    },
+    {
+      "number": "output001",
+      "start": 199.4,
+      "end": 207.4,
+      "text": " Another example might be, okay, we have, you know, a bunch of different nationalities, maybe a nationality or a nation or a location."
+    },
+    {
+      "number": "output001",
+      "start": 208.4,
+      "end": 211.4,
+      "text": " That might also be an example of categorical data."
+    },
+    {
+      "number": "output001",
+      "start": 212.4,
+      "end": 215.4,
+      "text": " Now in both of these, there's no inherent order."
+    },
+    {
+      "number": "output001",
+      "start": 216.4,
+      "end": 224.4,
+      "text": " It's not like, you know, we can rate us one and France to Japan three, etc."
+    },
+    {
+      "number": "output001",
+      "start": 224.4,
+      "end": 232.4,
+      "text": " Right. There's not really any inherent order built into either of these categorical data sets."
+    },
+    {
+      "number": "output001",
+      "start": 233.4,
+      "end": 234.4,
+      "text": " That's why we call this nominal data."
+    },
+    {
+      "number": "output001",
+      "start": 236.4,
+      "end": 244.4,
+      "text": " Now for nominal data, the way that we want to feed it into our computer is using something called one hot encoding."
+    },
+    {
+      "number": "output001",
+      "start": 245.4,
+      "end": 252.4,
+      "text": " So let's say that, you know, I have a data set, some of the items in our data, some of the inputs might be from the US."
+    },
+    {
+      "number": "output001",
+      "start": 252.4,
+      "end": 255.4,
+      "text": " Some might be from India, then Canada, then France."
+    },
+    {
+      "number": "output001",
+      "start": 256.4,
+      "end": 261.4,
+      "text": " Now how do we get our computer to recognize that we have to do something called one hot encoding."
+    },
+    {
+      "number": "output001",
+      "start": 262.4,
+      "end": 267.4,
+      "text": " And basically one hot encoding is saying, okay, well, if it matches some category, make that a one."
+    },
+    {
+      "number": "output001",
+      "start": 268.4,
+      "end": 269.4,
+      "text": " And if it doesn't just make that a zero."
+    },
+    {
+      "number": "output001",
+      "start": 270.4,
+      "end": 277.4,
+      "text": " So for example, if your input were from the US, you would, you might have one zero zero zero."
+    },
+    {
+      "number": "output001",
+      "start": 278.4,
+      "end": 282.4,
+      "text": " India, you know, zero one zero zero Canada."
+    },
+    {
+      "number": "output001",
+      "start": 283.4,
+      "end": 287.4,
+      "text": " Okay. Well, the item representing Canada is one and then France, the item representing France is one."
+    },
+    {
+      "number": "output001",
+      "start": 288.4,
+      "end": 290.4,
+      "text": " And then you can see that the rest are zeros."
+    },
+    {
+      "number": "output001",
+      "start": 291.4,
+      "end": 292.4,
+      "text": " That's one hot encoding."
+    },
+    {
+      "number": "output001",
+      "start": 294.4,
+      "end": 298.4,
+      "text": " Now there are also a different type of qualitative feature."
+    },
+    {
+      "number": "output001",
+      "start": 299.4,
+      "end": 301.4,
+      "text": " So here on the left, there are different age groups."
+    },
+    {
+      "number": "output001",
+      "start": 301.4,
+      "end": 310.4,
+      "text": " There's babies, toddlers, teenagers, young adults, adults and so on."
+    },
+    {
+      "number": "output001",
+      "start": 311.4,
+      "end": 314.4,
+      "text": " Right. And on the right hand side, we might have different ratings."
+    },
+    {
+      "number": "output001",
+      "start": 315.4,
+      "end": 319.4,
+      "text": " So maybe bad, not so good, mediocre, good."
+    },
+    {
+      "number": "output001",
+      "start": 320.4,
+      "end": 321.4,
+      "text": " And then like great."
+    },
+    {
+      "number": "output001",
+      "start": 322.4,
+      "end": 328.4,
+      "text": " Now these are known as ordinal pieces of data because they have some sort of inherent order."
+    },
+    {
+      "number": "output001",
+      "start": 328.4,
+      "end": 329.4,
+      "text": " Right."
+    },
+    {
+      "number": "output001",
+      "start": 330.4,
+      "end": 335.4,
+      "text": " Like being a toddler is a lot closer to being a baby than being an elderly person."
+    },
+    {
+      "number": "output001",
+      "start": 336.4,
+      "end": 337.4,
+      "text": " Right."
+    },
+    {
+      "number": "output001",
+      "start": 338.4,
+      "end": 340.4,
+      "text": " Or good is closer to great than it is to really bad."
+    },
+    {
+      "number": "output001",
+      "start": 341.4,
+      "end": 344.4,
+      "text": " So these have some sort of inherent ordering system."
+    },
+    {
+      "number": "output001",
+      "start": 345.4,
+      "end": 350.4,
+      "text": " And so for these types of data sets, we can actually just mark them from, you know, one to five,"
+    },
+    {
+      "number": "output001",
+      "start": 351.4,
+      "end": 354.4,
+      "text": " or we can just say, Hey, for each of these, let's give it a number."
+    },
+    {
+      "number": "output001",
+      "start": 354.4,
+      "end": 363.4,
+      "text": " And this makes sense because like, for example, the thing that I just said, how good is closer to great than good is close to not good at all."
+    },
+    {
+      "number": "output001",
+      "start": 364.4,
+      "end": 366.4,
+      "text": " Well, four is closer to five than four is close to one."
+    },
+    {
+      "number": "output001",
+      "start": 367.4,
+      "end": 370.4,
+      "text": " So this actually kind of makes sense and it'll make sense for the computer as well."
+    },
+    {
+      "number": "output001",
+      "start": 372.4,
+      "end": 373.4,
+      "text": " All right."
+    },
+    {
+      "number": "output001",
+      "start": 374.4,
+      "end": 380.4,
+      "text": " There are also quantitative pieces of data and quantitative pieces of data are numerically good."
+    },
+    {
+      "number": "output001",
+      "start": 380.4,
+      "end": 385.4,
+      "text": " Pieces of data and quantitative pieces of data are numerical valued pieces of data."
+    },
+    {
+      "number": "output001",
+      "start": 386.4,
+      "end": 393.4,
+      "text": " So this could be discrete, which means, you know, they might be integers or it could be continuous, which means all real numbers."
+    },
+    {
+      "number": "output001",
+      "start": 394.4,
+      "end": 399.4,
+      "text": " So for example, the length of something is a quantitative piece of data."
+    },
+    {
+      "number": "output001",
+      "start": 400.4,
+      "end": 401.4,
+      "text": " It's a quantitative feature."
+    },
+    {
+      "number": "output001",
+      "start": 402.4,
+      "end": 404.4,
+      "text": " The temperature of something is a quantitative feature."
+    },
+    {
+      "number": "output001",
+      "start": 404.4,
+      "end": 413.4,
+      "text": " And then maybe how many Easter eggs I collected in my basket, this Easter egg hunt, that is an example of discrete quantitative feature."
+    },
+    {
+      "number": "output001",
+      "start": 414.4,
+      "end": 415.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output001",
+      "start": 416.4,
+      "end": 418.4,
+      "text": " So these are continuous and this over here is discrete."
+    },
+    {
+      "number": "output001",
+      "start": 419.4,
+      "end": 424.4,
+      "text": " So those are the things that go into our feature vector."
+    },
+    {
+      "number": "output001",
+      "start": 425.4,
+      "end": 433.4,
+      "text": " Those are our features that we're feeding this model because our computers are really, really good at understanding math, right?"
+    },
+    {
+      "number": "output001",
+      "start": 434.4,
+      "end": 435.4,
+      "text": " At understanding numbers."
+    },
+    {
+      "number": "output001",
+      "start": 436.4,
+      "end": 440.4,
+      "text": " They're not so good at understanding things that humans might be able to understand."
+    },
+    {
+      "number": "output001",
+      "start": 442.4,
+      "end": 446.4,
+      "text": " Well, what are the types of predictions that our model can output?"
+    },
+    {
+      "number": "output001",
+      "start": 448.4,
+      "end": 452.4,
+      "text": " So in supervised learning, there are some different tasks."
+    },
+    {
+      "number": "output001",
+      "start": 453.4,
+      "end": 458.4,
+      "text": " There's one classification and basically classification just saying, okay, predict discrete classes."
+    },
+    {
+      "number": "output001",
+      "start": 459.4,
+      "end": 462.4,
+      "text": " And that might mean, you know, this is a hot dog."
+    },
+    {
+      "number": "output001",
+      "start": 462.4,
+      "end": 465.4,
+      "text": " This is a pizza and this is ice cream."
+    },
+    {
+      "number": "output001",
+      "start": 466.4,
+      "end": 467.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output001",
+      "start": 467.4,
+      "end": 474.4,
+      "text": " So there are three distinct classes and any other pictures of hot dogs, pizza or ice cream, I can put under these labels."
+    },
+    {
+      "number": "output001",
+      "start": 475.4,
+      "end": 476.4,
+      "text": " Hot dog, pizza, ice cream."
+    },
+    {
+      "number": "output001",
+      "start": 477.4,
+      "end": 486.4,
+      "text": " This is something known as multi-class classification, but there's also binary classification and binary classification."
+    },
+    {
+      "number": "output001",
+      "start": 486.4,
+      "end": 489.4,
+      "text": " You might have hot dog or not hot dog."
+    },
+    {
+      "number": "output001",
+      "start": 489.4,
+      "end": 496.4,
+      "text": " So there's only two categories that you're working with something that is something and something that's isn't binary classification."
+    },
+    {
+      "number": "output001",
+      "start": 497.4,
+      "end": 498.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output001",
+      "start": 498.4,
+      "end": 499.4,
+      "text": " So yeah, other examples."
+    },
+    {
+      "number": "output001",
+      "start": 500.4,
+      "end": 505.4,
+      "text": " So if something has positive or negative sentiment, that's binary classification."
+    },
+    {
+      "number": "output001",
+      "start": 505.4,
+      "end": 508.4,
+      "text": " Maybe you're predicting your pictures of their cats or dogs."
+    },
+    {
+      "number": "output001",
+      "start": 509.4,
+      "end": 510.4,
+      "text": " That's binary classification."
+    },
+    {
+      "number": "output001",
+      "start": 511.4,
+      "end": 517.4,
+      "text": " Maybe, you know, you are writing an email filter and you're trying to figure out if an email spam or not spam."
+    },
+    {
+      "number": "output001",
+      "start": 518.4,
+      "end": 520.4,
+      "text": " So that's also binary classification."
+    },
+    {
+      "number": "output001",
+      "start": 521.4,
+      "end": 527.4,
+      "text": " Now for multi-class classification, you might have, you know, cat, dog, lizard, dolphin, shark, rabbit, etc."
+    },
+    {
+      "number": "output001",
+      "start": 528.4,
+      "end": 532.4,
+      "text": " We might have different types of fruits like orange, apple, pear, etc."
+    },
+    {
+      "number": "output001",
+      "start": 533.4,
+      "end": 538.4,
+      "text": " And then maybe different plant species, but multi-class classification just means more than two."
+    },
+    {
+      "number": "output001",
+      "start": 539.4,
+      "end": 540.4,
+      "text": " Okay."
+    },
+    {
+      "number": "output001",
+      "start": 540.4,
+      "end": 542.4,
+      "text": " And binary means we're predicting between two things."
+    },
+    {
+      "number": "output001",
+      "start": 543.4,
+      "end": 547.4,
+      "text": " There's also something called regression when we talk about supervised learning."
+    },
+    {
+      "number": "output001",
+      "start": 548.4,
+      "end": 551.4,
+      "text": " And this just means we're trying to predict continuous values."
+    },
+    {
+      "number": "output001",
+      "start": 552.4,
+      "end": 559.4,
+      "text": " So instead of just trying to predict different categories, we're trying to come up with a number that, you know, is on some sort of scale."
+    },
+    {
+      "number": "output001",
+      "start": 560.4,
+      "end": 561.4,
+      "text": " So some examples."
+    },
+    {
+      "number": "output001",
+      "start": 562.4,
+      "end": 570.4,
+      "text": " So some examples might be the price of Ethereum tomorrow, or it might be, okay, what is going to be the temperature?"
+    },
+    {
+      "number": "output001",
+      "start": 571.4,
+      "end": 574.4,
+      "text": " Or it might be what is the price of this house?"
+    },
+    {
+      "number": "output001",
+      "start": 575.4,
+      "end": 576.4,
+      "text": " Right."
+    },
+    {
+      "number": "output001",
+      "start": 576.4,
+      "end": 578.4,
+      "text": " So these things don't really fit into discrete classes."
+    },
+    {
+      "number": "output001",
+      "start": 579.4,
+      "end": 586.4,
+      "text": " We're trying to predict a number that's as close to the true value as possible using different features of our data set."
+    },
+    {
+      "number": "output001",
+      "start": 588.4,
+      "end": 592.4,
+      "text": " So that's exactly what our model looks like in supervised learning."
+    },
+    {
+      "number": "output001",
+      "start": 593.4,
+      "end": 595.4,
+      "text": " Now let's talk about the model itself."
+    },
+    {
+      "number": "output001",
+      "start": 596.4,
+      "end": 598.4,
+      "text": " How do we make this model learn?"
+    },
+    {
+      "number": "output001",
+      "start": 598.4,
+      "end": 599.4,
+      "text": " Yeah."
+    }
+  ],
+  "full_text": " Whatever input we get, we have a corresponding output label in order to train models and to learn outputs of different new inputs that we might feed our model. So for example, I might have these pictures. Okay, to a computer, all these pictures are our pixels. They're pixels with a certain color. Now in supervised learning, all of these inputs have a label associated with them. This is the output that we might want the computer to be able to predict. So for example, over here, this picture is a cat. This picture is a dog. And this picture is a lizard. Now there's also unsupervised learning. And in unsupervised learning, we use unlabeled data to learn about patterns in the data. So here are my input data points. Again, they're just images. They're just pixels. Well, okay, let's say I have a bunch of these different pictures. And what I can do is I can feed all these to my computer and I might not, you know, my computer's not going to be able to say, oh, this is a cat, dog and lizard in terms of, you know, the output. But it might be able to cluster all these pictures. It might say, hey, all of these have something in common. All of these have something in common. And then these down here have something in common. That's finding some sort of structure in our unlabeled data. And finally, we have reinforcement learning and reinforcement learning. Well, they usually there's an agent that is learning in some sort of interactive environment based on rewards and penalties. So let's think of a dog. We can train our dog, but there's not necessarily, you know, any wrong or right output at any given moment, right? Well, let's pretend that dog is a computer. Essentially, what we're doing is we're giving rewards to our computer and telling our computer, hey, this is probably something good that you want to keep doing. Well, computer agent terminology. But in this class today, we'll be focusing on supervised learning and unsupervised learning and learning different models for each of those. All right, so let's talk about supervised learning first. So this is kind of what a machine learning model looks like. You have a bunch of inputs that are going into some model, and then the model is spitting out an output, which is our prediction. So all these inputs, this is what we call the feature vector. Now there are different types of features that we can have. We might have qualitative features and qualitative means categorical data. There's either a finite number of categories or groups. So one example of a qualitative feature might be gender. And in this case, there's only two here. It's for the sake of the example. I know this might be a little bit outdated. Here we have a girl and a boy. There are two genders. There are two different categories. That's a piece of qualitative data. Another example might be, okay, we have, you know, a bunch of different nationalities, maybe a nationality or a nation or a location. That might also be an example of categorical data. Now in both of these, there's no inherent order. It's not like, you know, we can rate us one and France to Japan three, etc. Right. There's not really any inherent order built into either of these categorical data sets. That's why we call this nominal data. Now for nominal data, the way that we want to feed it into our computer is using something called one hot encoding. So let's say that, you know, I have a data set, some of the items in our data, some of the inputs might be from the US. Some might be from India, then Canada, then France. Now how do we get our computer to recognize that we have to do something called one hot encoding. And basically one hot encoding is saying, okay, well, if it matches some category, make that a one. And if it doesn't just make that a zero. So for example, if your input were from the US, you would, you might have one zero zero zero. India, you know, zero one zero zero Canada. Okay. Well, the item representing Canada is one and then France, the item representing France is one. And then you can see that the rest are zeros. That's one hot encoding. Now there are also a different type of qualitative feature. So here on the left, there are different age groups. There's babies, toddlers, teenagers, young adults, adults and so on. Right. And on the right hand side, we might have different ratings. So maybe bad, not so good, mediocre, good. And then like great. Now these are known as ordinal pieces of data because they have some sort of inherent order. Right. Like being a toddler is a lot closer to being a baby than being an elderly person. Right. Or good is closer to great than it is to really bad. So these have some sort of inherent ordering system. And so for these types of data sets, we can actually just mark them from, you know, one to five, or we can just say, Hey, for each of these, let's give it a number. And this makes sense because like, for example, the thing that I just said, how good is closer to great than good is close to not good at all. Well, four is closer to five than four is close to one. So this actually kind of makes sense and it'll make sense for the computer as well. All right. There are also quantitative pieces of data and quantitative pieces of data are numerically good. Pieces of data and quantitative pieces of data are numerical valued pieces of data. So this could be discrete, which means, you know, they might be integers or it could be continuous, which means all real numbers. So for example, the length of something is a quantitative piece of data. It's a quantitative feature. The temperature of something is a quantitative feature. And then maybe how many Easter eggs I collected in my basket, this Easter egg hunt, that is an example of discrete quantitative feature. Okay. So these are continuous and this over here is discrete. So those are the things that go into our feature vector. Those are our features that we're feeding this model because our computers are really, really good at understanding math, right? At understanding numbers. They're not so good at understanding things that humans might be able to understand. Well, what are the types of predictions that our model can output? So in supervised learning, there are some different tasks. There's one classification and basically classification just saying, okay, predict discrete classes. And that might mean, you know, this is a hot dog. This is a pizza and this is ice cream. Okay. So there are three distinct classes and any other pictures of hot dogs, pizza or ice cream, I can put under these labels. Hot dog, pizza, ice cream. This is something known as multi-class classification, but there's also binary classification and binary classification. You might have hot dog or not hot dog. So there's only two categories that you're working with something that is something and something that's isn't binary classification. Okay. So yeah, other examples. So if something has positive or negative sentiment, that's binary classification. Maybe you're predicting your pictures of their cats or dogs. That's binary classification. Maybe, you know, you are writing an email filter and you're trying to figure out if an email spam or not spam. So that's also binary classification. Now for multi-class classification, you might have, you know, cat, dog, lizard, dolphin, shark, rabbit, etc. We might have different types of fruits like orange, apple, pear, etc. And then maybe different plant species, but multi-class classification just means more than two. Okay. And binary means we're predicting between two things. There's also something called regression when we talk about supervised learning. And this just means we're trying to predict continuous values. So instead of just trying to predict different categories, we're trying to come up with a number that, you know, is on some sort of scale. So some examples. So some examples might be the price of Ethereum tomorrow, or it might be, okay, what is going to be the temperature? Or it might be what is the price of this house? Right. So these things don't really fit into discrete classes. We're trying to predict a number that's as close to the true value as possible using different features of our data set. So that's exactly what our model looks like in supervised learning. Now let's talk about the model itself. How do we make this model learn? Yeah."
+}

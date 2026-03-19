@@ -1,0 +1,809 @@
+{
+  "chunks": [
+    {
+      "number": "output019",
+      "start": 0.0,
+      "end": 7.92,
+      "text": " Or actually, let's plot."
+    },
+    {
+      "number": "output019",
+      "start": 7.92,
+      "end": 11.64,
+      "text": " Let's just make this predictions."
+    },
+    {
+      "number": "output019",
+      "start": 11.64,
+      "end": 16.8,
+      "text": " And then at the end, I'm going to plot."
+    },
+    {
+      "number": "output019",
+      "start": 16.8,
+      "end": 23.32,
+      "text": " Oh, let's set some limits."
+    },
+    {
+      "number": "output019",
+      "start": 23.32,
+      "end": 28.8,
+      "text": " Because I think that's like approximately the max number of bikes."
+    },
+    {
+      "number": "output019",
+      "start": 28.8,
+      "end": 36.44,
+      "text": " So I'm going to set my X limit to this and my Y limit to this."
+    },
+    {
+      "number": "output019",
+      "start": 36.44,
+      "end": 41.36,
+      "text": " So here I'm going to pass that in here too."
+    },
+    {
+      "number": "output019",
+      "start": 41.36,
+      "end": 50.2,
+      "text": " And all right, this is what we actually get for our linear regressor."
+    },
+    {
+      "number": "output019",
+      "start": 50.2,
+      "end": 54.96,
+      "text": " You see that actually they align quite well, I mean, to some extent."
+    },
+    {
+      "number": "output019",
+      "start": 54.96,
+      "end": 57.120000000000005,
+      "text": " So 2000 is probably too much."
+    },
+    {
+      "number": "output019",
+      "start": 57.32,
+      "end": 64.12,
+      "text": " 2500, I mean, looks like maybe like 1800 would be enough here for our limits."
+    },
+    {
+      "number": "output019",
+      "start": 66.75999999999999,
+      "end": 72.28,
+      "text": " And I'm actually going to label something else, the neural net predictions."
+    },
+    {
+      "number": "output019",
+      "start": 75.92,
+      "end": 78.56,
+      "text": " Let's add a legend."
+    },
+    {
+      "number": "output019",
+      "start": 78.56,
+      "end": 86.96,
+      "text": " So you can see that our neural net for the larger values, it seems like it's a little bit more spread out."
+    },
+    {
+      "number": "output019",
+      "start": 87.12,
+      "end": 92.68,
+      "text": " And it seems like we tend to underestimate a little bit down here in this area."
+    },
+    {
+      "number": "output019",
+      "start": 96.88000000000001,
+      "end": 99.60000000000001,
+      "text": " And for some reason, these are way off as well."
+    },
+    {
+      "number": "output019",
+      "start": 100.92,
+      "end": 105.44,
+      "text": " But yeah, so we've basically used a linear regressor and a neural net."
+    },
+    {
+      "number": "output019",
+      "start": 105.44,
+      "end": 111.92,
+      "text": " Honestly, there are sometimes where a neural net is more appropriate and a linear regressor is more appropriate."
+    },
+    {
+      "number": "output019",
+      "start": 111.92,
+      "end": 116.72,
+      "text": " I think that it just comes with time and trying to figure out, you know,"
+    },
+    {
+      "number": "output019",
+      "start": 116.72,
+      "end": 119.84,
+      "text": " and just literally seeing like, hey, what works better like here,"
+    },
+    {
+      "number": "output019",
+      "start": 119.84,
+      "end": 124.16,
+      "text": " a linear, a multiple linear regressor might actually work better than a neural net."
+    },
+    {
+      "number": "output019",
+      "start": 124.16,
+      "end": 127.44,
+      "text": " But for example, with the one dimensional case,"
+    },
+    {
+      "number": "output019",
+      "start": 127.44,
+      "end": 131.32,
+      "text": " a linear regressor would never be able to see this curve."
+    },
+    {
+      "number": "output019",
+      "start": 131.32,
+      "end": 133.28,
+      "text": " Okay."
+    },
+    {
+      "number": "output019",
+      "start": 133.28,
+      "end": 137.92,
+      "text": " I mean, I'm not saying this is a great model either, but I'm just saying like,"
+    },
+    {
+      "number": "output019",
+      "start": 137.92,
+      "end": 145.44,
+      "text": " hey, you know, sometimes it might be more appropriate to use something that's not linear."
+    },
+    {
+      "number": "output019",
+      "start": 145.44,
+      "end": 149.92,
+      "text": " So yeah, I will leave regression at that."
+    },
+    {
+      "number": "output019",
+      "start": 149.92,
+      "end": 153.12,
+      "text": " Okay. So we just talked about supervised learning."
+    },
+    {
+      "number": "output019",
+      "start": 153.12,
+      "end": 155.6,
+      "text": " And in supervised learning, we have data."
+    },
+    {
+      "number": "output019",
+      "start": 155.6,
+      "end": 159.44,
+      "text": " We have some, a bunch of features and for a bunch of different samples."
+    },
+    {
+      "number": "output019",
+      "start": 159.44,
+      "end": 161.84,
+      "text": " But each of those samples has some sort of label on it,"
+    },
+    {
+      "number": "output019",
+      "start": 161.84,
+      "end": 166.07999999999998,
+      "text": " whether that's a number, a category, a class, et cetera."
+    },
+    {
+      "number": "output019",
+      "start": 166.07999999999998,
+      "end": 174.07999999999998,
+      "text": " Right. We were able to use that label in order to try to predict new labels of other points that we haven't seen yet."
+    },
+    {
+      "number": "output019",
+      "start": 174.08,
+      "end": 178.0,
+      "text": " Well, now let's move on to unsupervised learning."
+    },
+    {
+      "number": "output019",
+      "start": 178.0,
+      "end": 183.04000000000002,
+      "text": " So with unsupervised learning, we have a bunch of unlabeled data."
+    },
+    {
+      "number": "output019",
+      "start": 183.04000000000002,
+      "end": 184.56,
+      "text": " And what can we do with that?"
+    },
+    {
+      "number": "output019",
+      "start": 184.56,
+      "end": 189.76000000000002,
+      "text": " You know, can we learn anything from this data?"
+    },
+    {
+      "number": "output019",
+      "start": 189.76000000000002,
+      "end": 194.08,
+      "text": " So the first algorithm that we're going to discuss is known as K-means clustering."
+    },
+    {
+      "number": "output019",
+      "start": 194.08,
+      "end": 202.72000000000003,
+      "text": " What K-means clustering is trying to do is it's trying to compute K clusters from the data."
+    },
+    {
+      "number": "output019",
+      "start": 205.04000000000002,
+      "end": 211.60000000000002,
+      "text": " So in this example below, I have a bunch of scattered points and you'll see that this is"
+    },
+    {
+      "number": "output019",
+      "start": 212.4,
+      "end": 217.92000000000002,
+      "text": " X0 and X1 on the two axes, which means I'm actually plotting two different features,"
+    },
+    {
+      "number": "output019",
+      "start": 218.56,
+      "end": 222.72000000000003,
+      "text": " right, of each point, but we don't know what the Y label is for those points."
+    },
+    {
+      "number": "output019",
+      "start": 223.76000000000002,
+      "end": 227.44,
+      "text": " And now just looking at these scattered points,"
+    },
+    {
+      "number": "output019",
+      "start": 228.4,
+      "end": 232.24,
+      "text": " we can kind of see how there are different clusters in the data set, right?"
+    },
+    {
+      "number": "output019",
+      "start": 233.04000000000002,
+      "end": 236.64000000000001,
+      "text": " So depending on what we pick for K, we might have different clusters."
+    },
+    {
+      "number": "output019",
+      "start": 238.56,
+      "end": 241.52,
+      "text": " Let's say K equals two, right?"
+    },
+    {
+      "number": "output019",
+      "start": 241.52,
+      "end": 244.64000000000001,
+      "text": " Then we might pick, okay, this seems like it could be one cluster,"
+    },
+    {
+      "number": "output019",
+      "start": 244.64000000000001,
+      "end": 246.72,
+      "text": " but this here is also another cluster."
+    },
+    {
+      "number": "output019",
+      "start": 246.72,
+      "end": 248.56,
+      "text": " So those might be our two different clusters."
+    },
+    {
+      "number": "output019",
+      "start": 250.0,
+      "end": 256.08,
+      "text": " If we have K equals three, for example, then, okay, this seems like it could be a cluster."
+    },
+    {
+      "number": "output019",
+      "start": 256.96000000000004,
+      "end": 260.72,
+      "text": " This seems like it could be a cluster and maybe this could be a cluster, right?"
+    },
+    {
+      "number": "output019",
+      "start": 260.72,
+      "end": 263.68,
+      "text": " So we could have three different clusters in the data set."
+    },
+    {
+      "number": "output019",
+      "start": 265.28000000000003,
+      "end": 270.56,
+      "text": " Now this K here is predefined, if I can spell that correctly,"
+    },
+    {
+      "number": "output019",
+      "start": 272.32000000000005,
+      "end": 274.48,
+      "text": " by the person who's running the model."
+    },
+    {
+      "number": "output019",
+      "start": 274.48,
+      "end": 276.24,
+      "text": " So that would be you."
+    },
+    {
+      "number": "output019",
+      "start": 278.64000000000004,
+      "end": 283.84000000000003,
+      "text": " All right, and let's discuss how, you know, the computer actually goes through and computes"
+    },
+    {
+      "number": "output019",
+      "start": 284.48,
+      "end": 285.52000000000004,
+      "text": " the K clusters."
+    },
+    {
+      "number": "output019",
+      "start": 287.20000000000005,
+      "end": 289.20000000000005,
+      "text": " So I'm going to write those steps down here."
+    },
+    {
+      "number": "output019",
+      "start": 291.44000000000005,
+      "end": 298.40000000000003,
+      "text": " Now, the first step that happens is we actually choose, well, the computer,"
+    },
+    {
+      "number": "output019",
+      "start": 299.12,
+      "end": 305.92,
+      "text": " chooses three random points on this plot to be the centroids."
+    },
+    {
+      "number": "output019",
+      "start": 308.40000000000003,
+      "end": 311.20000000000005,
+      "text": " And by centroid, I just mean the center of the clusters."
+    },
+    {
+      "number": "output019",
+      "start": 311.76000000000005,
+      "end": 312.26000000000005,
+      "text": " Okay."
+    },
+    {
+      "number": "output019",
+      "start": 313.20000000000005,
+      "end": 316.0,
+      "text": " So three random points, let's say we're doing K equals three."
+    },
+    {
+      "number": "output019",
+      "start": 316.0,
+      "end": 319.84000000000003,
+      "text": " So we're choosing three random points to be the centroids of the three clusters."
+    },
+    {
+      "number": "output019",
+      "start": 319.84,
+      "end": 322.15999999999997,
+      "text": " If it were two, we'd be choosing two random points."
+    },
+    {
+      "number": "output019",
+      "start": 322.88,
+      "end": 323.2,
+      "text": " Okay."
+    },
+    {
+      "number": "output019",
+      "start": 324.32,
+      "end": 327.59999999999997,
+      "text": " So maybe the three random points I'm choosing might be here,"
+    },
+    {
+      "number": "output019",
+      "start": 329.76,
+      "end": 333.59999999999997,
+      "text": " here, and here."
+    },
+    {
+      "number": "output019",
+      "start": 335.28,
+      "end": 335.67999999999995,
+      "text": " All right."
+    },
+    {
+      "number": "output019",
+      "start": 336.71999999999997,
+      "end": 338.64,
+      "text": " So we have three different points."
+    },
+    {
+      "number": "output019",
+      "start": 339.59999999999997,
+      "end": 341.67999999999995,
+      "text": " And the second thing that we do"
+    },
+    {
+      "number": "output019",
+      "start": 344.32,
+      "end": 345.91999999999996,
+      "text": " is we actually calculate"
+    },
+    {
+      "number": "output019",
+      "start": 345.92,
+      "end": 353.44,
+      "text": " the distance for each point to those centroids."
+    },
+    {
+      "number": "output019",
+      "start": 355.36,
+      "end": 358.64000000000004,
+      "text": " So between all the points and the centroid."
+    },
+    {
+      "number": "output019",
+      "start": 361.36,
+      "end": 365.20000000000005,
+      "text": " So basically I'm saying, all right, this is this distance, this is this distance,"
+    },
+    {
+      "number": "output019",
+      "start": 365.20000000000005,
+      "end": 366.32,
+      "text": " this is this distance."
+    },
+    {
+      "number": "output019",
+      "start": 367.52000000000004,
+      "end": 371.36,
+      "text": " All of these distances, I'm computing between, oops, not those two,"
+    },
+    {
+      "number": "output019",
+      "start": 372.08000000000004,
+      "end": 374.08000000000004,
+      "text": " between the points, not the centroids themselves."
+    },
+    {
+      "number": "output019",
+      "start": 374.64,
+      "end": 378.71999999999997,
+      "text": " So I'm computing the distances for all of these plots to each of the centroids."
+    },
+    {
+      "number": "output019",
+      "start": 380.0,
+      "end": 380.5,
+      "text": " Okay."
+    },
+    {
+      "number": "output019",
+      "start": 381.28,
+      "end": 390.56,
+      "text": " And that comes with also assigning those points to the closest centroid."
+    },
+    {
+      "number": "output019",
+      "start": 394.79999999999995,
+      "end": 396.0,
+      "text": " What do I mean by that?"
+    },
+    {
+      "number": "output019",
+      "start": 397.44,
+      "end": 401.12,
+      "text": " So let's take this point here, for example."
+    },
+    {
+      "number": "output019",
+      "start": 401.12,
+      "end": 404.96,
+      "text": " So I'm computing this distance, this distance, and this distance."
+    },
+    {
+      "number": "output019",
+      "start": 404.96,
+      "end": 407.6,
+      "text": " And I'm saying, okay, it seems like the red one is the closest."
+    },
+    {
+      "number": "output019",
+      "start": 408.16,
+      "end": 412.4,
+      "text": " So I'm actually going to put this into the red centroid."
+    },
+    {
+      "number": "output019",
+      "start": 413.04,
+      "end": 415.44,
+      "text": " So if I do that for all of these points,"
+    },
+    {
+      "number": "output019",
+      "start": 419.84000000000003,
+      "end": 423.2,
+      "text": " this one seems slightly closer to red, and this one seems slightly closer to red."
+    },
+    {
+      "number": "output019",
+      "start": 424.0,
+      "end": 424.32,
+      "text": " Right."
+    },
+    {
+      "number": "output019",
+      "start": 425.44,
+      "end": 430.8,
+      "text": " Now for the blue, I actually wouldn't put any blue ones in here,"
+    },
+    {
+      "number": "output019",
+      "start": 430.88,
+      "end": 435.36,
+      "text": " but we would probably actually, that first one is closer to red."
+    },
+    {
+      "number": "output019",
+      "start": 437.84000000000003,
+      "end": 442.16,
+      "text": " And now it seems like the rest of them are probably closer to green."
+    },
+    {
+      "number": "output019",
+      "start": 443.28000000000003,
+      "end": 448.08000000000004,
+      "text": " So let's just put all of these into green here, like that."
+    },
+    {
+      "number": "output019",
+      "start": 449.28000000000003,
+      "end": 450.8,
+      "text": " And cool."
+    },
+    {
+      "number": "output019",
+      "start": 450.8,
+      "end": 455.12,
+      "text": " So now we have, you know, our two, three technically centroid."
+    },
+    {
+      "number": "output019",
+      "start": 455.12,
+      "end": 456.56,
+      "text": " So there's this group here."
+    },
+    {
+      "number": "output019",
+      "start": 457.76,
+      "end": 459.44,
+      "text": " There's this group here."
+    },
+    {
+      "number": "output019",
+      "start": 460.4,
+      "end": 463.6,
+      "text": " And then blue is kind of just this group here."
+    },
+    {
+      "number": "output019",
+      "start": 463.6,
+      "end": 465.52,
+      "text": " It hasn't really touched any of the points yet."
+    },
+    {
+      "number": "output019",
+      "start": 467.6,
+      "end": 475.04,
+      "text": " So the next step, three that we do is we actually go and we recalculate the centroid."
+    },
+    {
+      "number": "output019",
+      "start": 475.04,
+      "end": 482.64,
+      "text": " So we compute new centroids based on the points that we have in all the centroids."
+    },
+    {
+      "number": "output019",
+      "start": 483.92,
+      "end": 489.28,
+      "text": " And by that, I just mean, okay, well, let's take the average of all these points"
+    },
+    {
+      "number": "output019",
+      "start": 489.28,
+      "end": 491.52,
+      "text": " and where is that new centroid?"
+    },
+    {
+      "number": "output019",
+      "start": 491.52,
+      "end": 494.08,
+      "text": " That's probably going to be somewhere around here."
+    },
+    {
+      "number": "output019",
+      "start": 494.08,
+      "end": 494.71999999999997,
+      "text": " Right."
+    },
+    {
+      "number": "output019",
+      "start": 494.71999999999997,
+      "end": 496.96,
+      "text": " The blue one, we don't have any points in there, so we won't touch."
+    },
+    {
+      "number": "output019",
+      "start": 496.96,
+      "end": 503.44,
+      "text": " And then the screen one, we can put that probably somewhere over here."
+    },
+    {
+      "number": "output019",
+      "start": 503.44,
+      "end": 503.76,
+      "text": " Oops."
+    },
+    {
+      "number": "output019",
+      "start": 505.2,
+      "end": 506.79999999999995,
+      "text": " Somewhere over here."
+    },
+    {
+      "number": "output019",
+      "start": 508.55999999999995,
+      "end": 509.11999999999995,
+      "text": " Right."
+    },
+    {
+      "number": "output019",
+      "start": 509.11999999999995,
+      "end": 510.32,
+      "text": " So now if I erase"
+    },
+    {
+      "number": "output019",
+      "start": 512.88,
+      "end": 516.0799999999999,
+      "text": " all of the previously computed centroids,"
+    },
+    {
+      "number": "output019",
+      "start": 517.0400000000001,
+      "end": 523.6,
+      "text": " I can go and I can actually redo step two over here, this calculation."
+    },
+    {
+      "number": "output019",
+      "start": 523.6,
+      "end": 524.24,
+      "text": " All right."
+    },
+    {
+      "number": "output019",
+      "start": 524.24,
+      "end": 527.12,
+      "text": " So I'm going to go back and I'm going to iterate through everything again,"
+    },
+    {
+      "number": "output019",
+      "start": 527.12,
+      "end": 529.2,
+      "text": " and I'm going to recompute my three centroid."
+    },
+    {
+      "number": "output019",
+      "start": 529.2,
+      "end": 533.9200000000001,
+      "text": " So let's see, we're going to take this red point."
+    },
+    {
+      "number": "output019",
+      "start": 533.9200000000001,
+      "end": 536.8000000000001,
+      "text": " These are definitely all red, right?"
+    },
+    {
+      "number": "output019",
+      "start": 536.8000000000001,
+      "end": 539.36,
+      "text": " This one still looks a bit red."
+    },
+    {
+      "number": "output019",
+      "start": 540.32,
+      "end": 546.72,
+      "text": " Now, this part, we actually start getting closer to the blues."
+    },
+    {
+      "number": "output019",
+      "start": 548.08,
+      "end": 551.28,
+      "text": " So this one still seems closer to a blue than a green."
+    },
+    {
+      "number": "output019",
+      "start": 552.0,
+      "end": 553.04,
+      "text": " This one as well."
+    },
+    {
+      "number": "output019",
+      "start": 554.5600000000001,
+      "end": 558.0,
+      "text": " And I think the rest would belong to green."
+    },
+    {
+      "number": "output019",
+      "start": 561.92,
+      "end": 562.48,
+      "text": " Okay."
+    },
+    {
+      "number": "output019",
+      "start": 562.48,
+      "end": 567.04,
+      "text": " So now our three centroids, our three, sorry, our three clusters would be this,"
+    },
+    {
+      "number": "output019",
+      "start": 567.8399999999999,
+      "end": 574.16,
+      "text": " this, this, and then this, right?"
+    },
+    {
+      "number": "output019",
+      "start": 575.28,
+      "end": 576.56,
+      "text": " Those are our three centroids."
+    },
+    {
+      "number": "output019",
+      "start": 578.8,
+      "end": 582.7199999999999,
+      "text": " And so now we go back and we compute the new, sorry, those would be the three clusters."
+    },
+    {
+      "number": "output019",
+      "start": 582.7199999999999,
+      "end": 585.68,
+      "text": " So now we go back and we compute the three centroids."
+    },
+    {
+      "number": "output019",
+      "start": 585.68,
+      "end": 588.16,
+      "text": " So I'm going to get rid of this, this and this."
+    },
+    {
+      "number": "output019",
+      "start": 588.88,
+      "end": 591.52,
+      "text": " And now where would this red be centered?"
+    },
+    {
+      "number": "output019",
+      "start": 591.52,
+      "end": 594.48,
+      "text": " Probably closer, you know, to this point here,"
+    },
+    {
+      "number": "output019",
+      "start": 595.12,
+      "end": 598.16,
+      "text": " this blue might be closer to the up here."
+    },
+    {
+      "number": "output019",
+      "start": 599.44,
+      "end": 599.76,
+      "text": " And then"
+    }
+  ],
+  "full_text": " Or actually, let's plot. Let's just make this predictions. And then at the end, I'm going to plot. Oh, let's set some limits. Because I think that's like approximately the max number of bikes. So I'm going to set my X limit to this and my Y limit to this. So here I'm going to pass that in here too. And all right, this is what we actually get for our linear regressor. You see that actually they align quite well, I mean, to some extent. So 2000 is probably too much. 2500, I mean, looks like maybe like 1800 would be enough here for our limits. And I'm actually going to label something else, the neural net predictions. Let's add a legend. So you can see that our neural net for the larger values, it seems like it's a little bit more spread out. And it seems like we tend to underestimate a little bit down here in this area. And for some reason, these are way off as well. But yeah, so we've basically used a linear regressor and a neural net. Honestly, there are sometimes where a neural net is more appropriate and a linear regressor is more appropriate. I think that it just comes with time and trying to figure out, you know, and just literally seeing like, hey, what works better like here, a linear, a multiple linear regressor might actually work better than a neural net. But for example, with the one dimensional case, a linear regressor would never be able to see this curve. Okay. I mean, I'm not saying this is a great model either, but I'm just saying like, hey, you know, sometimes it might be more appropriate to use something that's not linear. So yeah, I will leave regression at that. Okay. So we just talked about supervised learning. And in supervised learning, we have data. We have some, a bunch of features and for a bunch of different samples. But each of those samples has some sort of label on it, whether that's a number, a category, a class, et cetera. Right. We were able to use that label in order to try to predict new labels of other points that we haven't seen yet. Well, now let's move on to unsupervised learning. So with unsupervised learning, we have a bunch of unlabeled data. And what can we do with that? You know, can we learn anything from this data? So the first algorithm that we're going to discuss is known as K-means clustering. What K-means clustering is trying to do is it's trying to compute K clusters from the data. So in this example below, I have a bunch of scattered points and you'll see that this is X0 and X1 on the two axes, which means I'm actually plotting two different features, right, of each point, but we don't know what the Y label is for those points. And now just looking at these scattered points, we can kind of see how there are different clusters in the data set, right? So depending on what we pick for K, we might have different clusters. Let's say K equals two, right? Then we might pick, okay, this seems like it could be one cluster, but this here is also another cluster. So those might be our two different clusters. If we have K equals three, for example, then, okay, this seems like it could be a cluster. This seems like it could be a cluster and maybe this could be a cluster, right? So we could have three different clusters in the data set. Now this K here is predefined, if I can spell that correctly, by the person who's running the model. So that would be you. All right, and let's discuss how, you know, the computer actually goes through and computes the K clusters. So I'm going to write those steps down here. Now, the first step that happens is we actually choose, well, the computer, chooses three random points on this plot to be the centroids. And by centroid, I just mean the center of the clusters. Okay. So three random points, let's say we're doing K equals three. So we're choosing three random points to be the centroids of the three clusters. If it were two, we'd be choosing two random points. Okay. So maybe the three random points I'm choosing might be here, here, and here. All right. So we have three different points. And the second thing that we do is we actually calculate the distance for each point to those centroids. So between all the points and the centroid. So basically I'm saying, all right, this is this distance, this is this distance, this is this distance. All of these distances, I'm computing between, oops, not those two, between the points, not the centroids themselves. So I'm computing the distances for all of these plots to each of the centroids. Okay. And that comes with also assigning those points to the closest centroid. What do I mean by that? So let's take this point here, for example. So I'm computing this distance, this distance, and this distance. And I'm saying, okay, it seems like the red one is the closest. So I'm actually going to put this into the red centroid. So if I do that for all of these points, this one seems slightly closer to red, and this one seems slightly closer to red. Right. Now for the blue, I actually wouldn't put any blue ones in here, but we would probably actually, that first one is closer to red. And now it seems like the rest of them are probably closer to green. So let's just put all of these into green here, like that. And cool. So now we have, you know, our two, three technically centroid. So there's this group here. There's this group here. And then blue is kind of just this group here. It hasn't really touched any of the points yet. So the next step, three that we do is we actually go and we recalculate the centroid. So we compute new centroids based on the points that we have in all the centroids. And by that, I just mean, okay, well, let's take the average of all these points and where is that new centroid? That's probably going to be somewhere around here. Right. The blue one, we don't have any points in there, so we won't touch. And then the screen one, we can put that probably somewhere over here. Oops. Somewhere over here. Right. So now if I erase all of the previously computed centroids, I can go and I can actually redo step two over here, this calculation. All right. So I'm going to go back and I'm going to iterate through everything again, and I'm going to recompute my three centroid. So let's see, we're going to take this red point. These are definitely all red, right? This one still looks a bit red. Now, this part, we actually start getting closer to the blues. So this one still seems closer to a blue than a green. This one as well. And I think the rest would belong to green. Okay. So now our three centroids, our three, sorry, our three clusters would be this, this, this, and then this, right? Those are our three centroids. And so now we go back and we compute the new, sorry, those would be the three clusters. So now we go back and we compute the three centroids. So I'm going to get rid of this, this and this. And now where would this red be centered? Probably closer, you know, to this point here, this blue might be closer to the up here. And then"
+}

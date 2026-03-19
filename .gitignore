@@ -1,0 +1,41 @@
+# Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data & Large Files
+embeddings.joblib
+chroma_db/
+audios/
+audio/
+video/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.avi
+*.wmv
+
+# Temp & OS
+.DS_Store
+Thumbs.db
+tmp/
+# keep json for results as requested
+# json/
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+.agents/
+.cursor/

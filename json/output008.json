@@ -1,0 +1,833 @@
+{
+  "chunks": [
+    {
+      "number": "output008",
+      "start": 0.0,
+      "end": 6.36,
+      "text": " in line through this, it might look something like, like this."
+    },
+    {
+      "number": "output008",
+      "start": 8.16,
+      "end": 8.72,
+      "text": " Right."
+    },
+    {
+      "number": "output008",
+      "start": 9.72,
+      "end": 12.92,
+      "text": " Well, this doesn't seem to be a very good model."
+    },
+    {
+      "number": "output008",
+      "start": 13.0,
+      "end": 16.52,
+      "text": " Like why would we use this specific line to predict why?"
+    },
+    {
+      "number": "output008",
+      "start": 17.56,
+      "end": 18.12,
+      "text": " Right."
+    },
+    {
+      "number": "output008",
+      "start": 19.400000000000002,
+      "end": 21.32,
+      "text": " It's, it's iffy."
+    },
+    {
+      "number": "output008",
+      "start": 21.8,
+      "end": 22.400000000000002,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 23.36,
+      "end": 27.8,
+      "text": " Um, for example, we might say, okay, well, it seems like, you know,"
+    },
+    {
+      "number": "output008",
+      "start": 27.8,
+      "end": 32.32,
+      "text": " everything from here downwards would be one class type in here upwards would be"
+    },
+    {
+      "number": "output008",
+      "start": 32.32,
+      "end": 33.52,
+      "text": " another class type."
+    },
+    {
+      "number": "output008",
+      "start": 34.64,
+      "end": 40.0,
+      "text": " But when you look at this, you're just, you, you visually can tell, okay, like"
+    },
+    {
+      "number": "output008",
+      "start": 40.44,
+      "end": 42.2,
+      "text": " that line doesn't make sense."
+    },
+    {
+      "number": "output008",
+      "start": 42.2,
+      "end": 44.88,
+      "text": " Things are not, those dots are not along that line."
+    },
+    {
+      "number": "output008",
+      "start": 45.24,
+      "end": 48.8,
+      "text": " And the reason is because we are doing classification, not regression."
+    },
+    {
+      "number": "output008",
+      "start": 50.519999999999996,
+      "end": 51.08,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 52.2,
+      "end": 54.28,
+      "text": " Well, first of all, let's start here."
+    },
+    {
+      "number": "output008",
+      "start": 54.28,
+      "end": 60.84,
+      "text": " We know that this model, if we just use this line, it equals M X."
+    },
+    {
+      "number": "output008",
+      "start": 61.04,
+      "end": 65.32000000000001,
+      "text": " So whatever this, let's just say it's X plus B, which is the wide"
+    },
+    {
+      "number": "output008",
+      "start": 65.32000000000001,
+      "end": 65.88,
+      "text": " intercept, right?"
+    },
+    {
+      "number": "output008",
+      "start": 65.88,
+      "end": 66.76,
+      "text": " And M is the slope."
+    },
+    {
+      "number": "output008",
+      "start": 67.64,
+      "end": 71.2,
+      "text": " But when we use a linear regression, is it actually Y hat?"
+    },
+    {
+      "number": "output008",
+      "start": 71.64,
+      "end": 72.84,
+      "text": " No, it's not, right?"
+    },
+    {
+      "number": "output008",
+      "start": 73.12,
+      "end": 76.56,
+      "text": " So when we're working with linear regression, what we're actually"
+    },
+    {
+      "number": "output008",
+      "start": 76.56,
+      "end": 79.04,
+      "text": " estimating in our model is a probability."
+    },
+    {
+      "number": "output008",
+      "start": 79.04,
+      "end": 83.48,
+      "text": " What's a probability between zero and one that is class zero or class one?"
+    },
+    {
+      "number": "output008",
+      "start": 84.92,
+      "end": 90.4,
+      "text": " So here, let's rewrite this as P equals M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 92.72,
+      "end": 93.28,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 93.36,
+      "end": 99.48,
+      "text": " Well, M X plus B, that can range, you know, from negative infinity to infinity,"
+    },
+    {
+      "number": "output008",
+      "start": 99.48,
+      "end": 99.76,
+      "text": " right?"
+    },
+    {
+      "number": "output008",
+      "start": 99.76,
+      "end": 103.36,
+      "text": " For any, for any value of X, it goes from negative infinity to infinity."
+    },
+    {
+      "number": "output008",
+      "start": 104.24000000000001,
+      "end": 107.4,
+      "text": " But probability, we know, one of the rules of probability is that"
+    },
+    {
+      "number": "output008",
+      "start": 107.4,
+      "end": 110.88,
+      "text": " probability has to stay between zero and one."
+    },
+    {
+      "number": "output008",
+      "start": 112.12,
+      "end": 113.36,
+      "text": " So how do we fix this?"
+    },
+    {
+      "number": "output008",
+      "start": 114.0,
+      "end": 118.32,
+      "text": " Well, maybe instead of just setting the probability equal to that, we can"
+    },
+    {
+      "number": "output008",
+      "start": 118.32,
+      "end": 120.64,
+      "text": " set the odds equal to this."
+    },
+    {
+      "number": "output008",
+      "start": 120.64,
+      "end": 125.96,
+      "text": " So by that, I mean, okay, let's do probability divided by one minus the probability."
+    },
+    {
+      "number": "output008",
+      "start": 126.2,
+      "end": 126.44,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 126.44,
+      "end": 127.92,
+      "text": " So now it becomes this ratio."
+    },
+    {
+      "number": "output008",
+      "start": 128.68,
+      "end": 133.76,
+      "text": " Now this ratio is allowed to take on infinite values, but there's"
+    },
+    {
+      "number": "output008",
+      "start": 133.76,
+      "end": 135.36,
+      "text": " still one issue here."
+    },
+    {
+      "number": "output008",
+      "start": 136.12,
+      "end": 137.52,
+      "text": " Let me move this over a bit."
+    },
+    {
+      "number": "output008",
+      "start": 138.16,
+      "end": 143.56,
+      "text": " The one issue here is that M X plus B, that can still be negative, right?"
+    },
+    {
+      "number": "output008",
+      "start": 143.56,
+      "end": 147.12,
+      "text": " Like if, you know, I have a negative slope, if I have a negative B, if I have"
+    },
+    {
+      "number": "output008",
+      "start": 147.12,
+      "end": 150.92000000000002,
+      "text": " some negative X's in there, I don't know, but that can be, that's allowed to be negative."
+    },
+    {
+      "number": "output008",
+      "start": 152.36,
+      "end": 153.84,
+      "text": " So how do we fix that?"
+    },
+    {
+      "number": "output008",
+      "start": 154.44,
+      "end": 159.88,
+      "text": " We do that by actually taking the log of the odds."
+    },
+    {
+      "number": "output008",
+      "start": 160.92000000000002,
+      "end": 161.36,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 162.20000000000002,
+      "end": 162.52,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 162.52,
+      "end": 168.56,
+      "text": " So now I have the log of, you know, some probability divided by one minus the probability."
+    },
+    {
+      "number": "output008",
+      "start": 168.56,
+      "end": 174.76000000000002,
+      "text": " And now that is on a range of negative infinity to infinity, which is good because"
+    },
+    {
+      "number": "output008",
+      "start": 174.76000000000002,
+      "end": 178.16000000000003,
+      "text": " the range of log should be negative infinity to infinity."
+    },
+    {
+      "number": "output008",
+      "start": 178.76000000000002,
+      "end": 181.48000000000002,
+      "text": " Now, how do I solve for P the probability?"
+    },
+    {
+      "number": "output008",
+      "start": 182.60000000000002,
+      "end": 188.52,
+      "text": " Well, the first thing I can do is take, you know, I can remove the log by taking the"
+    },
+    {
+      "number": "output008",
+      "start": 188.52,
+      "end": 193.28,
+      "text": " not the, um, e to the whatever is on both sides."
+    },
+    {
+      "number": "output008",
+      "start": 194.16,
+      "end": 202.0,
+      "text": " So that gives me the probability over the one minus the probability is now equal to"
+    },
+    {
+      "number": "output008",
+      "start": 202.0,
+      "end": 204.8,
+      "text": " e to the M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 206.36,
+      "end": 206.96,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 207.96,
+      "end": 209.72,
+      "text": " So let's multiply that out."
+    },
+    {
+      "number": "output008",
+      "start": 209.72,
+      "end": 217.64000000000001,
+      "text": " So the probability is equal to one minus probability e to the M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 218.39999999999998,
+      "end": 227.32,
+      "text": " So P is equal to e to the M X plus B minus P times e to the M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 228.51999999999998,
+      "end": 231.35999999999999,
+      "text": " And now we have, we can move like terms to one side."
+    },
+    {
+      "number": "output008",
+      "start": 231.35999999999999,
+      "end": 236.04,
+      "text": " So if I do P, uh, so basically I'm moving this over."
+    },
+    {
+      "number": "output008",
+      "start": 236.04,
+      "end": 237.35999999999999,
+      "text": " So I'm adding P."
+    },
+    {
+      "number": "output008",
+      "start": 237.48000000000002,
+      "end": 248.88000000000002,
+      "text": " So now P one plus e to the M X plus B is equal to e to the M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 248.92000000000002,
+      "end": 252.12,
+      "text": " And let me change this parentheses, make it a little bigger."
+    },
+    {
+      "number": "output008",
+      "start": 253.68,
+      "end": 262.8,
+      "text": " So now my probability can be e to the M X plus B divided by one plus e to the M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 263.24,
+      "end": 263.64,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 264.36,
+      "end": 268.08,
+      "text": " Well, let me just rewrite this really quickly."
+    },
+    {
+      "number": "output008",
+      "start": 268.08,
+      "end": 270.44,
+      "text": " I want a numerator of one on top."
+    },
+    {
+      "number": "output008",
+      "start": 271.08,
+      "end": 271.32,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 271.32,
+      "end": 278.28000000000003,
+      "text": " So what I'm going to do is I'm going to multiply this by negative M X plus B and"
+    },
+    {
+      "number": "output008",
+      "start": 278.28000000000003,
+      "end": 281.2,
+      "text": " then also the bottom by negative M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 281.2,
+      "end": 285.2,
+      "text": " And I'm allowed to do that because this over this is one."
+    },
+    {
+      "number": "output008",
+      "start": 285.28,
+      "end": 293.47999999999996,
+      "text": " So now my probability is equal to one over one plus e to the negative M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 293.47999999999996,
+      "end": 295.56,
+      "text": " And now why did I rewrite it like that?"
+    },
+    {
+      "number": "output008",
+      "start": 295.56,
+      "end": 301.48,
+      "text": " It's because this is actually a form of a special function, which is called the sigmoid."
+    },
+    {
+      "number": "output008",
+      "start": 304.2,
+      "end": 304.96,
+      "text": " Function."
+    },
+    {
+      "number": "output008",
+      "start": 307.03999999999996,
+      "end": 311.88,
+      "text": " And for the sigmoid function, I'm going to multiply this by one."
+    },
+    {
+      "number": "output008",
+      "start": 312.88,
+      "end": 316.15999999999997,
+      "text": " And for the sigmoid function, it looks something like this."
+    },
+    {
+      "number": "output008",
+      "start": 316.15999999999997,
+      "end": 327.6,
+      "text": " So S of X sigmoid, you know, at some X is equal to one over one plus e to the negative X."
+    },
+    {
+      "number": "output008",
+      "start": 328.44,
+      "end": 336.2,
+      "text": " So essentially what I just did up here is rewrite this in some sigmoid function where"
+    },
+    {
+      "number": "output008",
+      "start": 336.2,
+      "end": 338.68,
+      "text": " the X value is actually M X plus B."
+    },
+    {
+      "number": "output008",
+      "start": 338.92,
+      "end": 342.04,
+      "text": " So maybe I'll change this to Y just to make that a bit more clear."
+    },
+    {
+      "number": "output008",
+      "start": 342.04,
+      "end": 346.72,
+      "text": " It doesn't matter what the variable name is, but this is our sigmoid function."
+    },
+    {
+      "number": "output008",
+      "start": 347.44,
+      "end": 354.28000000000003,
+      "text": " And visually what our sigmoid function looks like is it goes from zero."
+    },
+    {
+      "number": "output008",
+      "start": 354.56,
+      "end": 357.32,
+      "text": " So this here is zero to one."
+    },
+    {
+      "number": "output008",
+      "start": 357.8,
+      "end": 362.64,
+      "text": " And it looks something like this curved S, which I didn't draw too well."
+    },
+    {
+      "number": "output008",
+      "start": 362.64,
+      "end": 364.04,
+      "text": " Let me try that again."
+    },
+    {
+      "number": "output008",
+      "start": 364.84000000000003,
+      "end": 365.68,
+      "text": " It's hard to draw."
+    },
+    {
+      "number": "output008",
+      "start": 369.68,
+      "end": 376.48,
+      "text": " Something if I can draw this right like that."
+    },
+    {
+      "number": "output008",
+      "start": 377.2,
+      "end": 379.92,
+      "text": " Okay, so it goes in between zero and one."
+    },
+    {
+      "number": "output008",
+      "start": 380.6,
+      "end": 387.52,
+      "text": " And you might notice that this form fits our shape up here."
+    },
+    {
+      "number": "output008",
+      "start": 391.08,
+      "end": 394.68,
+      "text": " Oops, let's draw it sharper."
+    },
+    {
+      "number": "output008",
+      "start": 395.08,
+      "end": 397.72,
+      "text": " But it fits our shape up there a lot better, right?"
+    },
+    {
+      "number": "output008",
+      "start": 398.88,
+      "end": 404.12,
+      "text": " All right, so that is what we call logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 404.12,
+      "end": 408.24,
+      "text": " We're basically trying to fit our data to the sigmoid function."
+    },
+    {
+      "number": "output008",
+      "start": 408.76,
+      "end": 409.24,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 410.28000000000003,
+      "end": 419.6,
+      "text": " And when we only have, you know, one data point, so if we only have one feature X,"
+    },
+    {
+      "number": "output008",
+      "start": 419.6,
+      "end": 425.12,
+      "text": " then that's what we call simple logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 426.12,
+      "end": 430.52,
+      "text": " But then if we have, you know, so that's only X zero, but then if we have X zero,"
+    },
+    {
+      "number": "output008",
+      "start": 430.52,
+      "end": 437.72,
+      "text": " X one, all the way to XN, we call this multiple logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 437.72,
+      "end": 442.48,
+      "text": " Because there are multiple features that we're considering when we're building our model."
+    },
+    {
+      "number": "output008",
+      "start": 443.16,
+      "end": 444.64,
+      "text": " Logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 445.64,
+      "end": 447.6,
+      "text": " So I'm going to put that here."
+    },
+    {
+      "number": "output008",
+      "start": 447.8,
+      "end": 455.08,
+      "text": " And again, from sklearn, this linear model, we can import logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 455.12,
+      "end": 455.68,
+      "text": " Right."
+    },
+    {
+      "number": "output008",
+      "start": 456.64,
+      "end": 461.08,
+      "text": " And just like how we did above, we can repeat all of this."
+    },
+    {
+      "number": "output008",
+      "start": 461.08,
+      "end": 469.04,
+      "text": " So here instead of NB, I'm going to call this log model or LG logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 470.08,
+      "end": 473.88,
+      "text": " I'm going to change this to logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 474.6,
+      "end": 477.96,
+      "text": " So I'm just going to use the default logistic regression."
+    },
+    {
+      "number": "output008",
+      "start": 478.28000000000003,
+      "end": 481.88,
+      "text": " But actually, if you look here, you see that you can use different penalties."
+    },
+    {
+      "number": "output008",
+      "start": 482.04,
+      "end": 488.2,
+      "text": " So right now we're using an L2 penalty, but L2 is our quadratic formula."
+    },
+    {
+      "number": "output008",
+      "start": 488.24,
+      "end": 488.8,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 488.8,
+      "end": 494.44,
+      "text": " So that means that for, you know, outliers, it would really penalize that."
+    },
+    {
+      "number": "output008",
+      "start": 495.8,
+      "end": 501.32,
+      "text": " For all these other things, you know, you can toggle these different parameters"
+    },
+    {
+      "number": "output008",
+      "start": 501.32,
+      "end": 503.48,
+      "text": " and you might get slightly different results."
+    },
+    {
+      "number": "output008",
+      "start": 503.71999999999997,
+      "end": 508.28,
+      "text": " If I were building a production level logistic regression model, then I would want to go"
+    },
+    {
+      "number": "output008",
+      "start": 508.28,
+      "end": 511.68,
+      "text": " and I would want to go and I would want to go and I would want to go and I would want"
+    },
+    {
+      "number": "output008",
+      "start": 511.68,
+      "end": 518.28,
+      "text": " to figure out, you know, what are the best parameters to pass into here based on my validation data."
+    },
+    {
+      "number": "output008",
+      "start": 519.12,
+      "end": 521.6800000000001,
+      "text": " But for now, we'll just, we'll just use this out of the box."
+    },
+    {
+      "number": "output008",
+      "start": 522.76,
+      "end": 526.84,
+      "text": " So again, I'm going to fit the X train and the Y train."
+    },
+    {
+      "number": "output008",
+      "start": 527.4,
+      "end": 529.64,
+      "text": " And I'm just going to predict again."
+    },
+    {
+      "number": "output008",
+      "start": 529.64,
+      "end": 531.28,
+      "text": " So I can just call this again."
+    },
+    {
+      "number": "output008",
+      "start": 531.96,
+      "end": 536.0,
+      "text": " And instead of LG NB, I'm going to use LG."
+    },
+    {
+      "number": "output008",
+      "start": 536.32,
+      "end": 538.0,
+      "text": " So here, this is decent precision."
+    },
+    {
+      "number": "output008",
+      "start": 538.0,
+      "end": 546.08,
+      "text": " 65% recall 71 F one 68 or 82 total accuracy of 77."
+    },
+    {
+      "number": "output008",
+      "start": 546.08,
+      "end": 546.32,
+      "text": " Okay."
+    },
+    {
+      "number": "output008",
+      "start": 546.32,
+      "end": 551.88,
+      "text": " So it performs slightly better than I base, but it's still not as good as K and N."
+    },
+    {
+      "number": "output008",
+      "start": 552.84,
+      "end": 553.16,
+      "text": " All right."
+    },
+    {
+      "number": "output008",
+      "start": 553.16,
+      "end": 559.52,
+      "text": " So the last model for classification that I wanted to talk about is something called support vector"
+    },
+    {
+      "number": "output008",
+      "start": 559.52,
+      "end": 563.08,
+      "text": " machines or SVMs for short."
+    },
+    {
+      "number": "output008",
+      "start": 564.08,
+      "end": 568.5200000000001,
+      "text": " So what exactly is an SVM model?"
+    },
+    {
+      "number": "output008",
+      "start": 568.5200000000001,
+      "end": 572.8000000000001,
+      "text": " I have two different features X zero and X one on the axes."
+    },
+    {
+      "number": "output008",
+      "start": 573.32,
+      "end": 581.36,
+      "text": " And then I've told you if it's, you know, class zero or class one based on the blue and the red labels."
+    },
+    {
+      "number": "output008",
+      "start": 581.88,
+      "end": 591.44,
+      "text": " My goal is to find some sort of line between these two labels that best divides the data."
+    },
+    {
+      "number": "output008",
+      "start": 591.6800000000001,
+      "end": 592.1600000000001,
+      "text": " All right."
+    },
+    {
+      "number": "output008",
+      "start": 592.1600000000001,
+      "end": 595.5600000000001,
+      "text": " So this line is our SVM model."
+    },
+    {
+      "number": "output008",
+      "start": 596.12,
+      "end": 597.7600000000001,
+      "text": " So I call it a line here because."
+    }
+  ],
+  "full_text": " in line through this, it might look something like, like this. Right. Well, this doesn't seem to be a very good model. Like why would we use this specific line to predict why? Right. It's, it's iffy. Okay. Um, for example, we might say, okay, well, it seems like, you know, everything from here downwards would be one class type in here upwards would be another class type. But when you look at this, you're just, you, you visually can tell, okay, like that line doesn't make sense. Things are not, those dots are not along that line. And the reason is because we are doing classification, not regression. Okay. Well, first of all, let's start here. We know that this model, if we just use this line, it equals M X. So whatever this, let's just say it's X plus B, which is the wide intercept, right? And M is the slope. But when we use a linear regression, is it actually Y hat? No, it's not, right? So when we're working with linear regression, what we're actually estimating in our model is a probability. What's a probability between zero and one that is class zero or class one? So here, let's rewrite this as P equals M X plus B. Okay. Well, M X plus B, that can range, you know, from negative infinity to infinity, right? For any, for any value of X, it goes from negative infinity to infinity. But probability, we know, one of the rules of probability is that probability has to stay between zero and one. So how do we fix this? Well, maybe instead of just setting the probability equal to that, we can set the odds equal to this. So by that, I mean, okay, let's do probability divided by one minus the probability. Okay. So now it becomes this ratio. Now this ratio is allowed to take on infinite values, but there's still one issue here. Let me move this over a bit. The one issue here is that M X plus B, that can still be negative, right? Like if, you know, I have a negative slope, if I have a negative B, if I have some negative X's in there, I don't know, but that can be, that's allowed to be negative. So how do we fix that? We do that by actually taking the log of the odds. Okay. Okay. So now I have the log of, you know, some probability divided by one minus the probability. And now that is on a range of negative infinity to infinity, which is good because the range of log should be negative infinity to infinity. Now, how do I solve for P the probability? Well, the first thing I can do is take, you know, I can remove the log by taking the not the, um, e to the whatever is on both sides. So that gives me the probability over the one minus the probability is now equal to e to the M X plus B. Okay. So let's multiply that out. So the probability is equal to one minus probability e to the M X plus B. So P is equal to e to the M X plus B minus P times e to the M X plus B. And now we have, we can move like terms to one side. So if I do P, uh, so basically I'm moving this over. So I'm adding P. So now P one plus e to the M X plus B is equal to e to the M X plus B. And let me change this parentheses, make it a little bigger. So now my probability can be e to the M X plus B divided by one plus e to the M X plus B. Okay. Well, let me just rewrite this really quickly. I want a numerator of one on top. Okay. So what I'm going to do is I'm going to multiply this by negative M X plus B and then also the bottom by negative M X plus B. And I'm allowed to do that because this over this is one. So now my probability is equal to one over one plus e to the negative M X plus B. And now why did I rewrite it like that? It's because this is actually a form of a special function, which is called the sigmoid. Function. And for the sigmoid function, I'm going to multiply this by one. And for the sigmoid function, it looks something like this. So S of X sigmoid, you know, at some X is equal to one over one plus e to the negative X. So essentially what I just did up here is rewrite this in some sigmoid function where the X value is actually M X plus B. So maybe I'll change this to Y just to make that a bit more clear. It doesn't matter what the variable name is, but this is our sigmoid function. And visually what our sigmoid function looks like is it goes from zero. So this here is zero to one. And it looks something like this curved S, which I didn't draw too well. Let me try that again. It's hard to draw. Something if I can draw this right like that. Okay, so it goes in between zero and one. And you might notice that this form fits our shape up here. Oops, let's draw it sharper. But it fits our shape up there a lot better, right? All right, so that is what we call logistic regression. We're basically trying to fit our data to the sigmoid function. Okay. And when we only have, you know, one data point, so if we only have one feature X, then that's what we call simple logistic regression. But then if we have, you know, so that's only X zero, but then if we have X zero, X one, all the way to XN, we call this multiple logistic regression. Because there are multiple features that we're considering when we're building our model. Logistic regression. So I'm going to put that here. And again, from sklearn, this linear model, we can import logistic regression. Right. And just like how we did above, we can repeat all of this. So here instead of NB, I'm going to call this log model or LG logistic regression. I'm going to change this to logistic regression. So I'm just going to use the default logistic regression. But actually, if you look here, you see that you can use different penalties. So right now we're using an L2 penalty, but L2 is our quadratic formula. Okay. So that means that for, you know, outliers, it would really penalize that. For all these other things, you know, you can toggle these different parameters and you might get slightly different results. If I were building a production level logistic regression model, then I would want to go and I would want to go and I would want to go and I would want to go and I would want to figure out, you know, what are the best parameters to pass into here based on my validation data. But for now, we'll just, we'll just use this out of the box. So again, I'm going to fit the X train and the Y train. And I'm just going to predict again. So I can just call this again. And instead of LG NB, I'm going to use LG. So here, this is decent precision. 65% recall 71 F one 68 or 82 total accuracy of 77. Okay. So it performs slightly better than I base, but it's still not as good as K and N. All right. So the last model for classification that I wanted to talk about is something called support vector machines or SVMs for short. So what exactly is an SVM model? I have two different features X zero and X one on the axes. And then I've told you if it's, you know, class zero or class one based on the blue and the red labels. My goal is to find some sort of line between these two labels that best divides the data. All right. So this line is our SVM model. So I call it a line here because."
+}
